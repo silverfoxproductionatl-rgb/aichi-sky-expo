@@ -84,15 +84,22 @@
     }));
   }
 
-  /* YouTube facade */
-  $$('.player .play').forEach(b => b.addEventListener('click', () => {
-    const p = b.closest('.player'); const id = p.dataset.yt;
-    const f = document.createElement('iframe');
-    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+  /* YouTube: plays muted alongside the vertical film once the section is on screen; captions forced off */
+  const ytLoad = (p, sound) => {
+    if (p.querySelector('iframe')) return;
+    const id = p.dataset.yt, f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=${sound ? 0 : 1}&loop=1&playlist=${id}&rel=0&playsinline=1&cc_load_policy=0&iv_load_policy=3&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
-    f.title = b.getAttribute('aria-label');
+    f.title = p.querySelector('.play').getAttribute('aria-label');
+    const noCC = () => ['unloadModule', 'setOption'].forEach((fn, k) => f.contentWindow?.postMessage(JSON.stringify({ event: 'command', func: fn, args: k ? ['captions', 'track', {}] : ['captions'] }), '*'));
+    f.addEventListener('load', () => { f.contentWindow.postMessage(JSON.stringify({ event: 'listening' }), '*'); [500, 1500, 3000, 6000].forEach(ms => setTimeout(noCC, ms)); });
+    addEventListener('message', ev => { if (ev.source === f.contentWindow && /onStateChange|infoDelivery/.test(ev.data)) noCC(); });
     p.innerHTML = ''; p.appendChild(f);
-  }));
+  };
+  $$('.player').forEach(p => {
+    $('.play', p).addEventListener('click', () => ytLoad(p, true));
+    if (!reduce) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ytLoad(p, false); o.disconnect(); } }, { threshold: .4 }).observe(p);
+  });
 
   /* ====================== CARD MODAL ====================== */
   const M = $('#mdl'), stage = $('.mdl-stage', M), bg = $('.mdl-bg', M);

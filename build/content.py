@@ -4,7 +4,7 @@
 A = "https://www.aichiskyexpo.com"
 
 SITE = {
-    "version": "20261207b",
+    "version": "20261207c",
     "url": "https://silverfoxproductionatl-rgb.github.io/aichi-sky-expo/",
     "yt": "mP692ZG3vxc",
     "sns": [("Instagram", "https://www.instagram.com/aichi_sky_expo_official/"), ("YouTube", "https://www.youtube.com/@aichiskyexpo6957"),
@@ -96,10 +96,10 @@ T = {
  ],
  "evH": "イベント情報", "evP": "これからAichi Sky Expoで開催されるイベントです。", "evMore": "イベント一覧へ", "boardTitle": "EVENTS / イベント情報",
  "evNote": "※ 公式サイトのイベント一覧より一部を掲載（2026年12月時点）。最新情報は公式イベント一覧をご確認ください。",
- "filmH": "映像で見るAichi Sky Expo", "filmP": "空港と直結した会場のスケールと、そこに集まる人の熱気を映像でご覧ください。",
- "filmAlt": "Aichi Sky Expo ブランドフィルムのサムネイル", "filmPlay": "ブランドフィルムを再生",
+ "filmH": "空港直結を、映像で。", "filmP": "中部国際空港から徒歩5分。空港とつながる会場の距離感を、映像でご覧ください。",
+ "filmAlt": "Aichi Sky Expo 施設紹介映像のサムネイル", "filmPlay": "施設紹介映像を再生",
  "filmCredit": 'Brand Film　制作：<a href="https://silverfoxpro.com/jap/" target="_blank" rel="noopener">Silver Fox Production ATL, Inc.</a>',
- "signLabel": "デジタルサイネージ用縦型映像", "signH": "デジタルサイネージ用 縦型映像", "signP": "館内サイネージやSNSでそのまま使える縦型フィルム。モニター1台で、会場の魅力を通りがかる人に届けます。",
+ "signLabel": "Aichi Sky Expo 縦型映像", "signH": "デジタルサイネージ用 縦型映像", "signP": "館内サイネージやSNSでそのまま使える縦型フィルム。モニター1台で、会場の魅力を通りがかる人に届けます。",
  "accH": "アクセス", "accP": "空港・鉄道・高速船・バス・車。どこからでもスムーズに。", "accMore": A + "/access/", "accMoreL": "アクセス詳細",
  "q1a": "中部国際空港から", "q1b": "徒歩で5分", "q2a": "名鉄名古屋駅から", "q2b": "名鉄ミュースカイで最速28分",
  "acc": [
@@ -188,10 +188,10 @@ T = {
  ],
  "evH": "Upcoming Events", "evP": "What's coming up at Aichi Sky Expo.", "evMore": "All events (Japanese)", "boardTitle": "EVENTS",
  "evNote": "A selection from the official event list as of December 2026. Event names appear as officially listed. Please check the official list for the latest information.",
- "filmH": "See Aichi Sky Expo on Film", "filmP": "The scale of a venue linked to an airport, and the energy of the people who gather there.",
- "filmAlt": "Aichi Sky Expo brand film thumbnail", "filmPlay": "Play the brand film",
+ "filmH": "Linked to the Airport, on Film", "filmP": "Just a 5 minute walk from Chubu Centrair International Airport. See how close the venue really is.",
+ "filmAlt": "Aichi Sky Expo venue film thumbnail", "filmPlay": "Play the venue film",
  "filmCredit": 'Brand Film produced by <a href="https://silverfoxpro.com/" target="_blank" rel="noopener">Silver Fox Production ATL, Inc.</a>',
- "signLabel": "Vertical film for digital signage", "signH": "Vertical film for digital signage", "signP": "A portrait format film made for on site signage and social media, telling passersby what the venue is about on a single screen.",
+ "signLabel": "Aichi Sky Expo vertical film", "signH": "Vertical film for digital signage", "signP": "A portrait format film made for on site signage and social media, telling passersby what the venue is about on a single screen.",
  "accH": "Access", "accP": "By air, rail, ferry, bus or car, getting here is easy.", "accMore": A + "/en/", "accMoreL": "Access details",
  "q1a": "From Chubu Centrair International Airport", "q1b": "a 5 minute walk", "q2a": "From Meitetsu Nagoya Station", "q2b": "28 minutes by μSKY Limited Express",
  "acc": [

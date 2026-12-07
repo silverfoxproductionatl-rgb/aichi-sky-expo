@@ -132,16 +132,14 @@ def page(lang):
    <div class="player" data-yt="{SITE["yt"]}">
     {img("assets/img/film-poster.jpg", t["filmAlt"], pre)}
     <button class="play" type="button" aria-label="{e(t["filmPlay"])}"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button>
-    <div class="cap"><span>Aichi Sky Expo — Brand Film</span></div>
+    
    </div>
-   <p class="credit-line">{t["filmCredit"]} · <a href="https://www.youtube.com/watch?v={SITE["yt"]}" target="_blank" rel="noopener">YouTube</a></p>
   </div>
   <div class="rv">
    <div class="totem" aria-label="{e(t["signLabel"])}">
-    <div class="frame"><span class="live">LIVE</span><div class="screen"><video src="{pre}assets/video/signage-vertical.mp4" muted loop playsinline autoplay preload="metadata" poster="{pre}assets/img/building.jpg" aria-label="{e(t["signLabel"])}"></video><span class="glare"></span></div><span class="logo-bar">AICHI SKY EXPO</span></div>
+    <div class="frame"><div class="screen"><video src="{pre}assets/video/signage-vertical.mp4" muted loop playsinline autoplay preload="metadata" poster="{pre}assets/img/building.jpg" aria-label="{e(t["signLabel"])}"></video><span class="glare"></span></div><span class="logo-bar">AICHI SKY EXPO</span></div>
     <div class="pole"></div><div class="base"></div>
    </div>
-   <div class="sign-txt"><h3>{e(t["signH"])}</h3><p>{e(t["signP"])}</p></div>
   </div>
  </div>
 </div></section>
