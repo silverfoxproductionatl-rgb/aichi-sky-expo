@@ -26,5 +26,5 @@ assets/img/walk7.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/ste
 assets/img/car1.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg
 assets/img/car2.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg
 assets/img/car3.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg
-assets/img/film-poster.jpg https://i.ytimg.com/vi/mP692ZG3vxc/maxresdefault.jpg
+assets/img/film-poster.jpg https://i.ytimg.com/vi/mP692ZG3vxc/hqdefault.jpg
 assets/video/signage-vertical.mp4 https://silverfoxpro.com/wp-content/uploads/2026/12/aichi-sky-expo-vertical.mp4
