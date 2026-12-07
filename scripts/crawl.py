@@ -22,17 +22,23 @@ BLOCKS = ["p", "ul", "ol", "table", "h1", "h2", "h3", "h4", "h5", "h6", "img", "
 INLINE_OK = {"a", "br", "strong", "b", "em", "i", "span", "small", "sup", "sub", "u", "mark"}
 
 
-def get(url, tries=3):
+FAILS = []
+
+
+def get(url, tries=6):
     for k in range(tries):
         try:
-            r = S.get(url, timeout=40)
+            r = S.get(url, timeout=60)
             if r.status_code == 200:
+                time.sleep(0.6)
                 return r
-            if r.status_code == 404:
+            if r.status_code in (404, 410):
                 return None
-        except Exception:
-            pass
-        time.sleep(2 + k * 3)
+            print("status", r.status_code, url, file=sys.stderr)
+        except Exception as ex:
+            print("err", type(ex).__name__, url, file=sys.stderr)
+        time.sleep(4 + k * 6)
+    FAILS.append(url)
     return None
 
 
@@ -238,9 +244,16 @@ def main():
                 continue
             want[u] = kind
     print("urls", len(want), file=sys.stderr)
-    pages = []
-    with cf.ThreadPoolExecutor(6) as ex:
-        for res in ex.map(lambda kv: extract(*kv), want.items()):
+    pages, done = [], set()
+    ip = os.path.join(OUT, "_index.json")
+    if os.path.exists(ip):
+        for it in json.load(open(ip, encoding="utf-8")):
+            pg = json.load(open(os.path.join(OUT, it["file"]), encoding="utf-8"))
+            pages.append(pg); done.add(pg["url"])
+    todo = [kv for kv in want.items() if kv[0] not in done]
+    print("todo", len(todo), file=sys.stderr)
+    with cf.ThreadPoolExecutor(2) as ex:
+        for res in ex.map(lambda kv: extract(*kv), todo):
             if res:
                 pages.append(res)
     # images
@@ -260,7 +273,7 @@ def main():
             open(dest, "wb").write(r.content)
         return u, "assets/site/" + name
 
-    with cf.ThreadPoolExecutor(8) as ex:
+    with cf.ThreadPoolExecutor(3) as ex:
         for u, local in ex.map(dl, srcs):
             if local:
                 mapping[u] = local
@@ -275,7 +288,8 @@ def main():
         index.append({"path": p["path"], "lang": p["lang"], "kind": p["kind"], "title": p["title"], "date": p["date"], "file": fn, "image": p["imageLocal"]})
     index.sort(key=lambda x: (x["kind"], x["path"]))
     json.dump(index, open(os.path.join(OUT, "_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("pages", len(pages), "images", len(mapping), file=sys.stderr)
+    print("pages", len(pages), "images", len(mapping), "failed", len(FAILS), file=sys.stderr)
+    json.dump(FAILS, open(os.path.join(OUT, "_failed.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":
