@@ -1,0 +1,21 @@
+name: Fetch site photos and videos
+on:
+  push:
+    branches: [main]
+    paths: [assets.txt, scripts/fetch-assets.sh, .github/workflows/fetch-assets.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/fetch-assets.sh
+      - name: Commit downloaded assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "Add site photos and videos from assets.txt"
+          git push

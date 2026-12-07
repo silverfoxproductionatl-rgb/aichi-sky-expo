@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Proposal preview: pages carry <meta name="robots" content="noindex">
