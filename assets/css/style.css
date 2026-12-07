@@ -219,6 +219,52 @@ img.broken{visibility:hidden}
 @keyframes stamp{to{transform:rotate(-12deg) scale(1);opacity:.85}}
 @media(max-width:700px){.pass{grid-template-columns:1fr}.pass .l{border-right:0;border-bottom:2px dashed var(--line)}.stamp{right:14px;top:12px}}
 
+/* ---------- ACCESS detail ---------- */
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.subnav a{padding:8px 14px;border:1px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:600;font-size:14px;transition:.25s var(--spring)}
+.subnav a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.acc-h{font-size:clamp(22px,2.4vw,28px);color:var(--navy);margin:34px 0 12px;padding-left:12px;border-left:4px solid var(--blue)}
+.acc-p{margin:-4px 0 12px;color:var(--muted)}
+.tabs{background:#fff;box-shadow:var(--shadow)}
+.tl{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tl::-webkit-scrollbar{display:none}
+.tl button{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 16px;border:0;background:#fff;color:var(--muted);font:600 15px/1.2 var(--sans);cursor:pointer;position:relative;transition:color .2s}
+.tl button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;transition:transform .3s var(--spring)}
+.tl button[aria-selected=true]{color:var(--navy);background:var(--sky)}
+.tl button[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--navy)}
+.tl button:hover svg{transform:translateY(-3px) rotate(-8deg)}
+.tp{padding:clamp(16px,2.4vw,26px);animation:rise .35s var(--spring)}
+.tp h4{font-family:var(--serif);font-size:20px;color:var(--navy);margin:0 0 6px}
+.tp p{margin:0 0 12px}
+.route{width:100%;height:auto;margin:6px 0 16px;border:1px solid var(--line);background:#fff}
+.walk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(14px,2vw,24px);align-items:start}
+@media(max-width:860px){.walk-grid{grid-template-columns:1fr}}
+.vguide h4,.ph-h{font-family:var(--serif);font-size:18px;color:var(--navy);margin:0 0 10px}
+.card.step .ph{aspect-ratio:3/2}
+.card.step .glass{min-height:0;padding:8px 10px}
+.card.step .glass h3{font-size:14px;-webkit-line-clamp:1}
+.card.step .glass p{-webkit-line-clamp:2;font-size:12px}
+.card.step .num{position:absolute;top:8px;left:8px;background:var(--navy);color:#fff;font:700 14px/1 "Inter",sans-serif;width:28px;height:28px;display:grid;place-items:center}
+.steps{margin-bottom:6px}
+@media(max-width:700px){.grid.steps{--cols:2}.card.step .glass p{display:none}}
+.fares{border-collapse:collapse;width:100%;max-width:640px;margin:4px 0 18px;font-size:15px}
+.fares th,.fares td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left}
+.fares th{background:var(--sky);color:var(--navy);font-size:13px}
+.fares td:nth-child(n+2){white-space:nowrap}
+.taxis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+@media(max-width:760px){.taxis{grid-template-columns:1fr}}
+.taxi{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;padding:12px;border:1px solid var(--line);background:#fff}
+.taxi img{width:96px;height:96px;object-fit:contain;background:var(--sky)}
+.taxi h5{margin:0 0 4px;font-size:16px;color:var(--navy)}
+.taxi dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;font-size:13px}
+.taxi dt{color:var(--muted)}.taxi dd{margin:0;overflow-wrap:anywhere}
+.banners{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:var(--gap)}
+.bn{display:block;background:#fff;box-shadow:var(--shadow);overflow:hidden;transition:transform .3s var(--spring),box-shadow .3s}
+.bn:hover{transform:translateY(-5px) scale(1.01);box-shadow:var(--shadow-hi)}
+.bn img{width:100%;height:100%;object-fit:contain}
+.bn.big{aspect-ratio:2/1}.bn.strip{aspect-ratio:1606/333}
+@media(max-width:700px){.banners.strip{grid-template-columns:1fr}}
+
 /* ---------- ORGANIZER PAGE ---------- */
 .phero{position:relative;height:clamp(300px,46vh,460px);color:#fff;overflow:hidden}
 .phero .ph{position:absolute;inset:0}

@@ -4,6 +4,7 @@ Edit content in content.py, then run:  python3 build/build.py"""
 import html, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from content import SITE, T, ICONS
+from access import access_block
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 VER = SITE["version"]  # cache-busting query for CSS/JS
@@ -199,7 +200,7 @@ def page(lang):
   <div class="quick rv"><span>{e(t["q1a"])}</span><span class="big">5<small style="font-size:.4em"> min</small></span><strong>{e(t["q1b"])}</strong></div>
   <div class="quick rv" style="background:var(--blue)"><span>{e(t["q2a"])}</span><span class="big">28<small style="font-size:.4em"> min</small></span><strong>{e(t["q2b"])}</strong></div>
  </div>
- <div class="grid g4 small">{"".join(icon_card(c, "acc", pre) for c in t["acc"])}</div>
+{access_block(lang, pre)}
  <div class="mapbox rv"><address><strong>Aichi Sky Expo {e(t["official"])}</strong><br>{e(t["addr"])}<br>TEL <a href="tel:+81569382361">0569-38-2361</a> / FAX 0569-38-2371</address>
   <a class="btn btn-n" href="https://www.google.com/maps/search/?api=1&query=Aichi+Sky+Expo" target="_blank" rel="noopener">Google Map</a></div>
 </div></section>
@@ -220,6 +221,7 @@ def page(lang):
 
 
 from organizer import org_page
+from access import access_block, ASSETS as ACCESS_ASSETS
 
 
 

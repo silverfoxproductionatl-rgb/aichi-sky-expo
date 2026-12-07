@@ -98,7 +98,18 @@
   };
   $$('.player').forEach(p => {
     $('.play', p).addEventListener('click', () => ytLoad(p, true));
-    if (!reduce) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ytLoad(p, false); o.disconnect(); } }, { threshold: .4 }).observe(p);
+    if (!reduce && !p.hasAttribute('data-noauto')) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ytLoad(p, false); o.disconnect(); } }, { threshold: .4 }).observe(p);
+  });
+
+  /* tabs (access) */
+  $$('.tabs').forEach(tb => {
+    const btns = $$('[role=tab]', tb);
+    const sel = b => { btns.forEach(x => { const on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !on; }); };
+    btns.forEach((b, i) => {
+      b.addEventListener('click', () => sel(b));
+      b.addEventListener('keydown', ev => { const d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0; if (d) { ev.preventDefault(); const n = btns[(i + d + btns.length) % btns.length]; sel(n); n.focus(); } });
+      if (i) b.tabIndex = -1;
+    });
   });
 
   /* ====================== CARD MODAL ====================== */
