@@ -36,8 +36,9 @@ def photo_card(c, g, pre, t):
 
 
 def icon_card(c, g, pre):
-    return (f'<button class="card ico rv" type="button" data-g="{g}" aria-haspopup="dialog">{ICONS[c["icon"]]}'
-            f'<h3>{e(c["title"])}</h3><span>{e(c["lead"])}</span>{detail(c, pre)}</button>')
+    return (f'<button class="card ico rv" type="button" data-g="{g}" aria-haspopup="dialog">'
+            f'<div class="ph">{img(c["img"], c["alt"], pre)}</div><span class="plus" aria-hidden="true">+</span>'
+            f'<div class="glass">{ICONS[c["icon"]]}<div><h3>{e(c["title"])}</h3><p>{e(c["lead"])}</p></div></div>{detail(c, pre)}</button>')
 
 
 def page(lang):

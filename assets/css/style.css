@@ -133,13 +133,14 @@ img.broken{visibility:hidden}
 .card .plus{position:absolute;top:8px;right:8px;width:30px;height:30px;background:rgba(255,255,255,.85);color:var(--navy);display:grid;place-items:center;font-size:20px;line-height:1;transition:transform .3s var(--spring)}
 .card:hover .plus{transform:rotate(90deg) scale(1.1)}
 @media(max-width:700px){.glass{left:6px;right:6px;bottom:6px;padding:8px 10px;min-height:78px}.glass p{display:none}.card .plus{width:26px;height:26px;font-size:17px}}
-/* small icon cards */
-.card.ico{aspect-ratio:1/1;background:linear-gradient(160deg,#fff,var(--sky));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;text-align:center}
-.card.ico svg{width:clamp(30px,4vw,44px);height:clamp(30px,4vw,44px);stroke:var(--navy);fill:none;stroke-width:1.6;transition:transform .35s var(--spring)}
-.card.ico:hover svg{transform:translateY(-4px) rotate(-8deg) scale(1.1)}
-.card.ico h3{font-size:clamp(13px,1.4vw,17px);color:var(--navy)}
-.card.ico span{font-size:12px;color:var(--muted);line-height:1.3}
-@media(max-width:700px){.card.ico span{display:none}}
+/* small access cards: square photo + frosted label with icon */
+.card.ico .ph{aspect-ratio:1/1}
+.card.ico .glass{display:flex;align-items:center;gap:10px;min-height:0;padding:10px 12px}
+.card.ico svg{flex:none;width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.6;transition:transform .35s var(--spring)}
+.card.ico:hover svg{transform:translateY(-3px) rotate(-8deg) scale(1.1)}
+.card.ico h3{font-size:clamp(14px,1.5vw,18px);-webkit-line-clamp:1}
+.card.ico .glass p{-webkit-line-clamp:1}
+@media(max-width:700px){.card.ico .glass{flex-direction:column;align-items:flex-start;gap:2px;padding:6px 7px;left:4px;right:4px;bottom:4px}.card.ico svg{width:18px;height:18px}.card.ico h3{font-size:12px;line-height:1.25;-webkit-line-clamp:2}}
 .card-detail{display:none}
 
 /* ---------- EVENTS departure board ---------- */
