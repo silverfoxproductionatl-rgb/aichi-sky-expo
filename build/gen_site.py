@@ -8,7 +8,7 @@ e = html.escape
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "content" / "site"
 SITE = "https://www.aichiskyexpo.com"
-DESIGNED = {"/": "index.html", "/en/": "en/index.html", "/organizer-top/": "organizer-top/index.html", "/en/organizer-top-en/": "en/organizer-top-en/index.html"}
+DESIGNED = {"/": "index.html", "/en/": "en/index.html", "/organizer-top/": "organizer-top/index.html", "/en/organizer-top-en/": "en/organizer-top-en/index.html", "/access/": "access/index.html"}
 SKIP = re.compile(r"^/(category|author|wcs-type|ase-event-category|elementskit|\?)|テスト|-complete/$|/asesearch/$")
 L = {"ja": {"home": "トップ", "news": "お知らせ", "events": "イベント情報", "all": "すべて", "up": "開催予定・開催中", "past": "過去のイベント", "orig": "このページの公式版", "toc": "このページの内容", "more": "詳しく見る", "map": "Google Mapで開く", "pdf": "PDF"},
      "en": {"home": "Home", "news": "News", "events": "Events", "all": "All", "up": "Upcoming and ongoing", "past": "Past events", "orig": "Official version of this page", "toc": "On this page", "more": "Learn more", "map": "Open in Google Maps", "pdf": "PDF"}}

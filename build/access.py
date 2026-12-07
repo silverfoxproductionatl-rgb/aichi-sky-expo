@@ -160,3 +160,40 @@ assets/img/livecam.gif {U}/2025/08/AichiSkyExpo_livecam_1606×333.gif
 assets/img/parking-info.gif {U}/2025/09/parking-info3-1.gif
 assets/img/walk-video.jpg https://i.ytimg.com/vi/zo-Ef1f-azg/hqdefault.jpg
 """.replace("{U}", "https://www.aichiskyexpo.com/wp-content/uploads")
+
+
+def access_summary(lang, pre):
+    """Compact access block for the top page: three entry tiles into the access page."""
+    a = AC[lang]
+    base = "access/"
+    icons = {"trans": "train", "airport": "walk", "car": "car"}
+    photos = {"trans": "walk1.jpg", "airport": "walk6.jpg", "car": "car1.jpg"}
+    leads = {"ja": {"trans": "飛行機・電車・新幹線・高速船・バス", "airport": "名鉄 中部国際空港駅から7ステップ", "car": "自家用車・タクシー・駐車場"},
+             "en": {"trans": "Air, train, Shinkansen, ferry, bus", "airport": "7 steps from the Meitetsu station", "car": "Private car, taxi and parking"}}[lang]
+    tiles = "".join(
+        f'<a class="card atile rv" href="{base}#{k}"><div class="ph"><img src="{pre}assets/img/{photos[k]}" alt="" loading="lazy"></div>'
+        f'<div class="glass">{ICONS[icons[k]]}<div><h3>{e(n)}</h3><p>{e(leads[k])}</p></div></div></a>'
+        for k, n in a["tabsH"])
+    return f'<div class="grid g3 atiles">{tiles}</div>'
+
+
+def access_page(lang, shell, T):
+    t = T[lang]
+    pre = "../" if lang == "ja" else "../../"
+    title = "アクセス" if lang == "ja" else "Access"
+    desc = t["accP"]
+    body = f'''
+<section class="phero small" aria-label="{e(title)}"><div class="ph"><img src="{pre}assets/img/walk4.jpg" alt="" width="758" height="506"></div>
+ <div class="hero-glass"><nav class="crumbs"><a href="../">{"トップ" if lang == "ja" else "Home"}</a> › <span>{e(title)}</span></nav><h1>{e(title)}</h1><p>{e(desc)}</p></div></section>
+<div class="wrap sec" style="padding-top:28px">
+ <div class="access-top">
+  <div class="quick rv"><span>{e(t["q1a"])}</span><span class="big">5<small style="font-size:.4em"> min</small></span><strong>{e(t["q1b"])}</strong></div>
+  <div class="quick rv" style="background:var(--blue)"><span>{e(t["q2a"])}</span><span class="big">28<small style="font-size:.4em"> min</small></span><strong>{e(t["q2b"])}</strong></div>
+ </div>
+ {access_block(lang, pre)}
+ <div class="mapbox rv"><address><strong>Aichi Sky Expo {e(t["official"])}</strong><br>{e(t["addr"])}<br>TEL <a href="tel:+81569382361">0569-38-2361</a> / FAX 0569-38-2371</address>
+  <a class="btn btn-n" href="https://www.google.com/maps/search/?api=1&query=Aichi+Sky+Expo" target="_blank" rel="noopener">Google Map</a></div>
+</div>'''
+    ja_href, en_href = ("./", "../en/access/") if lang == "ja" else ("../../access/", "./")
+    org = pre + ("organizer-top/" if lang == "ja" else "en/organizer-top-en/")
+    return shell(t, lang, pre, "../", ja_href, en_href, org, "access/", title + " | Aichi Sky Expo", desc, "assets/img/walk4.jpg", body)

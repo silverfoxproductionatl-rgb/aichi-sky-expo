@@ -4,7 +4,7 @@ Edit content in content.py, then run:  python3 build/build.py"""
 import html, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from content import SITE, T, ICONS
-from access import access_block
+from access import access_block, access_summary, access_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 VER = SITE["version"]  # cache-busting query for CSS/JS
@@ -152,7 +152,7 @@ def page(lang):
  <div class="hero-glass">
   <h1>{t["h1"]}</h1>
   <p>{e(t["heroLead"])}</p>
-  <div class="btns"><a class="btn btn-w" href="{'organizer-top/' if lang == 'ja' else 'organizer-top-en/'}">{e(t["forOrg"])}</a><a class="btn btn-g" href="#access">{e(t["forVis"])}</a></div>
+  <div class="btns"><a class="btn btn-w" href="{'organizer-top/' if lang == 'ja' else 'organizer-top-en/'}">{e(t["forOrg"])}</a><a class="btn btn-g" href="access/">{e(t["forVis"])}</a></div>
  </div>
  <span class="scroll-cue" aria-hidden="true">SCROLL</span>
 </section>
@@ -195,12 +195,12 @@ def page(lang):
 </div></section>
 
 <section class="sec" id="access"><div class="wrap">
- <div class="sec-h"><div><h2>{e(t["accH"])}</h2><p>{e(t["accP"])}</p></div><a class="more" href="{t["accMore"]}" target="_blank" rel="noopener">{e(t["accMoreL"])}</a></div>
+ <div class="sec-h"><div><h2>{e(t["accH"])}</h2><p>{e(t["accP"])}</p></div><a class="more" href="access/">{e(t["accMoreL"])}</a></div>
  <div class="access-top">
   <div class="quick rv"><span>{e(t["q1a"])}</span><span class="big">5<small style="font-size:.4em"> min</small></span><strong>{e(t["q1b"])}</strong></div>
   <div class="quick rv" style="background:var(--blue)"><span>{e(t["q2a"])}</span><span class="big">28<small style="font-size:.4em"> min</small></span><strong>{e(t["q2b"])}</strong></div>
  </div>
-{access_block(lang, pre)}
+{access_summary(lang, pre)}
  <div class="mapbox rv"><address><strong>Aichi Sky Expo {e(t["official"])}</strong><br>{e(t["addr"])}<br>TEL <a href="tel:+81569382361">0569-38-2361</a> / FAX 0569-38-2371</address>
   <a class="btn btn-n" href="https://www.google.com/maps/search/?api=1&query=Aichi+Sky+Expo" target="_blank" rel="noopener">Google Map</a></div>
 </div></section>
@@ -221,7 +221,7 @@ def page(lang):
 
 
 from organizer import org_page
-from access import access_block, ASSETS as ACCESS_ASSETS
+from access import access_block, access_summary, access_page, ASSETS as ACCESS_ASSETS
 
 
 
@@ -230,7 +230,8 @@ if __name__ == "__main__":
     gen, have = generate(shell, contact_sec) if (ROOT / "content/site/_index.json").exists() else ({}, set())
     pages = {"index.html": page("ja"), "en/index.html": page("en"),
              "organizer-top/index.html": org_page("ja", shell, photo_card, contact_sec),
-             "en/organizer-top-en/index.html": org_page("en", shell, photo_card, contact_sec)}
+             "en/organizer-top-en/index.html": org_page("en", shell, photo_card, contact_sec),
+             "access/index.html": access_page("ja", shell, T), "en/access/index.html": access_page("en", shell, T)}
     if have:
         for rel in list(pages):
             pages[rel] = link_fix(pages[rel], have, "../" * rel.count("/"))

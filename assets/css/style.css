@@ -265,6 +265,14 @@ img.broken{visibility:hidden}
 .bn.big{aspect-ratio:2/1}.bn.strip{aspect-ratio:1606/333}
 @media(max-width:700px){.banners.strip{grid-template-columns:1fr}}
 
+.atiles{margin-top:var(--gap)}
+.atile{text-decoration:none;color:inherit}
+.atile .ph{aspect-ratio:16/9}
+.atile .glass{display:flex;align-items:center;gap:12px;min-height:0}
+.atile svg{flex:none;width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.6;transition:transform .35s var(--spring)}
+.atile:hover svg{transform:translateX(4px) rotate(-6deg)}
+@media(max-width:700px){.atiles{--cols:1}.atile .ph{aspect-ratio:21/9}}
+
 /* ---------- ORGANIZER PAGE ---------- */
 .phero{position:relative;height:clamp(300px,46vh,460px);color:#fff;overflow:hidden}
 .phero .ph{position:absolute;inset:0}
