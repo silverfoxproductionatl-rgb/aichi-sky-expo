@@ -28,5 +28,13 @@ assets/img/car2.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/step
 assets/img/car3.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg
 assets/img/airport.jpg https://www.aichiskyexpo.com/wp-content/uploads/2025/02/erabare03-01.jpg
 assets/img/taxi.png https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi1.png
+assets/img/gal-hall-a3.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ホールA-3.jpg
+assets/img/gal-hall-d2.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ホールD-2.jpg
+assets/img/gal-hall-d4.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ホールD-4.jpg
+assets/img/gal-hall-e.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ホールE.jpg
+assets/img/gal-hall-f.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ホールF.jpg
+assets/img/gal-loading.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/ローディングエリア.jpg
+assets/img/gal-common2.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/共用部-2.jpg
+assets/img/gal-common.jpg https://www.aichiskyexpo.com/wp-content/uploads/2026/01/共用部.jpg
 assets/img/film-poster.jpg https://i.ytimg.com/vi/mP692ZG3vxc/hqdefault.jpg
 assets/video/signage-vertical.mp4 https://silverfoxpro.com/wp-content/uploads/2026/12/aichi-sky-expo-vertical.mp4

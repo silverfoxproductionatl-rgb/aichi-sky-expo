@@ -4,7 +4,7 @@
 A = "https://www.aichiskyexpo.com"
 
 SITE = {
-    "version": "20261207c",
+    "version": "20261207d",
     "url": "https://silverfoxproductionatl-rgb.github.io/aichi-sky-expo/",
     "yt": "mP692ZG3vxc",
     "sns": [("Instagram", "https://www.instagram.com/aichi_sky_expo_official/"), ("YouTube", "https://www.youtube.com/@aichiskyexpo6957"),
