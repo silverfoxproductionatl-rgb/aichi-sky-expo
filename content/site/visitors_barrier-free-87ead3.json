@@ -1,0 +1,140 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/barrier-free/",
+"path": "/visitors/barrier-free/",
+"lang": "ja",
+"kind": "page",
+"title": "バリアフリー情報",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "バリアフリー情報"
+},
+{
+"t": "p",
+"h": "－ フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"フロアマップ・館内サービス - バリアフリー情報"
+]
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/floormap/\">フロアマップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/foodcourt/\">フードコート・カフェ・ショップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/storageservice/\">コインロッカー</a>",
+"<a href=\"https://www.aichiskyexpo.com/wifiservice/\">Wi-Fiサービス</a>",
+"バリアフリー情報"
+]
+},
+{
+"t": "p",
+"h": "バリアフリーについて"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/toiletanime-2048x1645.gif",
+"alt": "",
+"href": "",
+"local": "assets/site/acf22ba697eab134.gif"
+},
+{
+"t": "h",
+"l": 2,
+"x": "サービス"
+},
+{
+"t": "h",
+"l": 4,
+"x": "車いすの無料レンタル"
+},
+{
+"t": "p",
+"h": "総合案内（モール中央）に施設内専用の貸出車いす(無料・4台)がございます。<br>※事前予約は受け付けておりません。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "駐車場"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-parking.jpg",
+"alt": "授乳室／ベビーシート",
+"href": "",
+"local": "assets/site/41d8fe2475596a2f.jpg"
+},
+{
+"t": "p",
+"h": "第１駐車場（有料）内に障がい者用（40台）、ヘルプマーク用（３台）があります。<br>当施設は障がい者用駐車場から館内各エントランスまで段差がないバリアフリーの設計となっております。<br>※事前予約は受け付けておりません。"
+},
+{
+"t": "btn",
+"x": "駐車場情報はこちら",
+"href": "https://www.aichiskyexpo.com/parking/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "多目的トイレ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-toilet.jpg",
+"alt": "多目的トイレ",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/toiletanime1.gif",
+"local": "assets/site/7cad7259d6c4d949.jpg"
+},
+{
+"t": "p",
+"h": "展示ホールA〜Fに各3箇所、会議室エリアに1箇所ございます。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "授乳室／ベビーシート"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-baby.jpg",
+"alt": "授乳室／ベビーシート",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/junyu.gif",
+"local": "assets/site/dac1cfc2e990716a.jpg"
+},
+{
+"t": "p",
+"h": "お子様をお連れのお客様にも安心してご利用いただけるよう配慮しております。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

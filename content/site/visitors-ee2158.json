@@ -1,0 +1,724 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/",
+"path": "/visitors/",
+"lang": "ja",
+"kind": "page",
+"title": "来場者向けTOP",
+"desc": "",
+"image": "",
+"date": "2026-12-04",
+"blocks": [
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.youtube.com/@aichiskyexpo6957\"></a>",
+"<a href=\"https://www.facebook.com/Aichi.Sky.Expo/\"></a>",
+"<a href=\"https://x.com/Aichi_Sky_Expo\"></a>",
+"<a href=\"https://www.linkedin.com/company/aichi-sky-expo/\"></a>"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo © All rights reserved"
+},
+{
+"t": "p",
+"h": "===== Hero v2 (centered title & CTA / SVG icon file / SP break) ====="
+},
+{
+"t": "p",
+"h": "画像を差し替え"
+},
+{
+"t": "h",
+"l": 2,
+"x": "名古屋駅から 名鉄利用で最速 28 分 中部国際空港から徒歩で 5 分"
+},
+{
+"t": "btn",
+"x": "アクセス情報はこちら",
+"href": "https://www.aichiskyexpo.com/access/"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "第20回アジア競技大会開催に伴う館内設備の利用制限について"
+},
+{
+"t": "p",
+"h": "重要なお知らせ"
+},
+{
+"t": "p",
+"h": "イベント情報"
+},
+{
+"t": "p",
+"h": "右上ナビ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/07/名称未設定のデザイン-4.png",
+"alt": "第64回　技能五輪全国大会",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/ea0e69bbf5a7d027.png"
+},
+{
+"t": "p",
+"h": "2026.12.04 (Fri) - 2026.12.07 (Mon)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第64回 技能五輪全国大会"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/高校生ロボットSIリーグ.png",
+"alt": "第5回高校生ロボットシステムインテグレーション競技会/あいちロボフェス",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/7ceb7a580b58967b.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.13 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第5回高校生ロボットシステムインテグレーション競技会/あいちロボフェス"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/06/名称未設定のデザイン-1.png",
+"alt": "M!LK ARENA TOUR 2026-2027「シャカリキ レボリューション」",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/822198293c0c89f5.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.13 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "M!LK ARENA TOUR 2026-2027「シャカリキ レボリューション」"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/06/名称未設定のデザイン-2.png",
+"alt": "第14回全国少年少女チャレンジ創造コンテスト",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/ebc308c31d52db07.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.12 (Sat)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第14回全国少年少女チャレンジ創造コンテスト"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/JMoF_1.png",
+"alt": "JMoF 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/4b8b30c02da69506.png"
+},
+{
+"t": "p",
+"h": "2027.01.08 (Fri) - 2027.01.10 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "JMoF 2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/Wan-Wonder-Fes.png",
+"alt": "Wan! wonder FES",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/357c14997ba5dd64.png"
+},
+{
+"t": "p",
+"h": "2027.01.10 (Sun) - 2027.01.10 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Wan! wonder FES"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/名称未設定のデザイン-3.png",
+"alt": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/35bab69d8bc35001.png"
+},
+{
+"t": "p",
+"h": "2027.01.15 (Fri) - 2027.01.17 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/03/800×600-HPビジュアル-2.png",
+"alt": "ユニアリフェスティバル 26-27",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/9332e5d8d7cee690.png"
+},
+{
+"t": "p",
+"h": "2027.01.16 (Sat) - 2027.01.16 (Sat)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ユニアリフェスティバル 26-27"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/STARGLOW-1.png",
+"alt": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn –",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/17faaa5bdf64116e.png"
+},
+{
+"t": "p",
+"h": "2027.01.30 (Sat) - 2027.01.31 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn –"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/1.png",
+"alt": "GLAY ARENA TOUR 2026-2027 “EXOFIRE”",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/ae3695eb65b47e9e.png"
+},
+{
+"t": "p",
+"h": "2027.02.06 (Sat) - 2027.02.07 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "GLAY ARENA TOUR 2026-2027 “EXOFIRE”"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/名称未設定のデザイン.png",
+"alt": "プレイヤーズコンベンション　愛知2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/0daab240b4a28055.png"
+},
+{
+"t": "p",
+"h": "2027.02.06 (Sat) - 2027.02.07 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "プレイヤーズコンベンション 愛知2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/レプタイルズ.png",
+"alt": "ジャパンレプタイルズショー in 愛知",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/9f9396d45e9e3212.png"
+},
+{
+"t": "p",
+"h": "2027.02.13 (Sat) - 2027.02.14 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ジャパンレプタイルズショー in 愛知"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/Travis-Japan.png",
+"alt": "Travis Japan Concert Tour 2027 Jewelry Basket",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/68a4c220be25d602.png"
+},
+{
+"t": "p",
+"h": "2027.02.20 (Sat) - 2027.02.21 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Travis Japan Concert Tour 2027 Jewelry Basket"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/07/名称未設定のデザイン.png",
+"alt": "デュエル・マスターズ　25周年ツアー",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/c9bf3550537ca5e5.png"
+},
+{
+"t": "p",
+"h": "2027.02.28 (Sun) - 2027.02.28 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "デュエル・マスターズ 25周年ツアー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/09/Rumble-JAG.png",
+"alt": "RUMBLE×JAG 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202703",
+"local": "assets/site/d54092791dcb7e53.png"
+},
+{
+"t": "p",
+"h": "2027.03.13 (Sat) - 2027.03.14 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "RUMBLE×JAG 2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/名称未設定のデザイン.png",
+"alt": "Creepy Nuts ONEMAN TOUR 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202703",
+"local": "assets/site/b9440964880e3d8e.png"
+},
+{
+"t": "p",
+"h": "2027.03.20 (Sat) - 2027.03.21 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Creepy Nuts ONEMAN TOUR 2027"
+},
+{
+"t": "p",
+"h": "下部コントロール：左に再生/停止、右にドット"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/ase-event/\">イベント一覧へ</a>"
+},
+{
+"t": "p",
+"h": "アクセス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"名古屋駅から名鉄利用で最速 28 分",
+"中部国際空港から徒歩で 5 分"
+]
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/VuJWMGMTcVqfeW6K6\">Google Map</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#koukyo\">公共交通機関でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#toho\">空港からの徒歩案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#car\">車でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/parking/\">駐車場情報・ライブカメラ</a>"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/transport.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/34f26a9f5de069ea.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/walk.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/008c88856c4a6152.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/car.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/662c577fa9ed7d97.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/p.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/68c74f6b04241af6.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/chitahanto-map412.png",
+"alt": "chitahanto-map412",
+"href": "",
+"local": "assets/site/3900883bd1394bb1.png"
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/VuJWMGMTcVqfeW6K6\">Google Map</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#koukyo\">公共交通機関でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#toho\">空港からの徒歩案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#car\">車でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/parking/\">駐車場情報・ライブカメラ</a>"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/transport.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/34f26a9f5de069ea.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/walk.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/008c88856c4a6152.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/car.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/662c577fa9ed7d97.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/p.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/68c74f6b04241af6.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "p",
+"h": "上段：全幅（フロアマップ）"
+},
+{
+"t": "btn",
+"x": "フロアマップ",
+"href": "https://www.aichiskyexpo.com/visitors/floormap/"
+},
+{
+"t": "p",
+"h": "下段：4分割"
+},
+{
+"t": "btn",
+"x": "フードコート・ カフェ・ ショップ",
+"href": "https://www.aichiskyexpo.com/visitors/foodcourt/"
+},
+{
+"t": "btn",
+"x": "Wi-Fiサービス",
+"href": "https://www.aichiskyexpo.com/visitors/wifiservice/"
+},
+{
+"t": "btn",
+"x": "バリアフリー 情報",
+"href": "https://www.aichiskyexpo.com/visitors/barrier-free/"
+},
+{
+"t": "btn",
+"x": "コインロッカー",
+"href": "https://www.aichiskyexpo.com/visitors/storageservice/"
+},
+{
+"t": "p",
+"h": "周辺情報"
+},
+{
+"t": "p",
+"h": "PC(>=1024px) 3カラム版の縦線復活（レストランとコンビニの間）"
+},
+{
+"t": "p",
+"h": "=== 3カラム版：縦線が消える問題の最終上書き（強制リセット→再指定） ==="
+},
+{
+"t": "p",
+"h": "=============================\n★ 3カラム版のみ（独立スニペット）\n- PC: 3列 / TB: 2列 / SP: 1列\n- 外枠1px、セルは「上・左」だけ描画 → 二重線なし\n- 先頭行/列の線は消去して列間の縦線を確実に表示\n================================"
+},
+{
+"t": "btn",
+"x": "ホテル情報",
+"href": "https://www.aichiskyexpo.com/visitors/hotel-list/"
+},
+{
+"t": "btn",
+"x": "レストラン情報",
+"href": "https://www.aichiskyexpo.com/visitors/restaurant_list/"
+},
+{
+"t": "btn",
+"x": "コンビニ情報",
+"href": "https://www.aichiskyexpo.com/visitors/convenience/"
+},
+{
+"t": "p",
+"h": "よくある質問"
+},
+{
+"t": "h",
+"l": 4,
+"x": "駐車場はありますか？料金はいくらですか？"
+},
+{
+"t": "p",
+"h": "駐車場情報をご覧ください。"
+},
+{
+"t": "btn",
+"x": "駐車場情報へ",
+"href": "https://www.aichiskyexpo.com/parking/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "障がい者用の駐車場はありますか？予約はできますか？"
+},
+{
+"t": "p",
+"h": "第１駐車場（有料）内に障がい者用（40台）、ヘルプマーク用（３台）があります。ご予約はお受けしておりませんのでご了承ください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "車いすは借りられますか？"
+},
+{
+"t": "p",
+"h": "総合案内（モール中央）に施設内専用の貸出車いす(無料・5台)がございます。介助式車椅子で後ろから介助者が押して動くタイプです。 お付き添いサービスはございません。ご予約はお受けしておりませんのでご了承ください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "空港の駐車場に止めましたが、割引できないですか？"
+},
+{
+"t": "p",
+"h": "当施設をご利用のお客様は、割引が受けられます。中部国際空港駐車場については、駐車券を当館総合案内にご提示ください。但し、割引率などは空港駐車場にお尋ね下さい。精算に関しては、空港駐車場の精算機でのみお支払い頂けます。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/faq/\">よくある質問一覧へ</a>"
+},
+{
+"t": "p",
+"h": "お知らせ"
+},
+{
+"t": "p",
+"h": "2026/11/12"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e9%a7%90%e8%bb%8a%e5%a0%b4%e5%88%a9%e7%94%a8%e5%88%b6%e9%99%90%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%8812%e6%9c%8814%e6%97%a5%ef%bd%9e24%e6%97%a5%ef%bc%89/\">駐車場利用制限のお知らせ（12月14日～24日）</a>"
+},
+{
+"t": "p",
+"h": "2026/04/07"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e5%90%8d%e5%8f%a4%e5%b1%8b%e3%83%a2%e3%83%bc%e3%82%bf%e3%83%bc%e3%82%b5%e3%82%a4%e3%82%af%e3%83%ab%e3%82%b7%e3%83%a7%e3%83%bc-%e3%83%90%e3%82%a4%e3%82%af%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%ae%e3%81%94/\">名古屋モーターサイクルショー バイク駐車場のご案内</a>"
+},
+{
+"t": "p",
+"h": "2025/11/20"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e3%80%8c2025%e5%b9%b411%e6%9c%881%e6%97%a5%e3%81%8b%e3%82%8911%e6%9c%8812%e6%97%a5%e3%81%ae%e9%96%93%e3%81%ab%e9%9a%9c%e3%81%8c%e3%81%84%e8%80%85%e5%89%b2%e5%bc%95%e9%81%a9%e7%94%a8%e3%81%95%e3%82%8c/\">「2025年11月1日から11月12日の間に障がい者割引適用されたお客様へのご案内」</a>"
+},
+{
+"t": "p",
+"h": "2025/10/09"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e3%80%8c2025%e5%b9%b49%e6%9c%8813%e6%97%a5%e3%81%8b%e3%82%899%e6%9c%8815%e6%97%a5%e3%81%ae%e9%96%93%e3%81%ab%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%82%92%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ae%e3%81%8a%e5%ae%a2/\">「2025年9月13日から9月15日の間に駐車場をご利用のお客様へのご案内」</a>"
+},
+{
+"t": "p",
+"h": "2025/10/09"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/10%e6%9c%8811%e6%97%a5%e3%81%8b%e3%82%8913%e6%97%a5%e3%80%81%e3%81%aa%e3%82%89%e3%81%b3%e3%81%ab11%e6%9c%881%e6%97%a5%e3%81%8b%e3%82%893%e6%97%a5%e3%81%be%e3%81%a7%e3%81%ae%e9%a7%90%e8%bb%8a%e6%96%99/\">10月11日から13日、ならびに11月1日から3日までの駐車料金の取り扱いについて</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/allnews/visitor-info/\">来場者の方向けお知らせ一覧へ</a>"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokonameshatoru-banner.jpg",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/62/",
+"local": "assets/site/4a4b0e251e6c0c19.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/omotenashi202505-1.gif",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/55/",
+"local": "assets/site/6018aafd9c5149e8.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokomice.gif",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/",
+"local": "assets/site/74b2c736cff9a01b.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/asia-orpara1.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/11/アジア大会期間のお知らせ_改.pdf",
+"local": "assets/site/74247c9dea0e2fb4.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/AichiSkyExpo_livecam_1606×333.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/e799c649e2e68839.gif"
+}
+],
+"imageLocal": ""
+}

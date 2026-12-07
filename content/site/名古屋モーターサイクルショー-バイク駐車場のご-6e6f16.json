@@ -1,0 +1,40 @@
+{
+"url": "https://www.aichiskyexpo.com/名古屋モーターサイクルショー-バイク駐車場のご/",
+"path": "/名古屋モーターサイクルショー-バイク駐車場のご/",
+"lang": "ja",
+"kind": "post",
+"title": "名古屋モーターサイクルショー バイク駐車場のご案内",
+"desc": "",
+"image": "",
+"date": "2026-04-07",
+"blocks": [
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/04/バイク駐車場ご案内修正版2026_11.jpg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2026/04/バイク駐車場ご案内修正版2026_11.jpg",
+"local": "assets/site/af9347ea612c8d8a.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/04/バイク駐車場ご案内修正版2026_12.jpg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2026/04/バイク駐車場ご案内修正版2026_12.jpg",
+"local": "assets/site/e17f0fe192760ef6.jpg"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2026/04/バイク駐車場ご案内修正版2026-1.pdf\">名古屋モーターサイクルショー バイク駐車場のご案内[PDF:1.78 MB]</a>"
+},
+{
+"t": "p",
+"h": "Share"
+},
+{
+"t": "btn",
+"x": "お知らせ一覧へ",
+"href": "https://www.aichiskyexpo.com/allnews/"
+}
+],
+"imageLocal": ""
+}

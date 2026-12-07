@@ -1,0 +1,179 @@
+{
+"url": "https://www.aichiskyexpo.com/en/site-management-policy/",
+"path": "/en/site-management-policy/",
+"lang": "en",
+"kind": "page",
+"title": "Site Management Policy",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Site Management Policy"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/\">TOP</a>",
+"Site Management Policy"
+]
+},
+{
+"t": "h",
+"l": 5,
+"x": "Disclaimer"
+},
+{
+"t": "p",
+"h": "Please be aware that Aichi International Convention & Exhibition Center Co., Ltd. (hereinafter referred to as the “Company”) may change or discontinue the information posted on this website without prior notice. Although we take the utmost care in posting information and materials on this website, we do not guarantee the accuracy or completeness of the posted information. In no event shall the Company be liable for any damages or losses incurred by users based on information obtained from this website."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Copyrights and Trademarks"
+},
+{
+"t": "p",
+"h": "All text, illustrations, logos, photographs, videos, software, and other information on this website is copyrighted by Aichi Prefecture or our company."
+},
+{
+"t": "p",
+"h": "Unless permitted by copyright law, such as personal use, this information cannot be used (including duplication, modification, distribution, public transmission, etc.) without the prior permission of the copyright holder."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Links"
+},
+{
+"t": "p",
+"h": "About the link to this site"
+},
+{
+"t": "p",
+"h": "In principle, links to this site are free, regardless of whether they are for profit or non-profit. However, please refrain from setting links that fall under or may fall under any of the following."
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"A website that contains content intended to slander Aichi Prefecture, our company, other companies (persons), or other organizations, or to damage their credibility.",
+"A website that infringes on or may infringe on intellectual property rights such as copyrights, trademark rights, property, privacy, portrait rights, and other rights of Aichi Prefecture, our company, or other companies (persons) and other organizations.",
+"A Websites that makes it unclear that they are the Company’s content and may mislead third parties, such as when the website is displayed within a frame (be sure to set the link in such a way that the screen switches completely to the website or a new browser window opens and the website is displayed).",
+"In addition to the above items, acts that violate laws, ordinances, rules, or public order and morals, or websites that may interfere with the operation of this site."
+]
+},
+{
+"t": "p",
+"h": "It is not permitted to link using our logo owned by Aichi Prefecture without permission. We do not allow links in a way that misleads the source of the information.<br>Please note that the URL of this site is subject to change without prior notice."
+},
+{
+"t": "h",
+"l": 6,
+"x": "Other"
+},
+{
+"t": "p",
+"h": "Please note that we are not responsible for any damages or complaints related to the link."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Recommended environment"
+},
+{
+"t": "p",
+"h": "We recommend the following browsers for safer and more comfortable use on this site."
+},
+{
+"t": "p",
+"h": "<strong>For</strong><strong>Windows</strong> users"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Microsoft Edge latest version",
+"Mozilla Firefox latest version",
+"Google Chrome latest version"
+]
+},
+{
+"t": "p",
+"h": "<strong>For</strong> <strong>Mac</strong> users"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Safari latest version",
+"Mozilla Firefox latest version",
+"Google Chrome latest version"
+]
+},
+{
+"t": "p",
+"h": "<strong>For smartphones / tablets / iOS</strong>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Safari latest version",
+"Google Chrome latest version"
+]
+},
+{
+"t": "p",
+"h": "<strong>For smartphones / tablets / Android</strong>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Safari latest version",
+"Android Browser latest version",
+"Google Chrome latest version"
+]
+},
+{
+"t": "h",
+"l": 5,
+"x": "Plugin"
+},
+{
+"t": "p",
+"h": "Adobe Reader (Acrobat Reader 7.0 or higher) is required to view and print PDF files."
+},
+{
+"t": "h",
+"l": 5,
+"x": "JavaScript"
+},
+{
+"t": "p",
+"h": "This site uses JavaScript in some content for more comfortable use."
+},
+{
+"t": "p",
+"h": "Please note that if JavaScript is not turned on (enabled) in your browser settings, it may not be displayed correctly or you may not be able to operate it."
+},
+{
+"t": "h",
+"l": 5,
+"x": "SSL"
+},
+{
+"t": "p",
+"h": "This site uses SSL encrypted communication (secure socket layer) for some services to improve the security level."
+},
+{
+"t": "p",
+"h": "To use the applicable service, your web browser must support 128-bit SSL.<br>By using a web browser that supports security functions, personal information such as the real name, address, or telephone number entered by the customer is automatically encrypted and sent and received.<br>Even if the transmitted data is intercepted by a third party, there is no concern that the content will be stolen.<br>In addition, the site may not be available due to firewall settings. For details on SSL and browser compatibility, refer to the DigiCert website."
+}
+],
+"imageLocal": ""
+}

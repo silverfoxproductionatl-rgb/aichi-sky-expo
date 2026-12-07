@@ -1,0 +1,267 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/ws-traffic/",
+"path": "/en/organizer-top-en/ws-traffic/",
+"lang": "en",
+"kind": "page",
+"title": "Traffic Information",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Traffic Information"
+},
+{
+"t": "p",
+"h": "－Welcome Support"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Welcome Support - Traffic Information"
+]
+},
+{
+"t": "p",
+"h": "Welcome support"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hojokin/\">Subsidy Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hotel/\">Hotel Benefits</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-restaurant/\">Restaurant Information</a>",
+"Traffic Information",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-media/\">Advertising</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-tourist/\">Tourism Infomation</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/welcomesupport-contact/\">Welcome Support Contact</a>"
+]
+},
+{
+"t": "p",
+"h": "Transportation Information for Organizers"
+},
+{
+"t": "p",
+"h": "We introduce the service information provided by local taxi and bus companies."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Free Shuttle Bus Information"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/20250814_とこなめ観光ナビ_トコナメシャトル_バナー.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/5970f9c1b7015a2f.jpg"
+},
+{
+"t": "p",
+"h": "The convenient free shuttle bus “TOKONAME SHUTTLE” is available every day, offering direct service from Aichi Sky Expo (Aichi International Exhibition Center) to downtown Tokoname!"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.tokoname-kankou.net/mice/news/detail/62/\">TOKONAME SHUTTLE Details</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Taxi service information"
+},
+{
+"t": "p",
+"h": "We will update it from time to time based on the service information provided by the taxi companies in the surrounding area."
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Meitetsu taxi"
+]
+},
+{
+"t": "p",
+"h": "Fixed-rate plan available. Charter options available."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/ws-taxi-meitetsu.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/b982e361d1269f95.jpg"
+},
+{
+"t": "p",
+"h": "Operating Company"
+},
+{
+"t": "p",
+"h": "Meitetsu Chita Taxi Co., Ltd."
+},
+{
+"t": "p",
+"h": "Phone Number"
+},
+{
+"t": "p",
+"h": "0569-37-1112"
+},
+{
+"t": "p",
+"h": "Official Website"
+},
+{
+"t": "p",
+"h": "<a href=\"http://www.chitataxi.co.jp/\">http://www.chitataxi.co.jp/</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Anzen taxi"
+]
+},
+{
+"t": "p",
+"h": "Fixed-rate plan available. Charter options available."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/ws-taxi-anzen.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/ec50cf02185971dd.jpg"
+},
+{
+"t": "p",
+"h": "Operating Company"
+},
+{
+"t": "p",
+"h": "Anzen Taxi Co., Ltd."
+},
+{
+"t": "p",
+"h": "Phone Number"
+},
+{
+"t": "p",
+"h": "0569-21-0685"
+},
+{
+"t": "p",
+"h": "Official Website"
+},
+{
+"t": "p",
+"h": "<a href=\"https://handa-anzentx.co.jp/\">https://handa-anzentx.co.jp/</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Sanrei taxi"
+]
+},
+{
+"t": "p",
+"h": "Fixed-rate plan available. Charter options available."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/ws-taxi-meitetsu.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/b982e361d1269f95.jpg"
+},
+{
+"t": "p",
+"h": "Operating Company"
+},
+{
+"t": "p",
+"h": "Sanrei Taxi Co., Ltd."
+},
+{
+"t": "p",
+"h": "Phone Number"
+},
+{
+"t": "p",
+"h": "0569-37-1112"
+},
+{
+"t": "p",
+"h": "Official Website"
+},
+{
+"t": "p",
+"h": "<a href=\"https://sanreitokoname.wixsite.com/sanreikoutuutokoname\">https://sanreitokoname.wixsite.com/sanreikoutuutokoname</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Bus Service Information"
+},
+{
+"t": "p",
+"h": "We will update it from time to time based on the service information provided by the surrounding area bus companies."
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Chita bus"
+]
+},
+{
+"t": "p",
+"h": "Shuttle bus available.Chartered bus available."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/ws-bus-chitabus.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/690c6b8c8860f2e7.jpg"
+},
+{
+"t": "p",
+"h": "Operating Company"
+},
+{
+"t": "p",
+"h": "Chita Noriai Co., Ltd."
+},
+{
+"t": "p",
+"h": "Phone Number"
+},
+{
+"t": "p",
+"h": "0569-21-5231"
+},
+{
+"t": "p",
+"h": "Official Website"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.chitabus.co.jp/\">https://www.chitabus.co.jp/</a>"
+},
+{
+"t": "btn",
+"x": "Contact Welcome Support",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/welcomesupport-contact/"
+}
+],
+"imageLocal": ""
+}

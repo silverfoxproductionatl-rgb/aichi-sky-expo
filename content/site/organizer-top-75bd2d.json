@@ -1,0 +1,301 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/",
+"path": "/organizer-top/",
+"lang": "ja",
+"kind": "page",
+"title": "主催者向けトップ",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.youtube.com/@aichiskyexpo6957\"></a>",
+"<a href=\"https://www.facebook.com/Aichi.Sky.Expo/\"></a>",
+"<a href=\"https://x.com/Aichi_Sky_Expo\"></a>",
+"<a href=\"https://www.linkedin.com/company/aichi-sky-expo/\"></a>"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo © All rights reserved"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoが選ばれる理由"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoは日本初の国際空港直結型の国際会議・展示場で、日本唯一の常設の保税展示場です。<br>Aichi Sky Expoはものづくりで世界を大きくリードする地域に位置します。"
+},
+{
+"t": "btn",
+"x": "選ばれる理由一覧はこちら",
+"href": "https://www.aichiskyexpo.com/organizer-top/why_aichi-sky-expo/"
+},
+{
+"t": "p",
+"h": "01"
+},
+{
+"t": "h",
+"l": 2,
+"x": "日本唯一の常設保税展示場"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoは日本唯一の常設保税展示場で、主催者は簡単な手続きで外国製品を展示する展示会などを開催できます。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/feature1.png",
+"alt": "常設保税展示場の写真",
+"href": "",
+"local": "assets/site/c13c2e1fe3c96c31.png"
+},
+{
+"t": "p",
+"h": "02"
+},
+{
+"t": "h",
+"l": 2,
+"x": "日本最大級の広さ"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoは6つの展示ホール、18室の会議室、約36,000㎡の屋外利用地、3,447台の駐車場などを備えた超大型施設です。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/feature2.png",
+"alt": "広大な展示ホールの写真",
+"href": "",
+"local": "assets/site/82b881909b56b6d1.png"
+},
+{
+"t": "p",
+"h": "03"
+},
+{
+"t": "h",
+"l": 2,
+"x": "国際空港直結型展示場"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoは中部国際空港に直結しており、徒歩5分でアクセス可能。国内18都市、海外20都市へ就航しています。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/feature3.png",
+"alt": "空港直結型展示場の写真",
+"href": "",
+"local": "assets/site/902e99643b41ad80.png"
+},
+{
+"t": "p",
+"h": "施設案内"
+},
+{
+"t": "p",
+"h": "20mの天井高を誇る無柱の展示ホールAをはじめ、各10,000㎡の広さを持つ展示ホールB～Fなど、総展示面積50,000㎡を有し、大規模なイベントや試験会場に最適です。また18室の会議室は、最大800㎡に拡張可能な大会議室を含み、企業研修や学会に対応。さらに、約36,000㎡の多目的利用地は野外コンサートや車の試乗会にも利用可能で、多彩なイベントを支えます。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－展示施設案内"
+},
+{
+"t": "p",
+"h": "展示ホールAは高さ20mの無柱空間で、多様なイベントに対応可能。ホールBやCは最大10,000㎡あり、連結して50,000㎡になるため、他にはない一体感のある演出が可能です。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－会議施設案内"
+},
+{
+"t": "p",
+"h": "全18室の会議室は大中小に分類され、多様な用途に対応。大会議室は連結可能で最大800㎡となり、大型スクリーンと音響システムを備え、国際会議から企業研修まで多彩な会議に適しています。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－多目的利用地"
+},
+{
+"t": "p",
+"h": "約36,000㎡の多目的利用地は、野外コンサートや車の試乗会など多様な屋外イベントに利用可能です。搬入車両や大型バスの待機場、屋外レストランやカフェスペースとしてもご利用いただけます。"
+},
+{
+"t": "p",
+"h": "施設全体図"
+},
+{
+"t": "p",
+"h": "各施設の位置を全体図でご確認いただけます。<br>マーカーをクリックすると該当箇所の写真が表示されます。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/ase-floormap-3-0622-scaled.png",
+"alt": "",
+"href": "",
+"local": "assets/site/b97e10aa22294f05.png"
+},
+{
+"t": "p",
+"h": "展示ホールB-F"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/organizer-top/down-layout/\">各種施設レイアウト資料ダウンロードはこちら</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－施設サービス"
+},
+{
+"t": "p",
+"h": "大型厨房施設と提携ケータリングで多様な飲食サービスを提供。ビジネスセンターなどの充実した主催者向けサービスも完備しています。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－施設活用事例"
+},
+{
+"t": "p",
+"h": "過去開催されたコンベンションを元に、会議種別や参加人数規模に合った施設の活用事例を紹介しています。"
+},
+{
+"t": "p",
+"h": "ご利用ガイド"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoの国際的な専門チームが多くのソリューションを提案し、イベントの成功をお手伝いします。"
+},
+{
+"t": "p",
+"h": "1つ目ボックス"
+},
+{
+"t": "btn",
+"x": "ご利用の流れ",
+"href": "https://www.aichiskyexpo.com/organizer-top/useflow/"
+},
+{
+"t": "p",
+"h": "2つ目ボックス"
+},
+{
+"t": "btn",
+"x": "ご利用料金",
+"href": "https://www.aichiskyexpo.com/organizer-top/forusecharge/"
+},
+{
+"t": "p",
+"h": "3つ目ボックス"
+},
+{
+"t": "btn",
+"x": "展示施設・会議室利用照会",
+"href": "https://www.aichiskyexpo.com/organizer-top/contact-foruse/"
+},
+{
+"t": "p",
+"h": "サポートメニュー「Welcome Support」"
+},
+{
+"t": "p",
+"h": "Welcome Supportは、Aichi Sky Expoをご利用になる催事主催者様、出展者様へ提供する特別支援メニューです。<br> 補助金情報やホテル特典を紹介しています。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Aichi Sky Expo利用促進補助金情報"
+},
+{
+"t": "p",
+"h": "催事開催を支援することを目的とした補助金制度です。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "ホテル特典"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo近隣エリアで、催事主催者向けに特典のあるホテルを紹介します。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "レストラン情報"
+},
+{
+"t": "h",
+"l": 2,
+"x": "主催者向けの交通情報"
+},
+{
+"t": "h",
+"l": 2,
+"x": "広告掲載の情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/organizer-top/welcomesupport-contact/\">Welcome Supportのお問い合わせはこちら</a>"
+},
+{
+"t": "p",
+"h": "資料ダウンロード"
+},
+{
+"t": "p",
+"h": "イベント計画に必要な各種資料をこちらからダウンロードいただけます。 <br>施設概要、レイアウト、申請書類など、目的に応じた資料をご利用ください。"
+},
+{
+"t": "p",
+"h": "1行目"
+},
+{
+"t": "btn",
+"x": "Aichi Sky Expoへ提出資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-forase/"
+},
+{
+"t": "btn",
+"x": "他の機関へ提出資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-forother/"
+},
+{
+"t": "p",
+"h": "2行目"
+},
+{
+"t": "btn",
+"x": "各種施設レイアウト資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/down-layout/"
+},
+{
+"t": "btn",
+"x": "各種料金表資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-charge/"
+},
+{
+"t": "p",
+"h": "3行目（右カラムは空）"
+},
+{
+"t": "btn",
+"x": "パンフレット資料などのダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-pamphlet/"
+}
+],
+"imageLocal": ""
+}

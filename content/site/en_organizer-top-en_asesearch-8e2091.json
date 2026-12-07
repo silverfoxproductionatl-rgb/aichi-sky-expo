@@ -1,0 +1,35 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/asesearch/",
+"path": "/en/organizer-top-en/asesearch/",
+"lang": "en",
+"kind": "page",
+"title": "Search",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Search"
+},
+{
+"t": "p",
+"h": "－Search"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Search"
+]
+},
+{
+"t": "p",
+"h": "Search for:"
+}
+],
+"imageLocal": ""
+}

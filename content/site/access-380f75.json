@@ -1,0 +1,474 @@
+{
+"url": "https://www.aichiskyexpo.com/access/",
+"path": "/access/",
+"lang": "ja",
+"kind": "page",
+"title": "アクセス",
+"desc": "",
+"image": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "アクセス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"お知らせ"
+]
+},
+{
+"t": "map",
+"src": "https://maps.google.com/maps?q=%E6%84%9B%E7%9F%A5%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%B1%95%E7%A4%BA%E5%A0%B4%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&t=m&z=16&output=embed&iwloc=near"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo 愛知県国際展示場"
+},
+{
+"t": "p",
+"h": "〒479-0881<br>愛知県常滑市セントレア5丁目10番1号"
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/VuJWMGMTcVqfeW6K6\">Google Map</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/parking/\">駐車場情報はこちら</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/access/#koukyo\">公共交通機関でのアクセス</a> <a href=\"https://www.aichiskyexpo.com/access/#toho\">空港からの徒歩案内</a> <a href=\"https://www.aichiskyexpo.com/access/#car\">車でのアクセス</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "公共交通機関でのアクセス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-de638c96b15a41674bcc\">飛行機でお越しの方</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-e49ba026b15a41674bcc\">電車でお越しの方</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-cb1f15e6b15a41674bcc\">新幹線でお越しの方</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-e5e63576b15a41674bcc\">高速船でお越しの方</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-16499626b15a41674bcc\">バスでお越しの方</a>"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"飛行機でお越しの方"
+]
+},
+{
+"t": "p",
+"h": "飛行機でお越しの場合は中部国際空港セントレアの便をご利用ください。中部国際空港セントレアから徒歩5分です。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/access-plane.png",
+"alt": "名鉄名古屋駅から中部国際空港駅までの案内図",
+"href": "",
+"local": "assets/site/abfa37a321b1495e.png"
+},
+{
+"t": "btn",
+"x": "フライト検索へ",
+"href": "https://www.centrair.jp/flight/search/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"電車でお越しの方"
+]
+},
+{
+"t": "p",
+"h": "名古屋鉄道を利用して、ミュースカイ（特別車両）で名鉄名古屋駅から中部国際空港駅まで最速28分で到着します。（乗車券のほかに特別車両券が必要です）"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/access-train.png",
+"alt": "名鉄名古屋駅から中部国際空港駅までの案内図",
+"href": "",
+"local": "assets/site/25ec995f65267919.png"
+},
+{
+"t": "btn",
+"x": "名鉄時刻検索",
+"href": "https://top.meitetsu.co.jp/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"新幹線でお越しの方"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/access-shinkansen.png",
+"alt": "電車でお越しの方",
+"href": "",
+"local": "assets/site/3c66e278278ec213.png"
+},
+{
+"t": "btn",
+"x": "新幹線時刻検索",
+"href": "https://jr-central.co.jp/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"高速船でお越しの方"
+]
+},
+{
+"t": "p",
+"h": "三重・津（なぎさまち）と中部国際空港セントレア間は高速船が毎日運航しています。高速船ターミナル／船着場から徒歩で約5分です。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/access-boat.png",
+"alt": "高速船案内図",
+"href": "",
+"local": "assets/site/25cb211850104249.png"
+},
+{
+"t": "btn",
+"x": "高速船時刻表へ",
+"href": "https://www.centrair.jp/access/ship.html"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"バスでお越しの方"
+]
+},
+{
+"t": "p",
+"h": "名古屋駅・栄・藤が丘・金城ふ頭・豊川・浜松・磐田・掛川など各方面からの空港直行バスは、セントレア空港バスのりば・おりばより運行しています。"
+},
+{
+"t": "btn",
+"x": "空港バスを見る",
+"href": "https://www.centrair.jp/access/bus.html"
+},
+{
+"t": "h",
+"l": 2,
+"x": "空港からの徒歩案内"
+},
+{
+"t": "p",
+"h": "名鉄中部国際空港駅からの行き方は下記の案内図をご参照ください。（写真をクリックして拡大できます。）"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/foworlk.png",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/foworlk.png",
+"local": "assets/site/51d5e6bac6931c37.png"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"動画案内"
+]
+},
+{
+"t": "h",
+"l": 4,
+"x": "写真案内"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk1.jpg",
+"alt": "名鉄中部国際空港駅の改札口",
+"local": "assets/site/de46f56425052fd5.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk2.jpg",
+"alt": "アクセスプラザの分岐",
+"local": "assets/site/2e8bcfc5f22e81a7.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk3.jpg",
+"alt": "アクセスプラザ出口",
+"local": "assets/site/01158158258150ab.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk4.jpg",
+"alt": "連絡通路",
+"local": "assets/site/90267c4751cb2c75.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk5.jpg",
+"alt": "右折ポイント",
+"local": "assets/site/a0e8c1a68b0eadd9.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk6.jpg",
+"alt": "国際展示場前",
+"local": "assets/site/8682eff5dff96ce7.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk7.jpg",
+"alt": "エントランス",
+"local": "assets/site/4831a5a41b99b4db.jpg"
+},
+{
+"t": "p",
+"h": "写真をクリックして拡大できます。 1 1 名鉄中部国際空港駅改札口 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk1.jpg\"></a> 中部国際空港駅の改札を出ます。 2 2 アクセスプラザ分岐 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk2.jpg\"></a> 改札を出たらすぐにT2方面に向かいます。 3 3 アクセスプラザ出口 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk3.jpg\"></a> こちらの自動ドアから空港を出てまっすぐ進みます。 4 4 連絡通路 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk4.jpg\"></a> そのまま、まっすぐ歩道を進みます 5 5 連絡通路突き当り右折 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk5.jpg\"></a> Aichi Sky Expoの案内表示が見えたら右に曲がり、エレベータまたは階段で下へ下ります。 6 6 愛知県国際展示場前 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk6.jpg\"></a> 到着しました。 7（必要なら） 7 展示場エントランス <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk7.jpg\"></a> メインエントランスよりご入場ください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 2,
+"x": "車でのアクセス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-de638c96b15a41678e71\">自家用車でお越しの方</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#Content-e49ba026b15a41678e71\">タクシーでお越しの方</a>"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"自家用車でお越しの方"
+]
+},
+{
+"t": "p",
+"h": "車でお越しの場合は、大高料金所より知多半島道路へ乗り、半田中央JCTでセントレア方面に入ってください。知多横断道路・中部国際空港連絡道路（セントレアライン）セントレア東ICから約2分です。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/access-car.png",
+"alt": "自家用車",
+"href": "",
+"local": "assets/site/cd006973c38ca8c3.png"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/jutaiukai-1536x318.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/迂回ルート.pdf",
+"local": "assets/site/d76d1b6abc929430.gif"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"タクシーでお越しの方"
+]
+},
+{
+"t": "p",
+"h": "タクシーをご利用の場合の所要時間と料金の目安です（有料道路の料金含まず）。交通事情等により変動しますので、ご了承ください。"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"名古屋駅より：約50分、約16,000円",
+"栄より：約50分、約15,500円",
+"豊田市より：約60分、約21,000円"
+]
+},
+{
+"t": "p",
+"h": "1社目"
+},
+{
+"t": "h",
+"l": 3,
+"x": "名鉄タクシー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi1.png",
+"alt": "名鉄タクシー車両",
+"href": "",
+"local": "assets/site/7012b8f67df46703.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"運営会社",
+"名鉄知多タクシー株式会社"
+],
+[
+"電話番号",
+"<a href=\"tel:0569371112\">0569-37-1112（24時間受付）</a>"
+],
+[
+"Webサイト",
+"<a href=\"http://www.chitataxi.co.jp/\">http://www.chitataxi.co.jp/</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "2社目"
+},
+{
+"t": "h",
+"l": 3,
+"x": "サンレータクシー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi2.png",
+"alt": "サンレータクシー車両",
+"href": "",
+"local": "assets/site/db52e7abd8a08513.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"運営会社",
+"サンレー交通株式会社"
+],
+[
+"電話番号",
+"<a href=\"tel:0569371122\">0569-37-1122</a>"
+],
+[
+"Webサイト",
+"<a href=\"https://sanreittokoname.wixsite.com/sanreikoutuutokoname\">サイトを見る</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "3社目"
+},
+{
+"t": "h",
+"l": 3,
+"x": "知多つばめタクシー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi3.jpg",
+"alt": "知多つばめタクシー車両",
+"href": "",
+"local": "assets/site/1fab2f5d3db1e172.jpg"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"運営会社",
+"つばめグループ"
+],
+[
+"電話番号",
+"<a href=\"tel:0526043322\">052-604-3322</a>"
+],
+[
+"Webサイト",
+"<a href=\"https://www.tsubame-taxi.or.jp/\">https://www.tsubame-taxi.or.jp/</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "4社目"
+},
+{
+"t": "h",
+"l": 3,
+"x": "安全タクシー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi4.png",
+"alt": "安全タクシー車両",
+"href": "",
+"local": "assets/site/9118969b3a7e761c.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"運営会社",
+"安全タクシー株式会社"
+],
+[
+"電話番号",
+"<a href=\"tel:0569210685\">0569-21-0685</a>"
+],
+[
+"Webサイト",
+"<a href=\"https://www.handa-anzentx.co.jp/\">https://www.handa-anzentx.co.jp/</a>"
+]
+]
+},
+{
+"t": "h",
+"l": 4,
+"x": "写真案内"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg",
+"alt": "「セントレア東IC」",
+"local": "assets/site/48422a2d8c39c671.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg",
+"alt": "セントレア東交差点",
+"local": "assets/site/24c75c4b86b7909f.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg",
+"alt": "駐車場入り口",
+"local": "assets/site/2e79d72332a08cc5.jpg"
+},
+{
+"t": "p",
+"h": "写真をクリックして拡大できます。 1 1 セントレア東IC <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg\"></a> 「セントレア東IC」で降ります。 2 2 セントレア東交差点 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg\"></a> セントレア東交差点を直進してください。 3 3 駐車場入り口 <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg\"></a> 誘導看板に従い、駐車場ゲートへお進みください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "btn",
+"x": "— 駐車場情報はこちら",
+"href": "https://www.aichiskyexpo.com/parking/"
+}
+],
+"imageLocal": "assets/site/4a308aea4f6ac402.svg"
+}

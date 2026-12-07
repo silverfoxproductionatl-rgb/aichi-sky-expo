@@ -1,0 +1,57 @@
+{
+"url": "https://www.aichiskyexpo.com/en/contact-us/",
+"path": "/en/contact-us/",
+"lang": "en",
+"kind": "page",
+"title": "Contact Us",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Contact Us"
+},
+{
+"t": "p",
+"h": "－ Contact Us"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/\">TOP</a>",
+"Contact Us"
+]
+},
+{
+"t": "p",
+"h": "General Feedback and Inquiries"
+},
+{
+"t": "p",
+"h": "<strong>Notes:</strong>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Please note that if the information provided is incomplete, or depending on the nature of your inquiry or feedback, we may not be able to respond individually.",
+"We are unable to provide responses regarding events held outside of Aichi Sky Expo."
+]
+},
+{
+"t": "p",
+"h": "After reviewing the above, please contact us through the Feedback & Inquiry Form."
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Contact Us Online"
+]
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

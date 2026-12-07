@@ -1,0 +1,177 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/storageservice/",
+"path": "/visitors/storageservice/",
+"lang": "ja",
+"kind": "page",
+"title": "コインロッカー",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "コインロッカー"
+},
+{
+"t": "p",
+"h": "－ フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"フロアマップ・館内サービス - コインロッカー"
+]
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/floormap/\">フロアマップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/foodcourt/\">フードコート・カフェ・ショップ</a>",
+"コインロッカー",
+"<a href=\"https://www.aichiskyexpo.com/wifiservice/\">Wi-Fiサービス</a>",
+"<a href=\"https://www.aichiskyexpo.com/barrier-free/\">バリアフリー情報</a>"
+]
+},
+{
+"t": "p",
+"h": "コインロッカーについて"
+},
+{
+"t": "p",
+"h": "施設館内6ヶ所にコインロッカーを設置しております。<br>100円硬貨、現金のみご利用いただけます。両替はビジネスセンターにて承ります。<br>詳細は下記の表をご参照ください。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/coinlocker-noani-2048x1645.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/coinlocker-noani.gif",
+"local": "assets/site/d0fbdf6d41fdc5cc.gif"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"エントランスホール① S オレンジ（S001-S060）"
+]
+},
+{
+"t": "p",
+"h": "※メインエントランスから入ってすぐ左側"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"超大型ロッカー数量：12台24口 <br>料金：800円",
+"中型ロッカー数量：6台36口 <br>料金：600円"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"エントランスホール② K イエロー（K001-K060）"
+]
+},
+{
+"t": "p",
+"h": "※総合案内付近"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"超大型ロッカー数量：12台24口 <br>料金：800円",
+"中型ロッカー数量：6台36口 <br>料金：600円"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"北モール（Yグリーン：Y001-Y020）"
+]
+},
+{
+"t": "p",
+"h": "※展示ホールBエントランス付近"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"大型ロッカー数量：1台4口<br>料金：700円",
+"中型ロッカー数量：1台6口<br>料金：600円",
+"小型ロッカー数量：1台10口<br>料金：400円"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"中央モール E ピンク（E001-E020）"
+]
+},
+{
+"t": "p",
+"h": "※展示ホールBエントランス付近"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"大型ロッカー数量：1台4口<br>料金：700円",
+"中型ロッカー数量：1台6口<br>料金：600円",
+"小型ロッカー数量：1台10口<br>料金：400円"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"カフェ E ホワイト（E001-E012）"
+]
+},
+{
+"t": "p",
+"h": "※展示ホールEエントランス付近"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"中型ロッカー数量：2台12口<br>料金：600円"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"南モール O ブルー（O001-O020）"
+]
+},
+{
+"t": "p",
+"h": "※展示ホールEエントランス付近"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"大型ロッカー数量：1台4口<br>料金：700円",
+"中型ロッカー数量：1台6口<br>料金：600円",
+"小型ロッカー数量：1台10口<br>料金：400円"
+]
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

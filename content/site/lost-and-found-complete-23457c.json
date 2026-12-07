@@ -1,0 +1,39 @@
+{
+"url": "https://www.aichiskyexpo.com/lost-and-found-complete/",
+"path": "/lost-and-found-complete/",
+"lang": "ja",
+"kind": "page",
+"title": "落とし物お問合せフォーム－送信完了",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "落とし物お問合せフォーム－送信完了"
+},
+{
+"t": "p",
+"h": "－ お問合せ"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/contact/\">お問合せ</a>",
+"落とし物お問合せフォーム－送信完了"
+]
+},
+{
+"t": "p",
+"h": "送信完了しました"
+},
+{
+"t": "p",
+"h": "お問い合わせいただきありがとうございました。<br>お送りいただきました内容を確認の上、担当者より折り返しご連絡させていただきます。（催事翌日から3～5営業日以内にご入力いただいたメールアドレスへご連絡いたします。）"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

@@ -1,0 +1,263 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/floormap/",
+"path": "/visitors/floormap/",
+"lang": "ja",
+"kind": "page",
+"title": "フロアマップ",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "フロアマップ"
+},
+{
+"t": "p",
+"h": "－ フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"フロアマップ"
+]
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"フロアマップ",
+"<a href=\"https://www.aichiskyexpo.com/foodcourt/\">フードコート・カフェ・ショップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/storageservice/\">コインロッカー</a>",
+"<a href=\"https://www.aichiskyexpo.com/wifiservice/\">Wi-Fiサービス</a>",
+"<a href=\"https://www.aichiskyexpo.com/barrier-free/\">バリアフリー情報</a>"
+]
+},
+{
+"t": "p",
+"h": "フロアマップと館内サービスについて"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/toiletanime-scaled.gif",
+"alt": "",
+"href": "",
+"local": "assets/site/a563b26aa2cadedf.gif"
+},
+{
+"t": "h",
+"l": 4,
+"x": "多目的トイレ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-toilet.jpg",
+"alt": "多目的トイレ",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/toiletanime1.gif",
+"local": "assets/site/7cad7259d6c4d949.jpg"
+},
+{
+"t": "p",
+"h": "展示ホールA〜Fに各3箇所、会議室エリアに1箇所ございます。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "授乳室／ベビーシート"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-baby.jpg",
+"alt": "授乳室／ベビーシート",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/junyu.gif",
+"local": "assets/site/dac1cfc2e990716a.jpg"
+},
+{
+"t": "p",
+"h": "お子様をお連れのお客様にも安心してご利用いただけるよう配慮しております。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "AED(自動体外式除細動器)"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-aed.jpg",
+"alt": "AED(自動体外式除細動器)",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/aed.gif",
+"local": "assets/site/25ebcb36b9a7f318.jpg"
+},
+{
+"t": "p",
+"h": "AEDは、突然の心停止（心臓突然死）から命を救うための装置です。 けいれんを起こした心臓に電気ショックを与え、正常な状態に戻します。 操作は音声ガイダンスにより指示され、電気ショックが必要かどうかもAEDが判断します。 高度な専門知識を必要とせず、一般の人でも簡単な講習を受ければ、簡単で確実に操作できる装置です。 Aichi Sky Expoでは万が一の場合を備えて、施設内にAEDを設置しております。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "フードコート・カフェ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-cafe.jpg",
+"alt": "フードコート・カフェ",
+"href": "",
+"local": "assets/site/ee637d9dae42620e.jpg"
+},
+{
+"t": "p",
+"h": "モールから直接アクセスできるフードコートは、Aichi Sky Expoの来場者の皆様にご利用いただけます。また、Aichi Sky Expoには常設のカフェが2か所あり、ドリンク類やスナック類を提供しております。カフェはモール側だけでなく、展示ホールC・Eの内部からもアクセスでき、イベントの飲食サービスとしてもご利用いただけます。"
+},
+{
+"t": "btn",
+"x": "フードコート・カフェ詳細は こちら",
+"href": "https://www.aichiskyexpo.com/foodcourt/"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/floamap.jpg",
+"alt": "マップ",
+"local": "assets/site/22dabf094f3ed398.jpg"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "ショップ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-shop.jpg",
+"alt": "ショップ",
+"href": "",
+"local": "assets/site/185f2429c37f25b8.jpg"
+},
+{
+"t": "p",
+"h": "施設内の売店では弁当、飲料水などを販売しております。"
+},
+{
+"t": "btn",
+"x": "ショップ詳細はこちら",
+"href": "https://www.aichiskyexpo.com/foodcourt/#shop"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "自動販売機"
+},
+{
+"t": "p",
+"h": "施設内各所に飲料自販機が設置されています。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "コインロッカー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-coinloker.jpg",
+"alt": "コインロッカー",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/coinlocker.gif",
+"local": "assets/site/d8e591f0de925b02.jpg"
+},
+{
+"t": "p",
+"h": "施設館内6ヶ所にコインロッカーを設置しております。"
+},
+{
+"t": "btn",
+"x": "コインロッカー詳細はこちら",
+"href": "https://www.aichiskyexpo.com/storageservice/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "ビジネスセンター"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-business.jpg",
+"alt": "ビジネスセンター",
+"href": "",
+"local": "assets/site/dd5a939d71b29ff9.jpg"
+},
+{
+"t": "p",
+"h": "コピー機（白黒・カラー）、スキャン、FAX、PCをお使いいただけます。"
+},
+{
+"t": "btn",
+"x": "ご利用料金表をダウンロード",
+"href": "https://www.aichiskyexpo.com/storageservice/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "宅配便"
+},
+{
+"t": "p",
+"h": "ビジネスセンター内にてヤマト宅急便がご利用いただけます。原則としてイベント開催日の日中の営業です。<br>宅急便の送料はヤマト運輸のHPでご確認ください。"
+},
+{
+"t": "btn",
+"x": "ヤマト運輸WEBサイトへ",
+"href": "https://www.kuronekoyamato.co.jp/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 2,
+"x": "フロアマップをPDFで確認する"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/09/館内MAP_0805_final.pdf\">フロアマップをPDFで見る[PDF:38.73 MB]</a>"
+}
+],
+"imageLocal": ""
+}

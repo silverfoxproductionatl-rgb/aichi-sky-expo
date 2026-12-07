@@ -1,0 +1,89 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/ws-hojokin/",
+"path": "/organizer-top/ws-hojokin/",
+"lang": "ja",
+"kind": "page",
+"title": "Aichi Sky Expo利用促進補助金情報",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Aichi Sky Expo利用促進補助金情報"
+},
+{
+"t": "p",
+"h": "－Welcome Support"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"Welcome Support - Aichi Sky Expo利用促進補助金情報"
+]
+},
+{
+"t": "p",
+"h": "Welcome support"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Aichi Sky Expo利用促進補助金情報",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-hotel/\">ホテル特典</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-restaurant/\">レストラン情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-traffic/\">主催者向けの交通情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-media/\">広告掲載の情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-tourist/\">観光情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/welcomesupport-contact/\">WelcomeSupportお問合せ</a>"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo利用促進補助金とは、愛知県国際展示場（Aichi Sky Expo）にて展示会、見本市、国際会議などを開催する団体または企業に対し、開催に要する経費の一部を補助することにより、催事開催を支援することを目的とした補助金制度です。"
+},
+{
+"t": "table",
+"rows": [
+[
+"Aichi Sky Expo利用促進補助金"
+],
+[
+"主な要件",
+"Aichi Sky Expoの展示ホールを利用する催事で、愛知県の後援があり、以下のいずれかに当てはまる催事<br> ・BtoB商談を含む展示会（平日を含む２日以上開催される催事等）<br> ・国際的な催事（日本を含む３カ国以上の国からの参加がある催事等）<br> ・大規模催事（延べ150,000㎡以上の面積を利用する催事等）<br> ・2026年アジア・アジアパラ競技大会関連催事（Aichi Sky Expoにて開催予定とされている競技に関連する催事等）"
+],
+[
+"補助対象経費",
+"1. 愛知県国際展示場の利用料金<br> （展示ホール、会議室、多目的利用地、付属設備、光熱水費）<br> 2. 愛知県国際展示場 と県内主要箇所の 間を結び、一般来場者を輸送するため のシャトルバス運行に係る経費<br> （貸切バス手配経費、誘導員配置経費、案内看板設置経費、通信費）"
+],
+[
+"補助額",
+"補助対象経費１については、最大10,000千円 ただし、Aichi Sky Expo で初めて開催される BtoB 展示会については最大20,000 千円とする 補助対象経費２については、最大3,100千円（4日間運行した場合)"
+],
+[
+"補助率",
+"１／２以内 ただし、Aichi Sky Expoで初めて開催されるBtoB商談を含む展示会の会場利用料金については１０／１０以内、３回目の補助となる催事については１／３以内とする"
+],
+[
+"申込期限",
+"予算枠が埋まり次第終了"
+],
+[
+"詳細",
+"詳細についてはお問い合わせください"
+]
+]
+},
+{
+"t": "btn",
+"x": "Welcome Supportについてお問い合わせはこちら",
+"href": "https://www.aichiskyexpo.com/organizer-top/welcomesupport-contact/"
+}
+],
+"imageLocal": ""
+}

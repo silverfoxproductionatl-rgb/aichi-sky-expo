@@ -1,0 +1,691 @@
+{
+"url": "https://www.aichiskyexpo.com/en/",
+"path": "/en/",
+"lang": "en",
+"kind": "page",
+"title": "Aichi Sky Expo",
+"desc": "Aichi Sky Expo is Japan’s only permanent bonded exhibition venue, streamlining imports with tax exemptions and simplified procedures. From large-scale trade fairs to global conventions and concerts, the campus supports events of every size.",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.linkedin.com/company/aichi-sky-expo/\"></a>",
+"<a href=\"https://www.youtube.com/@aichiskyexpo6957\"></a>",
+"<a href=\"https://www.instagram.com/aichi_sky_expo_official/\"></a>",
+"<a href=\"https://x.com/Aichi_Sky_Expo\"></a>",
+"<a href=\"https://www.facebook.com/Aichi.Sky.Expo/\"></a>"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo © All rights reserved"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Brand Concept"
+},
+{
+"t": "p",
+"h": "Aichi. Events<br>Beyond Borders."
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Earthquake Evacuation Procedures"
+},
+{
+"t": "p",
+"h": "Important Notice"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "end link opening"
+},
+{
+"t": "h",
+"l": 3,
+"x": "For Visitors"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Visitors Top"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "end link opening"
+},
+{
+"t": "h",
+"l": 3,
+"x": "For Organizers"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Organizer Top"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Why Aichi Sky Expo?"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Facility Guide"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Usage Guide"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Support Menu"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "Case Studies"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "About Us"
+},
+{
+"t": "map",
+"src": "https://maps.google.com/maps?q=%E6%84%9B%E7%9F%A5%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%B1%95%E7%A4%BA%E5%A0%B4%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&t=m&z=16&output=embed&iwloc=near"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo Aichi International Convention & Exhibition Center"
+},
+{
+"t": "p",
+"h": "5-10-1, Centrair, Tokoname City, Aichi,Japan 479-0881"
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/JmbUYufifyMZjDxb8\">Google Map</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/en/#trans\">Access by Public Transportation</a> <a href=\"https://www.aichiskyexpo.com/en/#airport\">Walking Directions from the Airport</a> <a href=\"https://www.aichiskyexpo.com/en/#car\">Access by Car</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Access by Public Transportation"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-de638c96b15a76ae2e7f\">By Air</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-e49ba026b15a76ae2e7f\">By Train</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-cb1f15e6b15a76ae2e7f\">By Shinkansen (Bullet Train)</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-e5e63576b15a76ae2e7f\">By Ferry</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-16499626b15a76ae2e7f\">By Bus</a>"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Air"
+]
+},
+{
+"t": "p",
+"h": "If you are arriving by airplane, please use flights to Chubu Centrair International Airport.<br>The venue is a 5-minute walk from Chubu Centrair International Airport."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/access-plane-en.png",
+"alt": "Route Guide: From Meitetsu Nagoya to Chubu Centrair Airport",
+"href": "",
+"local": "assets/site/e0cd2044095ee658.png"
+},
+{
+"t": "btn",
+"x": "Go to Flight Search",
+"href": "https://www.centrair.jp/flight/search/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Train"
+]
+},
+{
+"t": "p",
+"h": "Take the Meitetsu Railway μ-SKY Limited Express (reserved seating) from Meitetsu Nagoya Station to Central Japan International Airport Station.<br>The fastest service takes approximately 28 minutes.<br>(A limited express ticket is required in addition to the regular fare.)"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/access-train-en.png",
+"alt": "Route Map: Meitetsu Nagoya Station → Central Japan International Airport Station",
+"href": "",
+"local": "assets/site/c1f15ce3c3b2093a.png"
+},
+{
+"t": "btn",
+"x": "Meitetsu Timetable Search",
+"href": "https://www.aichiskyexpo.com/en/Meitetsu Timetable Search"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Shinkansen (Bullet Train)"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/access-shinkansen-en.png",
+"alt": "By Shinkansen (Bullet Train)",
+"href": "",
+"local": "assets/site/76c109742e2172dc.png"
+},
+{
+"t": "btn",
+"x": "Shinkansen Timetable Search",
+"href": "https://global.jr-central.co.jp/en/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By High-Speed Ferry"
+]
+},
+{
+"t": "p",
+"h": "A high-speed ferry operates daily between Tsu (Nagisamachi), Mie and Chubu Centrair International Airport.<br>It is about a 5-minute walk from the ferry terminal/landing pier to the venue."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/access-boat-en.png",
+"alt": "Ferry Access Map",
+"href": "",
+"local": "assets/site/eaf7358134aaa62d.png"
+},
+{
+"t": "btn",
+"x": "Ferry Timetable",
+"href": "https://www.centrair.jp/en/access/ship.html"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Airport Bus"
+]
+},
+{
+"t": "p",
+"h": "Airport limousine buses operate directly to Chubu Centrair International Airport from various locations such as Nagoya Station, Sakae, Fujigaoka, Kinjo-futo, Toyokawa, Hamamatsu, Iwata, and Kakegawa.<br>All buses arrive and depart at the Centrair Airport bus terminal."
+},
+{
+"t": "btn",
+"x": "Airport Bus Routes",
+"href": "https://www.centrair.jp/en/access/bus.html"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Walking Directions from the Airport"
+},
+{
+"t": "p",
+"h": "Please refer to the route map below for directions from Meitetsu Central Japan International Airport Station.<br>Click on the photo to enlarge."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/forwalker-en.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/forwalker-en.gif",
+"local": "assets/site/57529098f1599fbc.gif"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Video Guide"
+]
+},
+{
+"t": "h",
+"l": 4,
+"x": "Photo Guide"
+},
+{
+"t": "p",
+"h": "Click on the photo to enlarge."
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"1 Meitetsu Airport Station Gate <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk1.jpg\"></a> Exit the ticket gate at Central Japan International Airport Station.",
+"2 Access Plaza Junction <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk2.jpg\"></a> After exiting the gate, head toward T2 (Terminal 2).",
+"3 Access Plaza Exit <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk3.jpg\"></a> Leave the airport through these automatic doors and continue straight.",
+"4 Connecting Walkway <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk4.jpg\"></a> Continue straight along the pedestrian walkway.",
+"5 Turn Right at the End of the Walkway <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk5.jpg\"></a> When you see signs for Aichi Sky Expo, turn right and go down by elevator or stairs.",
+"6 In Front of Aichi Sky Expo <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk6.jpg\"></a> You have arrived.",
+"7 Exhibition Center Entrance <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk7.jpg\"></a> Please enter via the main entrance."
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk1.jpg",
+"alt": "Meitetsu Airport Station Gate",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk1.jpg",
+"local": "assets/site/de46f56425052fd5.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk2.jpg",
+"alt": "Junction in the Access Plaza",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk2.jpg",
+"local": "assets/site/2e8bcfc5f22e81a7.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk3.jpg",
+"alt": "Access Plaza exit",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk3.jpg",
+"local": "assets/site/01158158258150ab.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk4.jpg",
+"alt": "Connecting walkway",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk4.jpg",
+"local": "assets/site/90267c4751cb2c75.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk5.jpg",
+"alt": "Right-turn point",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk5.jpg",
+"local": "assets/site/a0e8c1a68b0eadd9.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk6.jpg",
+"alt": "In front of the exhibition center",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk6.jpg",
+"local": "assets/site/8682eff5dff96ce7.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk7.jpg",
+"alt": "Main entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbywalk7.jpg",
+"local": "assets/site/4831a5a41b99b4db.jpg"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Access by Car"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-de638c96b15a76ae70b4\">By Private Car</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/#Content-e49ba026b15a76ae70b4\">By Taxi</a>"
+]
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Private Car"
+]
+},
+{
+"t": "p",
+"h": "If you are driving, enter the Chita Peninsula Road from the Odaka Toll Gate, then follow signs for Centrair at Handa-Chuo JCT.<br>From Centrair East IC on the Chita Transversal Road / Chubu Centrair International Airport Access Road (Centrair Line), it is about 2 minutes to the venue."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/access-car-en.png",
+"alt": "Private Car",
+"href": "",
+"local": "assets/site/092e85bd3b24cab9.png"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"By Taxi"
+]
+},
+{
+"t": "p",
+"h": "Estimated travel time and fare when using a taxi (expressway tolls not included). Please note that times and fares may vary depending on traffic conditions."
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"From Nagoya Station: approx. 50 min, around ¥16,000",
+"From Sakae: approx. 50 min, around ¥15,500",
+"From Toyota City: approx. 60 min, around ¥21,000"
+]
+},
+{
+"t": "p",
+"h": "Company 1"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Meitetsu Taxi"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi1.png",
+"alt": "Meitetsu Taxi vehicle",
+"href": "",
+"local": "assets/site/7012b8f67df46703.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"Operating Company",
+"Meitetsu Chita Taxi Co., Ltd."
+],
+[
+"Telephone",
+"<a href=\"tel:0569371112\">0569-37-1112 (24-hour service)</a>"
+],
+[
+"Website",
+"<a href=\"http://www.chitataxi.co.jp/\">http://www.chitataxi.co.jp/</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "Company 2"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Sanrei Taxi"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi2.png",
+"alt": "Sanrei Taxi vehicle",
+"href": "",
+"local": "assets/site/db52e7abd8a08513.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"Operating Company",
+"Sanrei Kotsu Co., Ltd."
+],
+[
+"Telephone",
+"<a href=\"tel:0569371122\">0569-37-1122</a>"
+],
+[
+"Website",
+"<a href=\"https://sanreittokoname.wixsite.com/sanreikoutuutokoname\">View site</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "Company 3"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Chita Tsubame Taxi"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi3.jpg",
+"alt": "Chita Tsubame Taxi vehicle",
+"href": "",
+"local": "assets/site/1fab2f5d3db1e172.jpg"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"Operating Company",
+"Tsubame Group"
+],
+[
+"Telephone",
+"<a href=\"tel:0526043322\">052-604-3322</a>"
+],
+[
+"Website",
+"<a href=\"https://www.tsubame-taxi.or.jp/\">https://www.tsubame-taxi.or.jp/</a>"
+]
+]
+},
+{
+"t": "p",
+"h": "Company 4"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Anzen Taxi"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/taxi4.png",
+"alt": "Anzen Taxi vehicle",
+"href": "",
+"local": "assets/site/9118969b3a7e761c.png"
+},
+{
+"t": "dl",
+"pairs": [
+[
+"Operating Company",
+"Anzen Taxi Co., Ltd."
+],
+[
+"Telephone",
+"<a href=\"tel:0569210685\">0569-21-0685</a>"
+],
+[
+"Website",
+"<a href=\"https://www.handa-anzentx.co.jp/\">https://www.handa-anzentx.co.jp/</a>"
+]
+]
+},
+{
+"t": "h",
+"l": 4,
+"x": "Photo Guide"
+},
+{
+"t": "p",
+"h": "Click on the photo to enlarge."
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"1 Centrair East IC <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg\"></a> Exit at “Centrair East IC.”",
+"2 Centrair East Intersection <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg\"></a> Go straight through the Centrair East Intersection.",
+"3 Parking Entrance <a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg\"></a> Follow the signs and proceed to the parking gate."
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg",
+"alt": "Centrair East IC",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar1.jpg",
+"local": "assets/site/48422a2d8c39c671.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg",
+"alt": "Centrair East Intersection",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar2.jpg",
+"local": "assets/site/24c75c4b86b7909f.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg",
+"alt": "Parking entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/stepbycar3.jpg",
+"local": "assets/site/2e79d72332a08cc5.jpg"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokonameshatoru-banner.jpg",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/62/",
+"local": "assets/site/4a4b0e251e6c0c19.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/omotenashi20260601-1.jpg",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/55/",
+"local": "assets/site/32aa11e8b7c78ac9.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokomice.gif",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/",
+"local": "assets/site/74b2c736cff9a01b.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/asia-orpara-en.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2026/07/アジア大会期間のお知らせ260709.pdf",
+"local": "assets/site/00c4b8c86a774a0f.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/AichiSkyExpo_livecam_1606×333.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/e799c649e2e68839.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/parking-info3-1.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/#parking-fee",
+"local": "assets/site/b64a302c8144d399.gif"
+},
+{
+"t": "p",
+"h": "What is Aichi Sky Expo?"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"Japan’s Most Advanced Venue",
+"First Airport-Linked in Japan",
+"Only Bonded Hall in Japan",
+"Aichi Leads in Manufacturing"
+]
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/why-aichi-sky-expo/\">Discover Aichi Sky Expo</a>"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/topwhyase2.jpg",
+"alt": "topwhyase2",
+"href": "",
+"local": "assets/site/af57dfe8f2be7749.jpg"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－ WELCOME SUPPORT"
+},
+{
+"t": "p",
+"h": "Welcome Support is a special assistance program provided for event organizers and exhibitors using Aichi Sky Expo. Backed by the “Aichi Sky Expo Promotion Organization” formed by Aichi Prefecture and AICEC (the operating company of Aichi Sky Expo), along with support from local governments, organizations, and businesses, this initiative offers comprehensive support for organizers."
+},
+{
+"t": "h",
+"l": 2,
+"x": "－ Commitment to SDGs"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo is more than just an exhibition center—it is a member of society. In fulfilling this responsibility, we strive to contribute to the realization of a sustainable society through our business activities. Based on the SDGs framework, our entire organization actively plans and implements diverse initiatives, aiming every day to be an “eco- and people-friendly exhibition center.”"
+}
+],
+"imageLocal": ""
+}

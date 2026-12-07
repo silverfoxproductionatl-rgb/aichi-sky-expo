@@ -1,0 +1,446 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/intro-multi/",
+"path": "/en/organizer-top-en/intro-multi/",
+"lang": "en",
+"kind": "page",
+"title": "Multipurpose Area Guide",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Multipurpose Area Guide"
+},
+{
+"t": "p",
+"h": "－Facilities Guide"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Facilities Guide - Multipurpose Area Guide"
+]
+},
+{
+"t": "p",
+"h": "=====================================\n     A) トップ用 全幅スライダー\n     (mySwiperTop)\n====================================="
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"alt": "スライド1",
+"href": "",
+"local": "assets/site/c182698b3173d398.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-b.jpg",
+"alt": "スライド2",
+"href": "",
+"local": "assets/site/902be81bedc89b03.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-c.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/2b8a3a63451d5b84.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-d.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/bae728694faa1ad9.jpg"
+},
+{
+"t": "p",
+"h": "▼ ページネーション & 再生ボタンをまとめる ▼"
+},
+{
+"t": "p",
+"h": "ページネーション（ドット）"
+},
+{
+"t": "p",
+"h": "再生／一時停止ボタン"
+},
+{
+"t": "p",
+"h": "Facilities Guide"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/\">Exhibition Facilities Guide</a>",
+"<a href=\"http://Facilities%20Guide\">Conference Facilities Guide</a>",
+"Multipurpose Area Guide",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-service/\">Catering / Other Services</a>"
+]
+},
+{
+"t": "p",
+"h": "Various events can be hosted in the outdoor space."
+},
+{
+"t": "p",
+"h": "The multipurpose area is an outdoor space adjacent to the exhibition hall that can be used as a venue for various events, such as outdoor concerts and sports."
+},
+{
+"t": "p",
+"h": "Overview"
+},
+{
+"t": "p",
+"h": "コンテナ：既存の .overview-table-container を利用"
+},
+{
+"t": "p",
+"h": "Table body: using existing .overview-table"
+},
+{
+"t": "table",
+"rows": [
+[
+"Name",
+"Multipurpose Area Section A",
+"Multipurpose Area Section B",
+"Multipurpose Area Section C",
+"Multipurpose Area Section D"
+],
+[
+"Area",
+"33,000㎡",
+"1,839㎡",
+"587㎡",
+"403㎡"
+],
+[
+"Pavement",
+"Asphalt Coating",
+"Asphalt Coating",
+"Asphalt Coating",
+"Asphalt Coating"
+]
+]
+},
+{
+"t": "p",
+"h": "Multipurpose Area Overall Layout"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/flooroverview3.jpg",
+"alt": "大きな画像",
+"href": "",
+"local": "assets/site/31a3a39e4427b2bf.jpg"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/\">Download Facility Layout Documents</a>"
+},
+{
+"t": "p",
+"h": "Layout Information for Each Utilization Area"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Detailed Layout Information for Each Utilization Area"
+},
+{
+"t": "p",
+"h": "First Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"alt": "Multipurpose Area Section A",
+"href": "",
+"local": "assets/site/c182698b3173d398.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Multipurpose Area Section A"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"33,000"
+]
+]
+},
+{
+"t": "p",
+"h": "Second Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki2.jpg",
+"alt": "Multipurpose Area Section B",
+"href": "",
+"local": "assets/site/e310088d8943856d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Multipurpose Area Section B"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"1,839"
+]
+]
+},
+{
+"t": "p",
+"h": "Third Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki3.jpg",
+"alt": "Multipurpose Area Section C",
+"href": "",
+"local": "assets/site/5cde5440182db886.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Multipurpose Area Section C"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"587"
+]
+]
+},
+{
+"t": "p",
+"h": "Fourth Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki4.jpg",
+"alt": "Multipurpose Area Section D",
+"href": "",
+"local": "assets/site/50e15372f7d85056.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Multipurpose Area Section D"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"403"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "1st Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea1.jpg",
+"alt": "Alternate Angle 1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea1.jpg",
+"local": "assets/site/2269c2e94033d8ec.jpg"
+},
+{
+"t": "p",
+"h": "Alternate Angle 1"
+},
+{
+"t": "p",
+"h": "2nd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea2.jpg",
+"alt": "Alternate Angle 2",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea2.jpg",
+"local": "assets/site/42b7f55826fa50c9.jpg"
+},
+{
+"t": "p",
+"h": "Alternate Angle 2"
+},
+{
+"t": "p",
+"h": "3rd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea3.jpg",
+"alt": "Alternate Angle 3",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea3.jpg",
+"local": "assets/site/8ec5c9b7779924d5.jpg"
+},
+{
+"t": "p",
+"h": "Alternate Angle 3"
+},
+{
+"t": "p",
+"h": "4th Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea4.jpg",
+"alt": "Event",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea4.jpg",
+"local": "assets/site/1e85f886169c53d5.jpg"
+},
+{
+"t": "p",
+"h": "Event"
+},
+{
+"t": "p",
+"h": "Download"
+},
+{
+"t": "p",
+"h": "You can download a variety of materials needed for event planning here. Please use the documents that suit your needs, such as facility overviews, layouts, and application forms."
+},
+{
+"t": "p",
+"h": "Row 1"
+},
+{
+"t": "btn",
+"x": "Download Facility Layout Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/"
+},
+{
+"t": "btn",
+"x": "Download Various Price Lists",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-charge/"
+},
+{
+"t": "p",
+"h": "Row 3 (Right column is empty)"
+},
+{
+"t": "btn",
+"x": "Download Pamphlets And Other Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-pamphlet/"
+},
+{
+"t": "p",
+"h": "View Case Studies"
+},
+{
+"t": "p",
+"h": "We present case studies of actual events held at Aichi Sky Expo. Please use these examples to help you consider utilizing our facility."
+},
+{
+"t": "p",
+"h": "=====================================\n     C) Second Slider (mySwiper1)\n====================================="
+},
+{
+"t": "p",
+"h": "Slide 1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-jirei.jpg",
+"alt": "Outdoor Concerts & Outdoor Events",
+"href": "",
+"local": "assets/site/65f2bf6134d3656d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Outdoor Concerts & Outdoor Events"
+},
+{
+"t": "p",
+"h": "In addition to hosting outdoor concerts, the multipurpose area is frequently used for car and motorcycle commercial shoots and related events. It is also available for various uses such as a staging area for delivery vehicles, waiting areas for large buses, and temporary parking."
+},
+{
+"t": "p",
+"h": "Facility: Multipurpose Area"
+},
+{
+"t": "p",
+"h": "Navigation Buttons"
+},
+{
+"t": "p",
+"h": "❮"
+},
+{
+"t": "p",
+"h": "❯"
+},
+{
+"t": "p",
+"h": "Pagination"
+},
+{
+"t": "p",
+"h": "Usage Fees & Inquiries"
+},
+{
+"t": "p",
+"h": "First Box"
+},
+{
+"t": "btn",
+"x": "Usage Fees",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/forusecharge/"
+},
+{
+"t": "p",
+"h": "Other Facilities"
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Exhibition Facilities Guide"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A is a pillar-free space with a 20m ceiling that accommodates a wide range of events. Halls B–F each offer 10,000㎡ and can be connected to provide one of Japan’s largest exhibition spaces, totaling 50,000㎡."
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Conference Facilities Guide"
+},
+{
+"t": "p",
+"h": "All 18 conference rooms are categorized into large, medium, and small sizes to meet diverse needs. The large conference room can be connected to expand up to 800㎡ and is equipped with a large screen and sound system, making it ideal for various meetings and training sessions."
+}
+],
+"imageLocal": "assets/site/49933cdca184e325.jpg"
+}

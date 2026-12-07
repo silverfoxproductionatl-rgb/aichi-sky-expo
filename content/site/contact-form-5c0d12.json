@@ -1,0 +1,31 @@
+{
+"url": "https://www.aichiskyexpo.com/contact-form/",
+"path": "/contact-form/",
+"lang": "ja",
+"kind": "page",
+"title": "お問合せフォーム",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "お問合せフォーム"
+},
+{
+"t": "p",
+"h": "－ お問合せ"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/contact/\">お問合せ</a>",
+"お問合せフォーム"
+]
+}
+],
+"imageLocal": ""
+}

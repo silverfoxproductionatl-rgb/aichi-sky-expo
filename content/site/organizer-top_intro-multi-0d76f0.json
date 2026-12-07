@@ -1,0 +1,451 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/intro-multi/",
+"path": "/organizer-top/intro-multi/",
+"lang": "ja",
+"kind": "page",
+"title": "多目的利用地案内",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "多目的利用地案内"
+},
+{
+"t": "p",
+"h": "－施設案内"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"施設案内 - 多目的利用地案内"
+]
+},
+{
+"t": "p",
+"h": "=====================================\n     A) トップ用 全幅スライダー\n     (mySwiperTop)\n====================================="
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"alt": "スライド1",
+"href": "",
+"local": "assets/site/c182698b3173d398.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-b.jpg",
+"alt": "スライド2",
+"href": "",
+"local": "assets/site/902be81bedc89b03.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-c.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/2b8a3a63451d5b84.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-d.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/bae728694faa1ad9.jpg"
+},
+{
+"t": "p",
+"h": "▼ ページネーション & 再生ボタンをまとめる ▼"
+},
+{
+"t": "p",
+"h": "ページネーション（ドット）"
+},
+{
+"t": "p",
+"h": "再生／一時停止ボタン"
+},
+{
+"t": "p",
+"h": "施設案内"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-shisetsu/\">展示施設案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-meeting/\">会議施設案内</a>",
+"多目的利用地案内",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-service/\">ケータリング/その他サービス</a>"
+]
+},
+{
+"t": "p",
+"h": "屋外スペースで様々なイベントを利用できます"
+},
+{
+"t": "p",
+"h": "多目的利用地は展示ホールに隣接した屋外エリアで、野外コンサートやスポーツなど様々なイベント スペースとして利用できます。"
+},
+{
+"t": "p",
+"h": "概要紹介"
+},
+{
+"t": "p",
+"h": "コンテナ：既存の .overview-table-container を利用"
+},
+{
+"t": "p",
+"h": "テーブル本体：既存の .overview-table を利用"
+},
+{
+"t": "table",
+"rows": [
+[
+"名称",
+"多目的利用A区画",
+"多目的利用B区画",
+"多目的利用C区画",
+"多目的利用D区画"
+],
+[
+"面積",
+"33,000㎡",
+"1,839㎡",
+"587㎡",
+"403㎡"
+],
+[
+"路面",
+"アスファルト塗装",
+"アスファルト塗装",
+"アスファルト塗装",
+"アスファルト塗装"
+]
+]
+},
+{
+"t": "p",
+"h": "多目的利用地全体図"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/flooroverview3.jpg",
+"alt": "大きな画像",
+"href": "",
+"local": "assets/site/31a3a39e4427b2bf.jpg"
+},
+{
+"t": "btn",
+"x": "各種施設レイアウト資料ダウンロードはこちら",
+"href": "https://www.aichiskyexpo.com/organizer-top/down-layout/"
+},
+{
+"t": "p",
+"h": "各利用地区画情報"
+},
+{
+"t": "h",
+"l": 2,
+"x": "各利用地区画詳細情報"
+},
+{
+"t": "p",
+"h": "1つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility3.jpg",
+"alt": "多目的利用地A区画",
+"href": "",
+"local": "assets/site/c182698b3173d398.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "多目的利用地A区画"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"33,000"
+]
+]
+},
+{
+"t": "p",
+"h": "2つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki2.jpg",
+"alt": "多目的利用地B区画",
+"href": "",
+"local": "assets/site/e310088d8943856d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "多目的利用地B区画"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"1,839"
+]
+]
+},
+{
+"t": "p",
+"h": "3つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki3.jpg",
+"alt": "多目的利用地C区画",
+"href": "",
+"local": "assets/site/5cde5440182db886.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "多目的利用地C区画"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"587"
+]
+]
+},
+{
+"t": "p",
+"h": "4つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki4.jpg",
+"alt": "多目的利用地D区画",
+"href": "",
+"local": "assets/site/50e15372f7d85056.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "多目的利用地D区画"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"403"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "画像ギャラリー"
+},
+{
+"t": "p",
+"h": "各画像をクリックすると拡大表示できます。"
+},
+{
+"t": "p",
+"h": "1枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea1.jpg",
+"alt": "別角度",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea1.jpg",
+"local": "assets/site/2269c2e94033d8ec.jpg"
+},
+{
+"t": "p",
+"h": "別角度１"
+},
+{
+"t": "p",
+"h": "2枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea2.jpg",
+"alt": "別角度２",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea2.jpg",
+"local": "assets/site/42b7f55826fa50c9.jpg"
+},
+{
+"t": "p",
+"h": "別角度２"
+},
+{
+"t": "p",
+"h": "3枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea3.jpg",
+"alt": "別角度３",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea3.jpg",
+"local": "assets/site/8ec5c9b7779924d5.jpg"
+},
+{
+"t": "p",
+"h": "別角度３"
+},
+{
+"t": "p",
+"h": "4枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea4.jpg",
+"alt": "イベント",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/merea4.jpg",
+"local": "assets/site/1e85f886169c53d5.jpg"
+},
+{
+"t": "p",
+"h": "イベント"
+},
+{
+"t": "p",
+"h": "関連資料：<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/07/★【ご利用者様向け案内資料】多目的利用地のご利用について.pdf\">多目的利用地のご利用について[PDF:1.67 MB]</a>"
+},
+{
+"t": "p",
+"h": "各種資料ダウンロード"
+},
+{
+"t": "p",
+"h": "イベント計画に必要な各種資料をこちらからダウンロードいただけます。 <br>施設概要、レイアウト、申請書類など、目的に応じた資料をご利用ください。"
+},
+{
+"t": "p",
+"h": "1行目"
+},
+{
+"t": "btn",
+"x": "各種施設レイアウト資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/down-layout/"
+},
+{
+"t": "btn",
+"x": "各種料金表資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-charge/"
+},
+{
+"t": "p",
+"h": "3行目（右カラムは空）"
+},
+{
+"t": "btn",
+"x": "パンフレット資料などのダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-pamphlet/"
+},
+{
+"t": "p",
+"h": "活用事例を見る"
+},
+{
+"t": "p",
+"h": "これまで、実際に愛知国際展示場をご利用いただいた事例をご紹介します。施設利用のご検討にお役立てください。"
+},
+{
+"t": "p",
+"h": "=====================================\n     C) 2つ目のスライダー (mySwiper1)\n====================================="
+},
+{
+"t": "p",
+"h": "スライド1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tamokuteki-jirei.jpg",
+"alt": "野外コンサート・屋外イベント",
+"href": "",
+"local": "assets/site/65f2bf6134d3656d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "野外コンサート・屋外イベント"
+},
+{
+"t": "p",
+"h": "多目的利用地は野外コンサートなどの屋外イベントの他、車・バイク関連のCM撮影やイベントに多く使用されています。その他、搬入車両、大型バスの待機場や臨時駐車場など、さまざまな用途に利用可能です。"
+},
+{
+"t": "p",
+"h": "利用施設：多目的利用地"
+},
+{
+"t": "p",
+"h": "ナビゲーションボタン"
+},
+{
+"t": "p",
+"h": "❮"
+},
+{
+"t": "p",
+"h": "❯"
+},
+{
+"t": "p",
+"h": "ページネーション"
+},
+{
+"t": "p",
+"h": "ご利用料金"
+},
+{
+"t": "p",
+"h": "1つ目ボックス"
+},
+{
+"t": "btn",
+"x": "ご利用料金",
+"href": "https://www.aichiskyexpo.com/organizer-top/forusecharge/"
+},
+{
+"t": "p",
+"h": "そのほかの施設"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－展示施設案内"
+},
+{
+"t": "p",
+"h": "展示ホールAは高さ20mの無柱空間で、多様なイベントに対応可能。ホールB～Fは各10,000㎡あり、連結して50,000㎡の国内最大級の展示スペースを提供できます。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－会議施設案内"
+},
+{
+"t": "p",
+"h": "全18室の会議室は大中小に分類され、多様な用途に対応。大会議室は連結可能で最大800㎡となり、大型スクリーンと音響システムを備え、様々な会議や研修に適しています。"
+}
+],
+"imageLocal": "assets/site/49933cdca184e325.jpg"
+}

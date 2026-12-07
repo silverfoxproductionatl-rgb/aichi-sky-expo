@@ -1,0 +1,1012 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/intro-meeting/",
+"path": "/organizer-top/intro-meeting/",
+"lang": "ja",
+"kind": "page",
+"title": "会議施設案内",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "会議施設案内"
+},
+{
+"t": "p",
+"h": "－施設案内"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"施設案内 - 会議施設案内"
+]
+},
+{
+"t": "p",
+"h": "=====================================\n     A) トップ用 全幅スライダー\n     (mySwiperTop)\n====================================="
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "スライド1",
+"href": "",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "スライド2",
+"href": "",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "▼ ページネーション & 再生ボタンをまとめる ▼"
+},
+{
+"t": "p",
+"h": "ページネーション（ドット）"
+},
+{
+"t": "p",
+"h": "再生／一時停止ボタン"
+},
+{
+"t": "p",
+"h": "施設案内"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-shisetsu/\">展示施設案内</a>",
+"会議施設案内",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-multi/\">多目的利用地案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-service/\">ケータリング/その他サービス</a>"
+]
+},
+{
+"t": "p",
+"h": "大中小会議室"
+},
+{
+"t": "p",
+"h": "30～800㎡の会議室は全18室。広さごとに大、中、小会議室に分かれており、多彩な用途を生み出します。国際会議や学術集会はもちろんのこと、企業研修などにも利用でき、250インチの大型スクリーンと音響システムにより、多彩な会議を展開することができます。"
+},
+{
+"t": "p",
+"h": "会議室収容人数"
+},
+{
+"t": "p",
+"h": "*ソーシャルディスタンスを保った場合の収容人数<br>スクール、ロの字、コの字、島組は机1台につき1人掛けの配置で、シアター形式は椅子の周り1m空けた配置をした場合"
+},
+{
+"t": "p",
+"h": "コンテナ：既存CSS .overview-table-container を適用"
+},
+{
+"t": "p",
+"h": "テーブル本体：既存CSS .overview-table を適用"
+},
+{
+"t": "table",
+"rows": [
+[
+"会議室",
+"面積(m2)",
+"収容人数 (人)"
+],
+[
+"スクール",
+"シアター",
+"ロの字",
+"コの字",
+"島組"
+],
+[
+"L1",
+"300",
+"144",
+"48*",
+"260",
+"72*",
+"84",
+"28*",
+"69",
+"23*",
+"168",
+"56*"
+],
+[
+"L2",
+"200",
+"96",
+"32*",
+"162",
+"48*",
+"60",
+"20*",
+"45*",
+"15*",
+"96",
+"32*"
+],
+[
+"L3/4/L5/L6単独利用",
+"200",
+"108",
+"36*",
+"154",
+"48*",
+"60",
+"20*",
+"51",
+"17*",
+"108",
+"36*"
+],
+[
+"L3～L4/L5～L6二部屋連結",
+"400",
+"216",
+"72*",
+"308",
+"96*",
+"90",
+"30*",
+"66",
+"22*",
+"216",
+"72*"
+],
+[
+"L3～L5三部屋連結",
+"600",
+"324",
+"108*",
+"462",
+"144*",
+"120",
+"40*",
+"81",
+"27*",
+"324",
+"108*"
+],
+[
+"L3～L6四部屋連結",
+"800",
+"435",
+"145*",
+"648",
+"192*",
+"150",
+"50*",
+"96",
+"42*",
+"432",
+"144*"
+],
+[
+"M1",
+"100",
+"48",
+"16*",
+"64",
+"24*",
+"42",
+"14*",
+"36",
+"12*",
+"48",
+"16*"
+],
+[
+"M2",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M3",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M4",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M5",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"S1",
+"30",
+"15",
+"5*",
+"20",
+"6*",
+"18",
+"6*",
+"15",
+"5*",
+"12",
+"4*"
+],
+[
+"S2",
+"30",
+"15",
+"5*",
+"20",
+"6*",
+"18",
+"6*",
+"15",
+"5*",
+"12",
+"4*"
+],
+[
+"S3",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S4",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S5",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S6",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S7",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+]
+]
+},
+{
+"t": "p",
+"h": "会議室客室データ"
+},
+{
+"t": "table",
+"rows": [
+[
+"名称",
+"小会議室 S",
+"中会議室 M",
+"大会議室 L"
+],
+[
+"S1",
+"S2",
+"S3",
+"S4",
+"S5",
+"S6",
+"S7",
+"M1",
+"M2",
+"M3",
+"M4",
+"M5",
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"L6",
+"L3-L4<br>L4-L5<br>L5-L6",
+"L3-L5<br>L4-L6",
+"L3-L6"
+],
+[
+"面積(m2)",
+"30",
+"30",
+"45",
+"50",
+"50",
+"50",
+"50",
+"100",
+"100",
+"100",
+"100",
+"100",
+"300",
+"200",
+"200",
+"200",
+"200",
+"200",
+"400",
+"600",
+"800"
+],
+[
+"天井高(m)",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "会議施設全体図"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/shisetsuall-meeting.jpg",
+"alt": "大きな画像",
+"href": "",
+"local": "assets/site/eedca6eea500b770.jpg"
+},
+{
+"t": "btn",
+"x": "各種施設レイアウト資料ダウンロードはこちら",
+"href": "https://www.aichiskyexpo.com/organizer-top/down-layout/"
+},
+{
+"t": "p",
+"h": "各会議室情報"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-meeting/#Content-425f3de6b15b8966d5ac\">会議室 L</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-meeting/#Content-552fb446b15b8966d5ac\">会議室 M</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-meeting/#Content-b5fb1746b15b8966d5ac\">会議室 S</a>"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "会議室詳細情報"
+},
+{
+"t": "p",
+"h": "1つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "会議室L1の写真",
+"href": "",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室L1"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"300"
+],
+[
+"天井高 (m)",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "2つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/l2-1.jpg",
+"alt": "会議室L2の写真",
+"href": "",
+"local": "assets/site/aa255bcd72350c83.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室L2"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"200"
+],
+[
+"天井高 (m)",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "3つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "会議室L3~L6の写真",
+"href": "",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室L3 ~ L6"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"800"
+],
+[
+"天井高 (m)",
+"5"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "画像ギャラリー"
+},
+{
+"t": "p",
+"h": "各画像をクリックすると拡大表示できます。"
+},
+{
+"t": "p",
+"h": "1枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "大会議室L1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "p",
+"h": "大会議室L1"
+},
+{
+"t": "p",
+"h": "2枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_m1.jpg",
+"alt": "大会議室L2",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_m1.jpg",
+"local": "assets/site/8d5a88e5a3bc4214.jpg"
+},
+{
+"t": "p",
+"h": "大会議室L2"
+},
+{
+"t": "p",
+"h": "3枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "大会議室L3-6",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "p",
+"h": "大会議室L3-6"
+},
+{
+"t": "p",
+"h": "4枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "大会議室エントランス",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "大会議室エントランス"
+},
+{
+"t": "h",
+"l": 2,
+"x": "会議室詳細情報"
+},
+{
+"t": "p",
+"h": "1つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"alt": "会議室M1の写真",
+"href": "",
+"local": "assets/site/d6c77987507a25ae.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室M1"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"100"
+],
+[
+"天井高 (m)",
+"3"
+]
+]
+},
+{
+"t": "p",
+"h": "2つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"alt": "会議室M5の写真",
+"href": "",
+"local": "assets/site/a4c19ae09175159d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室M5"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"100"
+],
+[
+"天井高 (m)",
+"3"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "画像ギャラリー"
+},
+{
+"t": "p",
+"h": "各画像をクリックすると拡大表示できます。"
+},
+{
+"t": "p",
+"h": "1枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"alt": "会議室M1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"local": "assets/site/d6c77987507a25ae.jpg"
+},
+{
+"t": "p",
+"h": "会議室M1"
+},
+{
+"t": "p",
+"h": "2枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"alt": "会議室M5",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"local": "assets/site/a4c19ae09175159d.jpg"
+},
+{
+"t": "p",
+"h": "会議室M5"
+},
+{
+"t": "p",
+"h": "3枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "大会議室エントランス",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "大会議室エントランス"
+},
+{
+"t": "h",
+"l": 2,
+"x": "会議室詳細情報"
+},
+{
+"t": "p",
+"h": "1つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"alt": "会議室S1の写真",
+"href": "",
+"local": "assets/site/c3ce949684854c20.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室S1"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"30"
+],
+[
+"天井高 (m)",
+"3"
+]
+]
+},
+{
+"t": "p",
+"h": "2つ目のブロック"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"alt": "会議室S3の写真",
+"href": "",
+"local": "assets/site/8b3246abf2acb98f.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室S3"
+},
+{
+"t": "table",
+"rows": [
+[
+"面積 (m2)",
+"50"
+],
+[
+"天井高 (m)",
+"3"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "画像ギャラリー"
+},
+{
+"t": "p",
+"h": "各画像をクリックすると拡大表示できます。"
+},
+{
+"t": "p",
+"h": "1枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"alt": "会議室S1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"local": "assets/site/c3ce949684854c20.jpg"
+},
+{
+"t": "p",
+"h": "会議室S1"
+},
+{
+"t": "p",
+"h": "2枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"alt": "会議室S3",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"local": "assets/site/8b3246abf2acb98f.jpg"
+},
+{
+"t": "p",
+"h": "会議室S3"
+},
+{
+"t": "p",
+"h": "3枚目"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "大会議室エントランス",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "大会議室エントランス"
+},
+{
+"t": "p",
+"h": "各種資料ダウンロード"
+},
+{
+"t": "p",
+"h": "イベント計画に必要な各種資料をこちらからダウンロードいただけます。 <br>施設概要、レイアウト、申請書類など、目的に応じた資料をご利用ください。"
+},
+{
+"t": "p",
+"h": "1行目"
+},
+{
+"t": "btn",
+"x": "各種施設レイアウト資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/down-layout/"
+},
+{
+"t": "btn",
+"x": "各種料金表資料ダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-charge/"
+},
+{
+"t": "p",
+"h": "3行目（右カラムは空）"
+},
+{
+"t": "btn",
+"x": "パンフレット資料などのダウンロード",
+"href": "https://www.aichiskyexpo.com/organizer-top/download-pamphlet/"
+},
+{
+"t": "p",
+"h": "活用事例を見る"
+},
+{
+"t": "p",
+"h": "これまで、実際に愛知国際展示場をご利用いただいた事例をご紹介します。施設利用のご検討にお役立てください。"
+},
+{
+"t": "p",
+"h": "=====================================\n     C) 2つ目のスライダー (mySwiper1)\n====================================="
+},
+{
+"t": "p",
+"h": "スライド1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/jirei6.jpg",
+"alt": "会議室",
+"href": "",
+"local": "assets/site/8a7445e40a5f338a.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "会議室"
+},
+{
+"t": "p",
+"h": "学会、会議、企業イベント、懇親会などのイベントの他、ホールと併せてイベントスタッフなどの控室としてのご利用も可能です。"
+},
+{
+"t": "p",
+"h": "利用施設：展示ホールF"
+},
+{
+"t": "p",
+"h": "ナビゲーションボタン"
+},
+{
+"t": "p",
+"h": "❮"
+},
+{
+"t": "p",
+"h": "❯"
+},
+{
+"t": "p",
+"h": "ページネーション"
+},
+{
+"t": "p",
+"h": "ご利用料金・利用照会"
+},
+{
+"t": "p",
+"h": "1つ目ボックス"
+},
+{
+"t": "btn",
+"x": "ご利用料金",
+"href": "https://www.aichiskyexpo.com/organizer-top/forusecharge/"
+},
+{
+"t": "p",
+"h": "2つ目ボックス"
+},
+{
+"t": "btn",
+"x": "会議施設利用照会",
+"href": "https://www.aichiskyexpo.com/organizer-top/contact-foruse/"
+},
+{
+"t": "p",
+"h": "そのほかの施設"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－展示施設案内"
+},
+{
+"t": "p",
+"h": "展示ホールAは高さ20mの無柱空間で、多様なイベントに対応可能。ホールB～Fは各10,000㎡あり、連結して50,000㎡の国内最大級の展示スペースを提供できます。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－多目的利用地"
+},
+{
+"t": "p",
+"h": "約36,000㎡の多目的利用地は、野外コンサートや車の試乗会など多様な屋外イベントに利用可能です。搬入車両や大型バスの待機場、屋外レストランやカフェスペースとしてもご利用いただけます。"
+}
+],
+"imageLocal": "assets/site/3f0bea3ec65c3f38.jpg"
+}

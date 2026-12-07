@@ -1,0 +1,73 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/welcomesupport-contact/",
+"path": "/en/organizer-top-en/welcomesupport-contact/",
+"lang": "en",
+"kind": "page",
+"title": "Welcome Support Contact",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Welcome Support Contact"
+},
+{
+"t": "p",
+"h": "－Welcome Support"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Welcome Support - Welcome Support Contact"
+]
+},
+{
+"t": "p",
+"h": "Welcome support"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hojokin/\">Subsidy Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hotel/\">Hotel Benefits</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-restaurant/\">Restaurant Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-traffic/\">Traffic Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-media/\">Advertising</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-tourist/\">Tourism Infomation</a>",
+"Welcome Support Contact"
+]
+},
+{
+"t": "p",
+"h": "About Inquiries"
+},
+{
+"t": "p",
+"h": "For inquiries about WelcomeSupport’s support services, please contact us using the telephone number below or via the inquiry form."
+},
+{
+"t": "h",
+"l": 2,
+"x": "For inquiries by phone"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"0569-38-2361（Main Line）"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Inquiry form (WelcomeSupport)"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

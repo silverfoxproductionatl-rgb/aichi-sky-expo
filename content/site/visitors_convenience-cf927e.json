@@ -1,0 +1,75 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/convenience/",
+"path": "/visitors/convenience/",
+"lang": "ja",
+"kind": "page",
+"title": "コンビニ情報",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "コンビニ情報"
+},
+{
+"t": "p",
+"h": "－レストラン・ホテル・コンビニ情報"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"レストラン・ホテル・コンビニ情報 - コンビニ情報"
+]
+},
+{
+"t": "p",
+"h": "レストラン・ホテル・コンビニ情報"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/visitors/hotel-list\">ホテル情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/restaurant_list/\">レストラン情報</a>",
+"コンビニ情報"
+]
+},
+{
+"t": "p",
+"h": "コンビニ情報"
+},
+{
+"t": "p",
+"h": "周辺のコンビニ情報を提供しています。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "空港エリア"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/近隣コンヒ゛ニのこ゛案内_0805_final.png",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/近隣コンヒ゛ニのこ゛案内_0805_final.png",
+"local": "assets/site/f7aad2ad76cecdf1.png"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"ローソン S FLIGHT OF DREAMS店<br> 〒479-0881 愛知県常滑市セントレア４丁目10-5",
+"ファミリーマート セントレアホテルプラザ店<br> 〒479-0881 愛知県常滑市セントレア１丁目１ 中部国際空港",
+"ローソン 中部国際空港店<br> 〒479-0881 愛知県常滑市セントレア１丁目１",
+"セブン‐イレブン 東横INN中部国際空港本館店<br> 〒479-0881 愛知県常滑市セントレア４丁目２−５",
+"ファミリーマート 東横INN中部国際空港店<br> 〒479-0881 愛知県常滑市セントレア４丁目２−５"
+]
+}
+],
+"imageLocal": ""
+}

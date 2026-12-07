@@ -1,0 +1,840 @@
+{
+"url": "https://www.aichiskyexpo.com/",
+"path": "/",
+"lang": "ja",
+"kind": "page",
+"title": "愛知県国際展示場",
+"desc": "Aichi Sky Expoは、日本唯一の常設保税展示場です。保税展示場では、海外からの貨物への課税免除、手続きの簡易化により、国内規模の見本市・展示会・博覧会などの運営がスムーズに行えます。Aichi Sky Expoは、各ホール10,000m²の広さを有し、ホールBからFは連結可能で、最大50,000m²の総展示面積を演出することができます。また、天井高20ｍの無柱空間であるホールＡや、 約36,000㎡を誇る屋外多目的利用地、全18室の大、中、小会議室など多種多様な空間を有しており、展示会・見本市はもちろんのこと、大規模コンサートやフェス、スポーツ、eスポーツ大会、式典、学会、国際会議など幅広いイベントに対応可能です。",
+"image": "",
+"date": "2026-12-14",
+"blocks": [
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.instagram.com/aichi_sky_expo_official/\"></a>",
+"<a href=\"https://www.youtube.com/@aichiskyexpo6957\"></a>",
+"<a href=\"https://www.linkedin.com/company/aichi-sky-expo/\"></a>",
+"<a href=\"https://x.com/Aichi_Sky_Expo\"></a>",
+"<a href=\"https://www.facebook.com/Aichi.Sky.Expo/\"></a>"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo © All rights reserved"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "ブランドコンセプト"
+},
+{
+"t": "p",
+"h": "イベントは、<br>愛知から世界へ。"
+},
+{
+"t": "p",
+"h": "イベントは、<br>愛知から<br>世界へ。"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "地震発生時の避難方法について"
+},
+{
+"t": "p",
+"h": "重要なお知らせ"
+},
+{
+"t": "p",
+"h": "駐車場利用制限のお知らせ（12月14日～24日）"
+},
+{
+"t": "p",
+"h": "平素よりAichi Sky Expoをご利用いただき、誠にありがとうございます。<br>下記期間中、イベント開催に伴い、第1駐車場（P1）および第2駐車場（P2）を閉鎖いたします。"
+},
+{
+"t": "p",
+"h": "2026年12月14日（月）～12月24日（木）"
+},
+{
+"t": "p",
+"h": "また、駐車場閉鎖に伴い、12月13日中には出庫いただくようお願い申し上げます。"
+},
+{
+"t": "p",
+"h": "期間中は第1駐車場および第2駐車場をご利用いただけませんので、お車でお越しのお客様はセントレア駐車場をご利用いただきますようお願いいたします。"
+},
+{
+"t": "p",
+"h": "なお、12月23日（水） イベントの関係者の方はご利用いただけます。"
+},
+{
+"t": "p",
+"h": "ご利用のお客様にはご不便をおかけいたしますが、ご理解とご協力を賜りますようお願い申し上げます。"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "end link opening"
+},
+{
+"t": "h",
+"l": 3,
+"x": "来場者の方へ"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "来場者向けTOP"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "アクセス"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "レストラン・ホテル・コンビニ情報"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "end link opening"
+},
+{
+"t": "h",
+"l": 3,
+"x": "主催者の方へ"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "主催者向けTOP"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "選ばれる理由"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "施設案内"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "ご利用ガイド"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "サポートメニュー"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "活用事例"
+},
+{
+"t": "p",
+"h": "link opening"
+},
+{
+"t": "p",
+"h": "About Us"
+},
+{
+"t": "p",
+"h": "イベント情報"
+},
+{
+"t": "p",
+"h": "右上ナビ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/07/名称未設定のデザイン-4.png",
+"alt": "第64回　技能五輪全国大会",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/ea0e69bbf5a7d027.png"
+},
+{
+"t": "p",
+"h": "2026.12.04 (Fri) - 2026.12.07 (Mon)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第64回 技能五輪全国大会"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/高校生ロボットSIリーグ.png",
+"alt": "第5回高校生ロボットシステムインテグレーション競技会/あいちロボフェス",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/7ceb7a580b58967b.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.13 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第5回高校生ロボットシステムインテグレーション競技会/あいちロボフェス"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/06/名称未設定のデザイン-1.png",
+"alt": "M!LK ARENA TOUR 2026-2027「シャカリキ レボリューション」",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/822198293c0c89f5.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.13 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "M!LK ARENA TOUR 2026-2027「シャカリキ レボリューション」"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/06/名称未設定のデザイン-2.png",
+"alt": "第14回全国少年少女チャレンジ創造コンテスト",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202612",
+"local": "assets/site/ebc308c31d52db07.png"
+},
+{
+"t": "p",
+"h": "2026.12.12 (Sat) - 2026.12.12 (Sat)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "第14回全国少年少女チャレンジ創造コンテスト"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/JMoF_1.png",
+"alt": "JMoF 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/4b8b30c02da69506.png"
+},
+{
+"t": "p",
+"h": "2027.01.08 (Fri) - 2027.01.10 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "JMoF 2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/Wan-Wonder-Fes.png",
+"alt": "Wan! wonder FES",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/357c14997ba5dd64.png"
+},
+{
+"t": "p",
+"h": "2027.01.10 (Sun) - 2027.01.10 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Wan! wonder FES"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/名称未設定のデザイン-3.png",
+"alt": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/35bab69d8bc35001.png"
+},
+{
+"t": "p",
+"h": "2027.01.15 (Fri) - 2027.01.17 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/03/800×600-HPビジュアル-2.png",
+"alt": "ユニアリフェスティバル 26-27",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/9332e5d8d7cee690.png"
+},
+{
+"t": "p",
+"h": "2027.01.16 (Sat) - 2027.01.16 (Sat)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ユニアリフェスティバル 26-27"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/STARGLOW-1.png",
+"alt": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn –",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202701",
+"local": "assets/site/17faaa5bdf64116e.png"
+},
+{
+"t": "p",
+"h": "2027.01.30 (Sat) - 2027.01.31 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn –"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/1.png",
+"alt": "GLAY ARENA TOUR 2026-2027 “EXOFIRE”",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/ae3695eb65b47e9e.png"
+},
+{
+"t": "p",
+"h": "2027.02.06 (Sat) - 2027.02.07 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "GLAY ARENA TOUR 2026-2027 “EXOFIRE”"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/名称未設定のデザイン.png",
+"alt": "プレイヤーズコンベンション　愛知2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/0daab240b4a28055.png"
+},
+{
+"t": "p",
+"h": "2027.02.06 (Sat) - 2027.02.07 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "プレイヤーズコンベンション 愛知2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/レプタイルズ.png",
+"alt": "ジャパンレプタイルズショー in 愛知",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/9f9396d45e9e3212.png"
+},
+{
+"t": "p",
+"h": "2027.02.13 (Sat) - 2027.02.14 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "ジャパンレプタイルズショー in 愛知"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/Travis-Japan.png",
+"alt": "Travis Japan Concert Tour 2027 Jewelry Basket",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/68a4c220be25d602.png"
+},
+{
+"t": "p",
+"h": "2027.02.20 (Sat) - 2027.02.21 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Travis Japan Concert Tour 2027 Jewelry Basket"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/07/名称未設定のデザイン.png",
+"alt": "デュエル・マスターズ　25周年ツアー",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202702",
+"local": "assets/site/c9bf3550537ca5e5.png"
+},
+{
+"t": "p",
+"h": "2027.02.28 (Sun) - 2027.02.28 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "デュエル・マスターズ 25周年ツアー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/09/Rumble-JAG.png",
+"alt": "RUMBLE×JAG 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202703",
+"local": "assets/site/d54092791dcb7e53.png"
+},
+{
+"t": "p",
+"h": "2027.03.13 (Sat) - 2027.03.14 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "RUMBLE×JAG 2027"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/08/名称未設定のデザイン.png",
+"alt": "Creepy Nuts ONEMAN TOUR 2027",
+"href": "https://www.aichiskyexpo.com/ase-event/?ym=202703",
+"local": "assets/site/b9440964880e3d8e.png"
+},
+{
+"t": "p",
+"h": "2027.03.20 (Sat) - 2027.03.21 (Sun)"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Creepy Nuts ONEMAN TOUR 2027"
+},
+{
+"t": "p",
+"h": "下部コントロール：左に再生/停止、右にドット"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/ase-event/\">イベント一覧へ</a>"
+},
+{
+"t": "p",
+"h": "よくある質問"
+},
+{
+"t": "h",
+"l": 4,
+"x": "駐車場はありますか？料金はいくらですか？"
+},
+{
+"t": "p",
+"h": "駐車場情報をご覧ください。"
+},
+{
+"t": "btn",
+"x": "駐車場情報へ",
+"href": "https://www.aichiskyexpo.com/parking/"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "障がい者用の駐車場はありますか？予約はできますか？"
+},
+{
+"t": "p",
+"h": "第１駐車場（有料）内に障がい者用（40台）、ヘルプマーク用（３台）があります。ご予約はお受けしておりませんのでご了承ください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "車いすは借りられますか？"
+},
+{
+"t": "p",
+"h": "総合案内（モール中央）に施設内専用の貸出車いす(無料・5台)がございます。介助式車椅子で後ろから介助者が押して動くタイプです。 お付き添いサービスはございません。ご予約はお受けしておりませんのでご了承ください。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "h",
+"l": 4,
+"x": "空港の駐車場に止めましたが、割引できないですか？"
+},
+{
+"t": "p",
+"h": "当施設をご利用のお客様は、「通常期」に限り割引が受けられます。中部国際空港駐車場については、駐車券を当館総合案内にご提示ください。但し、割引率などは空港駐車場にお尋ね下さい。精算に関しては、空港駐車場の精算機でのみお支払い頂けます。"
+},
+{
+"t": "p",
+"h": ".elementskit-card END"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/faq/\">よくある質問一覧へ</a>"
+},
+{
+"t": "p",
+"h": "お知らせ"
+},
+{
+"t": "p",
+"h": "2026/12/03"
+},
+{
+"t": "p",
+"h": "プレスリリース"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/aichi-sky-expo%e3%80%81%e4%b8%96%e7%95%8c%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%8c%e3%82%8b%e5%9b%bd%e5%86%85%e6%9c%80%e5%a4%a7%e7%b4%9a%e3%81%ae%e6%8a%80%e8%83%bd%e3%81%ae%e8%88%9e%e5%8f%b0-%e3%80%8c/\">Aichi Sky Expo、世界へつながる国内最大級の技能の舞台 「技能五輪全国大会・全国アビリンピック」明日12月4日～7日開催</a>"
+},
+{
+"t": "p",
+"h": "2026/11/25"
+},
+{
+"t": "p",
+"h": "プレスリリース"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e8%87%aa%e5%8b%95%e8%bb%8a%e6%a5%ad%e7%95%8c%e3%81%ae%e6%9c%aa%e6%9d%a5%e3%81%8caichi-sky-expo%e3%81%8b%e3%82%89%e3%81%af%e3%81%98%e3%81%be%e3%82%8b%e3%80%80%e3%80%80%e3%80%8c%e7%ac%ac9%e5%9b%9e/\">自動車業界の未来がAichi Sky Expoからはじまる「第9回［名古屋］オートモーティブ ワールド」開幕</a>"
+},
+{
+"t": "p",
+"h": "2026/11/12"
+},
+{
+"t": "p",
+"h": "来場者の方への情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e9%a7%90%e8%bb%8a%e5%a0%b4%e5%88%a9%e7%94%a8%e5%88%b6%e9%99%90%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%8812%e6%9c%8814%e6%97%a5%ef%bd%9e24%e6%97%a5%ef%bc%89/\">駐車場利用制限のお知らせ（12月14日～24日）</a>"
+},
+{
+"t": "p",
+"h": "2026/10/29"
+},
+{
+"t": "p",
+"h": "プレスリリース"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/%e7%ac%ac20%e5%9b%9e%e3%82%a2%e3%82%b8%e3%82%a2%e7%ab%b6%e6%8a%80%e5%a4%a7%e4%bc%9a%ef%bc%882026-%e6%84%9b%e7%9f%a5%e3%83%bb%e5%90%8d%e5%8f%a4%e5%b1%8b%ef%bc%89%e8%a8%98%e5%bf%b5%e6%a8%b9%ef%bc%88/\">第20回アジア競技大会（2026/愛知・名古屋）記念樹（オリーブ）植樹式が開催されました</a>"
+},
+{
+"t": "p",
+"h": "2026/09/09"
+},
+{
+"t": "p",
+"h": "その他の情報"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/aichi-sky-expo%e7%9c%8c%e7%94%a3%e5%93%81pr%e3%82%b3%e3%83%bc%e3%83%8a%e3%83%bc%e5%87%ba%e5%b1%95%e8%80%85%e5%8b%9f%e9%9b%86%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/\">県産品PRコーナー出展者募集について</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/allnews/\">お知らせ一覧へ</a>"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokonameshatoru-banner.jpg",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/62/",
+"local": "assets/site/4a4b0e251e6c0c19.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/omotenashi20260601.jpg",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/55/",
+"local": "assets/site/158ebcc52d7787e0.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/tokomice.gif",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/mice/",
+"local": "assets/site/74b2c736cff9a01b.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/AichiSkyExpo_livecam_1606×333.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/e799c649e2e68839.gif"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/parking-info3-1.gif",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/#parking-fee",
+"local": "assets/site/b64a302c8144d399.gif"
+},
+{
+"t": "p",
+"h": "AICHI SKY EXPOとは"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"日本一近代的な国際会議・展示場",
+"日本初の国際空港直結型",
+"日本唯一の常設の保税展示場",
+"ものづくりで世界を大きくリードする愛知"
+]
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/organizer-top/why_aichi-sky-expo/\">Aichi Sky Expoをもっと知る</a>"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/topwhyase2.jpg",
+"alt": "topwhyase2",
+"href": "",
+"local": "assets/site/af57dfe8f2be7749.jpg"
+},
+{
+"t": "p",
+"h": "アクセス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"名古屋駅から名鉄利用で最速 28 分",
+"中部国際空港から徒歩で 5 分"
+]
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/VuJWMGMTcVqfeW6K6\">Google Map</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#koukyo\">公共交通機関でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#toho\">空港からの徒歩案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#car\">車でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/parking/\">駐車場情報・ライブカメラ</a>"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/transport.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/34f26a9f5de069ea.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/walk.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/008c88856c4a6152.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/car.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/662c577fa9ed7d97.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/p.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/68c74f6b04241af6.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/chitahanto-map412.png",
+"alt": "chitahanto-map412",
+"href": "",
+"local": "assets/site/3900883bd1394bb1.png"
+},
+{
+"t": "p",
+"h": "<a href=\"https://maps.app.goo.gl/VuJWMGMTcVqfeW6K6\">Google Map</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/access/#koukyo\">公共交通機関でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#toho\">空港からの徒歩案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/access/#car\">車でのアクセス</a>",
+"<a href=\"https://www.aichiskyexpo.com/parking/\">駐車場情報・ライブカメラ</a>"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/transport.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/34f26a9f5de069ea.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#koukyo",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/walk.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/008c88856c4a6152.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#toho",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/car.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/662c577fa9ed7d97.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/access/#car",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/08/p.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/68c74f6b04241af6.svg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/buttonicon2-1.svg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/parking/",
+"local": "assets/site/b913f131bd40aff1.svg"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－ WELCOME SUPPORT"
+},
+{
+"t": "p",
+"h": "Welcome Supportは、Aichi Sky Expoをご利用になる催事主催者様、出展者様へ提供する特別支援メニューです。 愛知県、AICEC（Aichi Sky Expo運営会社）により構成された「Aichi Sky Expo活性化推進機構」を始め、地域の行政・団体・企業が一丸となって主催者様を支援いたします。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "－ SDGsへの取り組み"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoは展示場である前に社会の一員です。そんな社会の一員としての責任を果たすべく、事業を通じて、持続可能な社会の実現を図ります。 SDGsの指標に基づき、全社一丸となって多様な取り組みを企画・実施し、「地球・人にやさしい展示場」を目指して、日々勤しんでいます。"
+}
+],
+"imageLocal": ""
+}

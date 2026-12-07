@@ -1,0 +1,35 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/asesearch/",
+"path": "/organizer-top/asesearch/",
+"lang": "ja",
+"kind": "page",
+"title": "検索",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "検索"
+},
+{
+"t": "p",
+"h": "－Search"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/\">主催者向けTOP</a>",
+"検索"
+]
+},
+{
+"t": "p",
+"h": "検索:"
+}
+],
+"imageLocal": ""
+}

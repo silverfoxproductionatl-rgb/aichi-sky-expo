@@ -1,0 +1,66 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/contact-forconferuse/",
+"path": "/en/organizer-top-en/contact-forconferuse/",
+"lang": "en",
+"kind": "page",
+"title": "Conference Room Use Inquiry",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Conference Room Use Inquiry"
+},
+{
+"t": "p",
+"h": "－Usage Guide"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Usage Guide - Conference Room Use Inquiry"
+]
+},
+{
+"t": "p",
+"h": "Usage Guide"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/useflow/\">Flow of Use</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/forusecharge/\">Usage Fees</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/contact-foruse/\">Exhibition Facility Use Inquiry</a>",
+"Conference Room Use Inquiry"
+]
+},
+{
+"t": "p",
+"h": "Inquire about the availability conference facilities"
+},
+{
+"t": "p",
+"h": "We accept usage inquiries starting one and a half years prior to the intended start date."
+},
+{
+"t": "p",
+"h": "Please note that submitting this form is for inquiry purposes only and does not guarantee a reservation. We will contact you within one business day to inform you of the outcome of your request."
+},
+{
+"t": "p",
+"h": "Any personal information you provide will be managed responsibly in accordance with our <a href=\"https://www.aichiskyexpo.com/privacy-policy/?lang=en\">Privacy Policy</a>."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Use Inquiry for Conference Facilities"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

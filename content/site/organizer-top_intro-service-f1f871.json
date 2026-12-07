@@ -1,0 +1,218 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/intro-service/",
+"path": "/organizer-top/intro-service/",
+"lang": "ja",
+"kind": "page",
+"title": "ケータリング/その他サービス",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "ケータリング/その他サービス"
+},
+{
+"t": "p",
+"h": "－施設案内"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"施設案内 - ケータリング/その他サービス"
+]
+},
+{
+"t": "p",
+"h": "施設案内"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-shisetsu/\">展示施設案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-meeting/\">会議施設案内</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/intro-multi/\">多目的利用地案内</a>",
+"ケータリング/その他サービス"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo 厨房設備サービス"
+},
+{
+"t": "p",
+"h": "HACCP方式を参考に調理の動線を考慮し、日本最大級の約375㎡に、ホテル厨房並みの充実した業務用設備を揃えています。食品営業許可証、菓子製造業許可証を備えておりますので、ケータリングサービスの提供だけに関わらず、イベント専属シェフによる調理、出展ブースでは調理が難しいもの、食のイベントでの仕込み等々、安心・安全な厨房設備をご利用いただけます。"
+},
+{
+"t": "p",
+"h": "キッチン画像スライダー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen1.jpg",
+"alt": "キッチン1",
+"href": "",
+"local": "assets/site/2212710b08c2b770.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen2.jpg",
+"alt": "キッチン2",
+"href": "",
+"local": "assets/site/177027335795c55b.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen3.jpg",
+"alt": "キッチン3",
+"href": "",
+"local": "assets/site/fbefabf4f3bb4c7e.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen4.jpg",
+"alt": "キッチン4",
+"href": "",
+"local": "assets/site/17c2507542815c07.jpg"
+},
+{
+"t": "p",
+"h": "必要なだけスライドを追加"
+},
+{
+"t": "p",
+"h": "ケータリングサービス"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo料飲専門のコーディネータ―が会議室での小規模な懇親会からホール内での大規模なパーティーまで予算、お客様からのリクエストに合わせて、複数の提携事業者から最適なご提案および当日までのフォローアップをさせて頂きます。"
+},
+{
+"t": "p",
+"h": "ケータリング問合せフォームはこちらから"
+},
+{
+"t": "btn",
+"x": "ケータリングお問合せフォーム",
+"href": "https://form.run/@contact-HToVyQl8xHMMJDbqUDru"
+},
+{
+"t": "p",
+"h": "キッチン画像スライダー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering1.jpg",
+"alt": "キッチン1",
+"href": "",
+"local": "assets/site/60116a3e2f409432.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering2.jpg",
+"alt": "キッチン2",
+"href": "",
+"local": "assets/site/c225912bbe26e4fb.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering3.jpg",
+"alt": "キッチン3",
+"href": "",
+"local": "assets/site/6630a15e40d03f90.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering4.jpg",
+"alt": "キッチン4",
+"href": "",
+"local": "assets/site/c3f6cedc2be38097.jpg"
+},
+{
+"t": "p",
+"h": "必要なだけスライドを追加"
+},
+{
+"t": "p",
+"h": "お弁当サービスメニュー"
+},
+{
+"t": "p",
+"h": "館内のフードコートやカフェを運営するCEZARS KITCHENはお弁当やお茶の手配、コーヒーポットサービスなども承っております。 会議室やホール内の展示会小間への配達や空き箱回収、処理までのワンストップサービスの提供、また大規模催事においてはお客様からのご要望に応じてメニューのご提案をさせて頂きます。"
+},
+{
+"t": "p",
+"h": "お弁当の問合せフォームはこちらから"
+},
+{
+"t": "btn",
+"x": "お弁当お問合せフォーム",
+"href": "https://form.run/@contact-w1csMdoBZgjCC9QaKo2p"
+},
+{
+"t": "p",
+"h": "換気設備"
+},
+{
+"t": "p",
+"h": "ホールAには旋回流ファン、ホールA-Fにはシーリングファンを備えています。展示会場は窓がなく、換気がしにくいイメージですが、Aichi Sky Expoは効果的な換気をし、会場内の衛生環境を整えることが出来ます。この換気設備はコロナ下でのイベント開催の施策としてお客様にご支持頂いております。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kannki.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/0677cb7382857c4c.jpg"
+},
+{
+"t": "p",
+"h": "その他サービス"
+},
+{
+"t": "p",
+"h": "HTML例"
+},
+{
+"t": "p",
+"h": "装飾施工"
+},
+{
+"t": "p",
+"h": "備品レンタル"
+},
+{
+"t": "p",
+"h": "イベント警備"
+},
+{
+"t": "p",
+"h": "運営スタッフ"
+},
+{
+"t": "p",
+"h": "通信回線サービス"
+},
+{
+"t": "p",
+"h": "清掃・廃棄物処理"
+},
+{
+"t": "p",
+"h": "シャトルバス"
+},
+{
+"t": "p",
+"h": "物流オペレーション"
+},
+{
+"t": "p",
+"h": "もし空セルがあれば .service-item.empty で追加"
+}
+],
+"imageLocal": ""
+}

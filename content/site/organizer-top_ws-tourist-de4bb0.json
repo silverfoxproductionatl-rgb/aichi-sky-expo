@@ -1,0 +1,101 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/ws-tourist/",
+"path": "/organizer-top/ws-tourist/",
+"lang": "ja",
+"kind": "page",
+"title": "観光情報",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "観光情報"
+},
+{
+"t": "p",
+"h": "－Welcome Support"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"Welcome support - 観光情報"
+]
+},
+{
+"t": "p",
+"h": "Welcome support"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-hojokin/\">Aichi Sky Expo利用促進補助金情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-hotel/\">ホテル特典</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-restaurant/\">レストラン情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-traffic/\">主催者向けの交通情報</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/ws-media/\">広告掲載の情報</a>",
+"観光情報",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/welcomesupport-contact/\">WelcomeSupportお問合せ</a>"
+]
+},
+{
+"t": "p",
+"h": "主催者向けの観光情報"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo周辺地域の観光情報を紹介します。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "とこなめMICEカタログ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/mice800-1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/8947b306596a5a56.jpg"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo(愛知国際展示場)で会議やイベントにお越しのビジターの皆さまへ向けて、常滑市をさらに満喫していただけるよう、グルメや体験などの“観光地とこなめ”おすすめ情報をまとめた「とこなめMICEカタログ」をぜひご活用ください！ 常滑らしさを体験してもらい、楽しんでいただくために、様々なプログラムをご用意しています。"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/03/とこなめMICEカタログ20240718.pdf\">とこなめMICEカタログ 詳細はこちら</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "とこなめ観光ナビ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tokonamekanko.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/c3e9ab04e68e8b75.jpg"
+},
+{
+"t": "p",
+"h": "常滑観光ナビは、愛知県常滑市の観光情報を提供する公式サイトです。焼き物散歩道や常滑焼、セントレア空港、りんくうビーチなどの観光スポットや、陶芸体験、地元グルメ、イベント情報を紹介しています。季節ごとの特集やモデルコースもあり、訪問者が常滑を存分に楽しめるように工夫されています。また、交通アクセスや宿泊情報も充実しており、観光の計画に役立ちます。"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.tokoname-kankou.net/\">とこなめ観光ナビ 詳細はこちら</a>"
+},
+{
+"t": "btn",
+"x": "Welcome Supportについてお問い合わせはこちら",
+"href": "https://www.aichiskyexpo.com/organizer-top/welcomesupport-contact/"
+}
+],
+"imageLocal": ""
+}

@@ -1,0 +1,677 @@
+[
+ {
+  "path": "/ase-event/",
+  "lang": "ja",
+  "kind": "event",
+  "title": "イベント情報 アーカイブ",
+  "date": "2026-12-04",
+  "file": "ase-event-969d1a.json",
+  "image": ""
+ },
+ {
+  "path": "/ase-event/the-idolmster-cinderella-girls-shout-out-live/",
+  "lang": "ja",
+  "kind": "event",
+  "title": "THE IDOLM@STER CINDERELLA GIRLS Shout out Live!!!",
+  "date": "",
+  "file": "ase-event_the-idolmster-cinderella-girls-shout-out-live-92ee9a.json",
+  "image": ""
+ },
+ {
+  "path": "/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "愛知県国際展示場",
+  "date": "2026-12-14",
+  "file": "_home-6666cd.json",
+  "image": ""
+ },
+ {
+  "path": "/access/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "アクセス",
+  "date": "",
+  "file": "access-380f75.json",
+  "image": "assets/site/4a308aea4f6ac402.svg"
+ },
+ {
+  "path": "/allnews/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "お知らせ",
+  "date": "2026-12-03",
+  "file": "allnews-573e89.json",
+  "image": ""
+ },
+ {
+  "path": "/contact-complete/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "お問合せフォーム－送信完了",
+  "date": "",
+  "file": "contact-complete-771ba9.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/contact-form/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "お問合せフォーム",
+  "date": "",
+  "file": "contact-form-5c0d12.json",
+  "image": ""
+ },
+ {
+  "path": "/contact-foruse-complete/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "展示施設・会議室利用照会フォーム－送信完了",
+  "date": "",
+  "file": "contact-foruse-complete-a37669.json",
+  "image": ""
+ },
+ {
+  "path": "/en/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Aichi Sky Expo",
+  "date": "",
+  "file": "en-310425.json",
+  "image": ""
+ },
+ {
+  "path": "/en/contact-us/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Contact Us",
+  "date": "",
+  "file": "en_contact-us-2d39d1.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/en/organizer-top-en/",
+  "lang": "en",
+  "kind": "page",
+  "title": "For Organizers Top",
+  "date": "",
+  "file": "en_organizer-top-en-b69f88.json",
+  "image": ""
+ },
+ {
+  "path": "/en/organizer-top-en/asesearch/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Search",
+  "date": "",
+  "file": "en_organizer-top-en_asesearch-8e2091.json",
+  "image": ""
+ },
+ {
+  "path": "/en/organizer-top-en/contact-forconferuse/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Conference Room Use Inquiry",
+  "date": "",
+  "file": "en_organizer-top-en_contact-forconferuse-cb8edd.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/en/organizer-top-en/down-layout/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Download Facility Layout Documents",
+  "date": "2019-12-27",
+  "file": "en_organizer-top-en_down-layout-6ca1b5.json",
+  "image": ""
+ },
+ {
+  "path": "/en/organizer-top-en/intro-meeting/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Conference Facilities Guide",
+  "date": "",
+  "file": "en_organizer-top-en_intro-meeting-58b2d4.json",
+  "image": "assets/site/3f0bea3ec65c3f38.jpg"
+ },
+ {
+  "path": "/en/organizer-top-en/intro-multi/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Multipurpose Area Guide",
+  "date": "",
+  "file": "en_organizer-top-en_intro-multi-3dfa74.json",
+  "image": "assets/site/49933cdca184e325.jpg"
+ },
+ {
+  "path": "/en/organizer-top-en/intro-service/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Catering / Other Services",
+  "date": "",
+  "file": "en_organizer-top-en_intro-service-50ff1d.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/en/organizer-top-en/intro-shisetsu/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Exhibition Facilities Guide",
+  "date": "",
+  "file": "en_organizer-top-en_intro-shisetsu-a1a85a.json",
+  "image": "assets/site/980caec89d2e4759.jpg"
+ },
+ {
+  "path": "/en/organizer-top-en/welcomesupport-contact/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Welcome Support Contact",
+  "date": "",
+  "file": "en_organizer-top-en_welcomesupport-contact-9e572d.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/en/organizer-top-en/ws-hojokin/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Subsidy Information",
+  "date": "",
+  "file": "en_organizer-top-en_ws-hojokin-3b9e54.json",
+  "image": ""
+ },
+ {
+  "path": "/en/organizer-top-en/ws-tourist/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Tourism Infomation",
+  "date": "",
+  "file": "en_organizer-top-en_ws-tourist-912d04.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/en/organizer-top-en/ws-traffic/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Traffic Information",
+  "date": "",
+  "file": "en_organizer-top-en_ws-traffic-2bd847.json",
+  "image": ""
+ },
+ {
+  "path": "/en/privacy-policy/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Privacy Policy",
+  "date": "",
+  "file": "en_privacy-policy-f82f13.json",
+  "image": ""
+ },
+ {
+  "path": "/en/site-management-policy/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Site Management Policy",
+  "date": "",
+  "file": "en_site-management-policy-27133c.json",
+  "image": ""
+ },
+ {
+  "path": "/en/social-media-policy/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Social Media Policy",
+  "date": "",
+  "file": "en_social-media-policy-9fcb09.json",
+  "image": ""
+ },
+ {
+  "path": "/lost-and-found-complete/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "落とし物お問合せフォーム－送信完了",
+  "date": "",
+  "file": "lost-and-found-complete-23457c.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/lp/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "日本最大級の広さで多彩なイベントを実現するAichi Sky Expo",
+  "date": "",
+  "file": "lp-56b1ef.json",
+  "image": "assets/site/712dd46dc9194af2.png"
+ },
+ {
+  "path": "/organizer-top/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "主催者向けトップ",
+  "date": "",
+  "file": "organizer-top-75bd2d.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/asesearch/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "検索",
+  "date": "",
+  "file": "organizer-top_asesearch-a5d56a.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/company-intro/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "会社概要/社長あいさつ",
+  "date": "2018-01-19",
+  "file": "organizer-top_company-intro-a8eab4.json",
+  "image": "assets/site/4a308aea4f6ac402.svg"
+ },
+ {
+  "path": "/organizer-top/forusecharge/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "ご利用料金",
+  "date": "",
+  "file": "organizer-top_forusecharge-a2a5b4.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/intro-meeting/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "会議施設案内",
+  "date": "",
+  "file": "organizer-top_intro-meeting-b423fa.json",
+  "image": "assets/site/3f0bea3ec65c3f38.jpg"
+ },
+ {
+  "path": "/organizer-top/intro-multi/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "多目的利用地案内",
+  "date": "",
+  "file": "organizer-top_intro-multi-0d76f0.json",
+  "image": "assets/site/49933cdca184e325.jpg"
+ },
+ {
+  "path": "/organizer-top/intro-service/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "ケータリング/その他サービス",
+  "date": "",
+  "file": "organizer-top_intro-service-f1f871.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/intro-shisetsu/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "展示施設案内",
+  "date": "",
+  "file": "organizer-top_intro-shisetsu-17bb4b.json",
+  "image": "assets/site/980caec89d2e4759.jpg"
+ },
+ {
+  "path": "/organizer-top/recruit/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "求人情報",
+  "date": "",
+  "file": "organizer-top_recruit-aca302.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/ws-hojokin/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "Aichi Sky Expo利用促進補助金情報",
+  "date": "",
+  "file": "organizer-top_ws-hojokin-3f534a.json",
+  "image": ""
+ },
+ {
+  "path": "/organizer-top/ws-tourist/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "観光情報",
+  "date": "",
+  "file": "organizer-top_ws-tourist-de4bb0.json",
+  "image": ""
+ },
+ {
+  "path": "/parking/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "駐車場情報",
+  "date": "2026-11-12",
+  "file": "parking-960b7c.json",
+  "image": ""
+ },
+ {
+  "path": "/sitepolicy/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "サイトポリシー",
+  "date": "",
+  "file": "sitepolicy-c85fe2.json",
+  "image": ""
+ },
+ {
+  "path": "/socialmediapolicy/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "ソーシャルメディアポリシー",
+  "date": "",
+  "file": "socialmediapolicy-c01277.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "来場者向けTOP",
+  "date": "2026-12-04",
+  "file": "visitors-ee2158.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/barrier-free/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "バリアフリー情報",
+  "date": "",
+  "file": "visitors_barrier-free-87ead3.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/visitors/convenience/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "コンビニ情報",
+  "date": "",
+  "file": "visitors_convenience-cf927e.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/floormap/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "フロアマップ",
+  "date": "",
+  "file": "visitors_floormap-1b80d1.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/foodcourt/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "フードコート・カフェ・ショップ",
+  "date": "",
+  "file": "visitors_foodcourt-ddd88d.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/restaurant_list/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "レストラン情報",
+  "date": "2026-06-01",
+  "file": "visitors_restaurant_list-e632e0.json",
+  "image": ""
+ },
+ {
+  "path": "/visitors/storageservice/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "コインロッカー",
+  "date": "",
+  "file": "visitors_storageservice-8cb389.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/visitors/wifiservice/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "Wi-Fiサービス",
+  "date": "2021-10-10",
+  "file": "visitors_wifiservice-6ec3f0.json",
+  "image": "assets/site/bf839dae070a9ae7.svg"
+ },
+ {
+  "path": "/愛知県国際展示場テスト/",
+  "lang": "ja",
+  "kind": "page",
+  "title": "愛知県国際展示場テスト",
+  "date": "",
+  "file": "愛知県国際展示場テスト-22ea05.json",
+  "image": "assets/site/4a308aea4f6ac402.svg"
+ },
+ {
+  "path": "/10月11日から13日、ならびに11月1日から3日までの駐車料/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "10月11日から13日、ならびに11月1日から3日までの駐車料金の取り扱いについて",
+  "date": "2025-10-09",
+  "file": "10月11日から13日_ならびに11月1日から3日までの駐車料-5bf8cf.json",
+  "image": ""
+ },
+ {
+  "path": "/2025-年-9-月-2-日（火）より駐車場料金が改定されます/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "2025 年 9 月 2 日（火）より駐車場料金が改定されます",
+  "date": "2025-08-14",
+  "file": "2025-年-9-月-2-日_火_より駐車場料金が改定されます-34edd5.json",
+  "image": ""
+ },
+ {
+  "path": "/2025年度-愛知県国際展示場-計画停電について/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "2025年度 愛知県国際展示場 計画停電について",
+  "date": "2026-02-26",
+  "file": "2025年度-愛知県国際展示場-計画停電について-b34fb9.json",
+  "image": ""
+ },
+ {
+  "path": "/20th-aisagame-notice/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "工事にともなう第1駐車場の一時閉鎖について",
+  "date": "2026-08-14",
+  "file": "20th-aisagame-notice-3ae0ed.json",
+  "image": ""
+ },
+ {
+  "path": "/aichi-sky-expo、世界へつながる国内最大級の技能の舞台-「/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "Aichi Sky Expo、世界へつながる国内最大級の技能の舞台 「技能五輪全国大会・全国アビリンピック」明日12月4日～7日開催",
+  "date": "2026-12-03",
+  "file": "aichi-sky-expo_世界へつながる国内最大級の技能の舞台-_-47b4ae.json",
+  "image": ""
+ },
+ {
+  "path": "/aichi-sky-expo活性化推進機構「海外・国内-mice見本市等出展事/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "Aichi Sky Expo活性化推進機構「海外・国内 MICE見本市等出展事業」の業務委託先募集について",
+  "date": "2026-02-18",
+  "file": "aichi-sky-expo活性化推進機構_海外_国内-mice見本市等出展事-12e3c3.json",
+  "image": ""
+ },
+ {
+  "path": "/aichi-sky-expo県産品prコーナー出展者募集について/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "県産品PRコーナー出展者募集について",
+  "date": "2026-09-09",
+  "file": "aichi-sky-expo県産品prコーナー出展者募集について-dfc60f.json",
+  "image": ""
+ },
+ {
+  "path": "/「2025年11月1日から11月12日の間に障がい者割引適用され/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "「2025年11月1日から11月12日の間に障がい者割引適用されたお客様へのご案内」",
+  "date": "2025-11-20",
+  "file": "_2025年11月1日から11月12日の間に障がい者割引適用され-72863e.json",
+  "image": ""
+ },
+ {
+  "path": "/「2025年9月13日から9月15日の間に駐車場をご利用のお客/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "「2025年9月13日から9月15日の間に駐車場をご利用のお客様へのご案内」",
+  "date": "2025-10-09",
+  "file": "_2025年9月13日から9月15日の間に駐車場をご利用のお客-68e870.json",
+  "image": ""
+ },
+ {
+  "path": "/名古屋モーターサイクルショー-バイク駐車場のご/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "名古屋モーターサイクルショー バイク駐車場のご案内",
+  "date": "2026-04-07",
+  "file": "名古屋モーターサイクルショー-バイク駐車場のご-6e6f16.json",
+  "image": ""
+ },
+ {
+  "path": "/地域と調和したイベント運営に向けた取り組みに/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "地域と調和したイベント運営に向けた取り組みについて（音環境モニタリング実証実験）",
+  "date": "2026-04-27",
+  "file": "地域と調和したイベント運営に向けた取り組みに-513cb8.json",
+  "image": ""
+ },
+ {
+  "path": "/地震発生時の避難方法について/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "地震発生時の避難方法について",
+  "date": "2024-08-24",
+  "file": "地震発生時の避難方法について-48fef0.json",
+  "image": ""
+ },
+ {
+  "path": "/多目的利用地の貸出方法が変更になります/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "多目的利用地の貸出方法が変更になります",
+  "date": "2025-04-01",
+  "file": "多目的利用地の貸出方法が変更になります-2c51e4.json",
+  "image": ""
+ },
+ {
+  "path": "/愛知に移転して初開催！「第22回学生フォーミュラ/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "愛知に移転して初開催！「第22回学生フォーミュラ日本大会2024」 開催レポート",
+  "date": "2024-10-11",
+  "file": "愛知に移転して初開催_第22回学生フォーミュラ-7a4c1c.json",
+  "image": "assets/site/8ad22e9d88c0d924.png"
+ },
+ {
+  "path": "/愛知県国際展⽰場-施設維持管理業務委託（第３期/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "愛知県国際展⽰場 施設維持管理業務委託（第３期）の選定結果について",
+  "date": "2026-01-30",
+  "file": "愛知県国際展_場-施設維持管理業務委託_第３期-e86cf0.json",
+  "image": ""
+ },
+ {
+  "path": "/施設維持管理業務委託第3期-公募型プロポーザル-2/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "施設維持管理業務委託(第3期) 公募型プロポーザル追加公募について",
+  "date": "2026-02-06",
+  "file": "施設維持管理業務委託第3期-公募型プロポーザル-2-abb0f2.json",
+  "image": ""
+ },
+ {
+  "path": "/施設維持管理業務委託第3期-公募型プロポーザル-3/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "施設維持管理業務委託(第3期) 公募型プロポーザル追加公募【選定結果】",
+  "date": "2026-03-06",
+  "file": "施設維持管理業務委託第3期-公募型プロポーザル-3-415ddb.json",
+  "image": ""
+ },
+ {
+  "path": "/施設維持管理業務委託第3期-公募型プロポーザル/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "施設維持管理業務委託(第3期) 公募型プロポーザルについて",
+  "date": "2025-10-16",
+  "file": "施設維持管理業務委託第3期-公募型プロポーザル-29a7e4.json",
+  "image": ""
+ },
+ {
+  "path": "/知多半島で育てられた農産物が盛りだくさん！「/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "知多半島で育てられた農産物が盛りだくさん！「知って・食べて・体験する 知多どれフェスティバル」 開催レポート",
+  "date": "2025-02-07",
+  "file": "知多半島で育てられた農産物が盛りだくさん_-a1f794.json",
+  "image": "assets/site/c4ab8698b0e9f235.jpg"
+ },
+ {
+  "path": "/第20回アジア競技大会（2026-愛知・名古屋）記念樹（/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "第20回アジア競技大会（2026/愛知・名古屋）記念樹（オリーブ）植樹式が開催されました",
+  "date": "2026-10-28",
+  "file": "第20回アジア競技大会_2026-愛知_名古屋_記念樹_-acaf6b.json",
+  "image": ""
+ },
+ {
+  "path": "/自動車検査証及び自動車損害賠償責任保険の有効/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "自動車検査証及び自動車損害賠償責任保険の有効期限が失効した車両の公道走行について",
+  "date": "2025-07-16",
+  "file": "自動車検査証及び自動車損害賠償責任保険の有効-fb8a6f.json",
+  "image": ""
+ },
+ {
+  "path": "/自動車業界の未来がaichi-sky-expoからはじまる　　「第9回/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "自動車業界の未来がAichi Sky Expoからはじまる「第9回［名古屋］オートモーティブ ワールド」開幕",
+  "date": "2026-11-25",
+  "file": "自動車業界の未来がaichi-sky-expoからはじまる_第9回-ab1032.json",
+  "image": ""
+ },
+ {
+  "path": "/食に関する商品が一堂に！「food-style-chubu-2024」-開催レポー/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "食に関する商品が一堂に！「FOOD STYLE Chubu 2024」 開催レポート",
+  "date": "2024-10-30",
+  "file": "食に関する商品が一堂に_food-style-chubu-2024_-開催レポー-6969c1.json",
+  "image": "assets/site/afee815ee0b48a5a.jpg"
+ },
+ {
+  "path": "/駐車場ライブカメラ配信中/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "駐車場ライブカメラ配信中",
+  "date": "2025-08-31",
+  "file": "駐車場ライブカメラ配信中-522c32.json",
+  "image": ""
+ },
+ {
+  "path": "/駐車場利用制限のお知らせ（12月14日～24日）/",
+  "lang": "ja",
+  "kind": "post",
+  "title": "駐車場利用制限のお知らせ（12月14日～24日）",
+  "date": "2026-11-12",
+  "file": "駐車場利用制限のお知らせ_12月14日_24日_-f778c8.json",
+  "image": ""
+ }
+]

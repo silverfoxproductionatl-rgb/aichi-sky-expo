@@ -1,0 +1,101 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/ws-tourist/",
+"path": "/en/organizer-top-en/ws-tourist/",
+"lang": "en",
+"kind": "page",
+"title": "Tourism Infomation",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Tourism Infomation"
+},
+{
+"t": "p",
+"h": "－Welcome Support"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Welcome Support - Tourism Infomation"
+]
+},
+{
+"t": "p",
+"h": "Welcome support"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hojokin/\">Subsidy Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-hotel/\">Hotel Benefits</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-restaurant/\">Restaurant Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-traffic/\">Traffic Information</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/ws-media/\">Advertising</a>",
+"Tourism Infomation",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/welcomesupport-contact/\">Welcome Support Contact</a>"
+]
+},
+{
+"t": "p",
+"h": "Tourist Information for Organizers"
+},
+{
+"t": "p",
+"h": "Explore the attractions, culture, and experiences around Aichi Sky Expo."
+},
+{
+"t": "h",
+"l": 2,
+"x": "Tokoname MICE Catalog"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/mice800-1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/8947b306596a5a56.jpg"
+},
+{
+"t": "p",
+"h": "For visitors attending conferences and events at Aichi Sky Expo (Aichi International Exhibition Center), the ‘Tokoname MICE Catalog’ provides curated recommendations on gourmet dining, unique experiences, and must-visit attractions in Tokoname City. Make the most of your stay with this essential guide!<br>We offer a variety of programs to help you experience and enjoy the unique charm of Tokoname."
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/03/とこなめMICEカタログ20240718.pdf\">Tokoname MICE Catalog – Details</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Tokoname Tourism Navi"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/tokonamekanko.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/c3e9ab04e68e8b75.jpg"
+},
+{
+"t": "p",
+"h": "“Tokoname Tourism Navi” is the official website providing tourist information about Tokoname City, Aichi Prefecture. It features popular attractions such as the Pottery Footpath, Tokoname-yaki pottery, Chubu Centrair International Airport, and Rinku Beach, along with pottery workshops, local gourmet experiences, and event information. The site also offers seasonal highlights and model courses to help visitors fully enjoy Tokoname. Additionally, it provides comprehensive details on transportation and accommodations, making it a valuable resource for trip planning."
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.tokoname-kankou.net/\">Tokoname Tourism Navi – Details</a>"
+},
+{
+"t": "btn",
+"x": "Contact Welcome Support",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/welcomesupport-contact/"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

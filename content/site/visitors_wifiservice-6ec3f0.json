@@ -1,0 +1,86 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/wifiservice/",
+"path": "/visitors/wifiservice/",
+"lang": "ja",
+"kind": "page",
+"title": "Wi-Fiサービス",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "2021-10-10",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Wi-Fiサービス"
+},
+{
+"t": "p",
+"h": "－ フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"フロアマップ・館内サービス - Wi-Fiサービス"
+]
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/floormap/\">フロアマップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/foodcourt/\">フードコート・カフェ・ショップ</a>",
+"<a href=\"https://www.aichiskyexpo.com/storageservice/\">コインロッカー</a>",
+"Wi-Fiサービス",
+"<a href=\"https://www.aichiskyexpo.com/barrier-free/\">バリアフリー情報</a>"
+]
+},
+{
+"t": "p",
+"h": "インターネット環境について"
+},
+{
+"t": "h",
+"l": 2,
+"x": "無料Wi-Fiサービス"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-wifi.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/aae6a5e15ca0e2b4.jpg"
+},
+{
+"t": "p",
+"h": "SSID：Aichi_Sky_Expo_Free"
+},
+{
+"t": "p",
+"h": "館内全域にて公衆Wi-Fi（無料）をご利用いただけます。ご利用には簡単な登録が必要です。1回の接続で2時間まで、1日最大5回までご利用いただけます。 イベント専用Wi-Fi等、主催者向けの有料インターネットサービスもございます。詳しくは弊社までご相談ください。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "モバイル通信5G"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-mobile.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/c55549ee275b6ff5.jpg"
+},
+{
+"t": "p",
+"h": "2021年10月10日時点では、docomoの5G（ミリ波、Sub6）カバーエリアとなっており、館内全域で高速モバイル通信サービスをご利用になれます。<br>※各通信キャリアの最新情報をご参照ください。"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

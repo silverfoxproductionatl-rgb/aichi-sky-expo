@@ -1,0 +1,214 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/intro-service/",
+"path": "/en/organizer-top-en/intro-service/",
+"lang": "en",
+"kind": "page",
+"title": "Catering / Other Services",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Catering / Other Services"
+},
+{
+"t": "p",
+"h": "－Facilities Guide"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Facilities Guide - Catering / Other Services"
+]
+},
+{
+"t": "p",
+"h": "Facilities Guide"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/\">Exhibition Facilities Guide</a>",
+"<a href=\"http://Facilities%20Guide\">Conference Facilities Guide</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-multi/\">Multipurpose Area Guide</a>",
+"Catering / Other Services"
+]
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo Kitchen Equipment Services"
+},
+{
+"t": "p",
+"h": "Following HACCP principles, the kitchen workflow is designed with careful consideration of food safety. The facility features one of Japan’s largest commercial kitchen areas—approximately 375㎡—equipped with state-of-the-art, hotel-grade equipment. With certifications for both food business and confectionery manufacturing, our kitchen services go beyond catering. They enable dedicated event chefs to prepare meals on-site, support the production of items that are difficult to cook at exhibitor booths, and provide comprehensive food preparation for various events, ensuring reliable and safe operations."
+},
+{
+"t": "p",
+"h": "Kitchen Image Slider"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen1.jpg",
+"alt": "Kitchen 1",
+"href": "",
+"local": "assets/site/2212710b08c2b770.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen2.jpg",
+"alt": "Kitchen 2",
+"href": "",
+"local": "assets/site/177027335795c55b.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen3.jpg",
+"alt": "Kitchen 3",
+"href": "",
+"local": "assets/site/fbefabf4f3bb4c7e.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kitchen4.jpg",
+"alt": "Kitchen 4",
+"href": "",
+"local": "assets/site/17c2507542815c07.jpg"
+},
+{
+"t": "p",
+"h": "Add additional slides as needed"
+},
+{
+"t": "p",
+"h": "Catering Services"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo’s dedicated food and beverage coordinators will work with multiple partner companies to provide optimal proposals tailored to your budget and requests—from small networking events in conference rooms to large-scale parties in the hall—and offer follow-up support right up to the event day."
+},
+{
+"t": "p",
+"h": "For catering inquiries, please click here."
+},
+{
+"t": "btn",
+"x": "Catering Inquiry Form",
+"href": "https://form.run/@contact-HToVyQl8xHMMJDbqUDru"
+},
+{
+"t": "p",
+"h": "キッチン画像スライダー"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering1.jpg",
+"alt": "キッチン1",
+"href": "",
+"local": "assets/site/60116a3e2f409432.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering2.jpg",
+"alt": "キッチン2",
+"href": "",
+"local": "assets/site/c225912bbe26e4fb.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering3.jpg",
+"alt": "キッチン3",
+"href": "",
+"local": "assets/site/6630a15e40d03f90.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/catering4.jpg",
+"alt": "キッチン4",
+"href": "",
+"local": "assets/site/c3f6cedc2be38097.jpg"
+},
+{
+"t": "p",
+"h": "必要なだけスライドを追加"
+},
+{
+"t": "p",
+"h": "Bento Service Menu"
+},
+{
+"t": "p",
+"h": "CEZARS KITCHEN, which operates the in-house food court and café, also provides bento services, tea arrangements, and coffee pot services. We offer a one-stop service that includes delivery to conference rooms or exhibition booths within the hall, as well as the collection and disposal of empty boxes. For large-scale events, we can tailor our menu proposals to meet your specific requirements."
+},
+{
+"t": "p",
+"h": "For bento service inquiries, please click here."
+},
+{
+"t": "btn",
+"x": "Bento Inquiry Form",
+"href": "https://form.run/@contact-w1csMdoBZgjCC9QaKo2p"
+},
+{
+"t": "p",
+"h": "Ventilation Equipment"
+},
+{
+"t": "p",
+"h": "Hall A is equipped with a revolving fan, while Halls A–F feature ceiling fans. Although exhibition venues typically lack windows and are challenging to ventilate, Aichi Sky Expo ensures effective air circulation to maintain a hygienic environment within the venue. This ventilation system has received strong support from our customers as an effective measure for hosting events during the COVID-19 pandemic."
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/kannki.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/0677cb7382857c4c.jpg"
+},
+{
+"t": "p",
+"h": "Other Services"
+},
+{
+"t": "p",
+"h": "Decorative Installation"
+},
+{
+"t": "p",
+"h": "Equipment Rental"
+},
+{
+"t": "p",
+"h": "Event Security"
+},
+{
+"t": "p",
+"h": "Operations Staff"
+},
+{
+"t": "p",
+"h": "Telecommunications Services"
+},
+{
+"t": "p",
+"h": "Cleaning & Waste Disposal"
+},
+{
+"t": "p",
+"h": "Shuttle Bus"
+},
+{
+"t": "p",
+"h": "Logistics Operations"
+},
+{
+"t": "p",
+"h": "Add additional empty cells if needed with .service-item.empty"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

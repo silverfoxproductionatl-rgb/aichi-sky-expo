@@ -1,0 +1,39 @@
+{
+"url": "https://www.aichiskyexpo.com/contact-foruse-complete/",
+"path": "/contact-foruse-complete/",
+"lang": "ja",
+"kind": "page",
+"title": "展示施設・会議室利用照会フォーム－送信完了",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "展示施設・会議室利用照会フォーム－送信完了"
+},
+{
+"t": "p",
+"h": "－ お問合せ"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/\">主催者向けTOP</a>",
+"展示施設・会議室利用照会フォーム－送信完了"
+]
+},
+{
+"t": "p",
+"h": "送信完了しました"
+},
+{
+"t": "p",
+"h": "お問い合わせいただきありがとうございました。<br>お送りいただきました内容を確認の上、担当者より折り返しご連絡させていただきます。"
+}
+],
+"imageLocal": ""
+}

@@ -1,0 +1,607 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/",
+"path": "/en/organizer-top-en/intro-shisetsu/",
+"lang": "en",
+"kind": "page",
+"title": "Exhibition Facilities Guide",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/shisetu_info_2_big.jpg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Exhibition Facilities Guide"
+},
+{
+"t": "p",
+"h": "－Facilities Guide"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Facilities Guide - Exhibition Facilities Guide"
+]
+},
+{
+"t": "p",
+"h": "=====================================\n     A) トップ用 全幅スライダー\n     (mySwiperTop)\n====================================="
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/shisetu_info_2_big.jpg",
+"alt": "スライド1",
+"href": "",
+"local": "assets/site/7d3127d718fd938a.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/190812_2022_s.jpg",
+"alt": "スライド2",
+"href": "",
+"local": "assets/site/30a8e4a42cd29d7d.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/190812_1863_s.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/0d8537a6d745a840.jpg"
+},
+{
+"t": "p",
+"h": "▼ ページネーション & 再生ボタンをまとめる ▼"
+},
+{
+"t": "p",
+"h": "ページネーション（ドット）"
+},
+{
+"t": "p",
+"h": "再生／一時停止ボタン"
+},
+{
+"t": "p",
+"h": "Facilities Guide"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"Exhibition Facilities Guide",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-meeting/\">Conference Facilities Guide</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-multi/\">Multipurpose Area Guide</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-service/\">Catering / Other Services</a>"
+]
+},
+{
+"t": "p",
+"h": "Exhibition Halls A - F"
+},
+{
+"t": "p",
+"h": "In an exhibition space boasting Japan’s largest area of 50,000m², large-scale exhibitions can be hosted. Halls B–F can be used together as one unified space or independently, offering areas from 10,000 to 50,000m². The exhibition halls are equipped with state-of-the-art technology."
+},
+{
+"t": "p",
+"h": "Overview"
+},
+{
+"t": "table",
+"rows": [
+[
+"",
+"Hall A",
+"Hall B",
+"Hall C",
+"Hall D",
+"Hall E",
+"Hall F"
+],
+[
+"Exhibition Area",
+"Approximately 10,000㎡",
+"Approximately 10,000㎡",
+"Approximately 10,000㎡",
+"Approximately 10,000㎡",
+"Approximately 10,000㎡",
+"Approximately 10,000㎡"
+],
+[
+"Dimensions (L × W)",
+"100m × 100m",
+"132m × 76m",
+"132m × 76m",
+"132m × 76m",
+"132m × 76m",
+"132m × 76m"
+],
+[
+"Ceiling Height (Below Beams)",
+"20m",
+"14m",
+"14m",
+"14m",
+"14m",
+"14m"
+],
+[
+"Floor Load Capacity",
+"Localized 50kN/㎡, Average 30kN/㎡, Pit beams 12.5kN/㎡"
+],
+[
+"Anchor Bolt Installation",
+"Allowed (using core pin insertion method, all anchors φ16mm within a 50mm depth)"
+],
+[
+"Loading/Unloading Entrances",
+"A1 (W8.8m × H5.0m), A2 (W9.0m × H5.0m)",
+"B1-F1, B2-F2 (W10.0m × H5.0m); B3, F3 (W6.0m × H8.0m)"
+],
+[
+"Auxiliary Rooms & Preparation Areas",
+"Organizer's Office, Meeting Rooms 1 & 2, Multipurpose Room, Pantry, Break Room, Changing Room, Shower Room",
+"Organizer's Office, Meeting Rooms 1 & 2, Multipurpose Room, Pantry, Break Room, Changing Room, Shower Room, Organizer's Storage"
+]
+]
+},
+{
+"t": "p",
+"h": "Exhibition Facilities Overall Layout"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/flooroverview2.jpg",
+"alt": "大きな画像",
+"href": "",
+"local": "assets/site/42a6e33ee20e5921.jpg"
+},
+{
+"t": "btn",
+"x": "Download Facility Layout Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/"
+},
+{
+"t": "p",
+"h": "Exhibition Hall Information"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/#Content-425f3de6b1604e56410e\">Exhibition Hall A</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/#Content-552fb446b1604e56410e\">Exhibition Halls B - F</a>"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Exhibition Hall A Detailed Information"
+},
+{
+"t": "table",
+"rows": [
+[
+"",
+"Exhibition Hall A Data"
+],
+[
+"Exhibition Area",
+"10,000㎡ (100m × 100m)"
+],
+[
+"Ceiling Height (Below Beams)",
+"20m"
+],
+[
+"Effective Height",
+"19m – 20m"
+],
+[
+"Floor Load Capacity",
+"5t/㎡"
+],
+[
+"Floor",
+"Concrete, with wiring and piping pits installed"
+],
+[
+"Number of Loading/Unloading Entrances",
+"(W8.9 × H5.0m) × 2 locations"
+],
+[
+"Auxiliary Rooms, etc.",
+"Organizer’s Office, Meeting Rooms 1 & 2, Multipurpose Room, Storage, Break Room with Toilet/Shower, Changing Room, Pantry, Rest Area, Waste Disposal Area"
+],
+[
+"Loading Area",
+"3,163㎡"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "Image 1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla1.jpg",
+"alt": "Exhibition Hall A Interior 1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla1.jpg",
+"local": "assets/site/4e78da95b64d5894.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A Interior 1"
+},
+{
+"t": "p",
+"h": "Image 2"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla2.jpg",
+"alt": "Exhibition Hall A Interior 2",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla2.jpg",
+"local": "assets/site/f8c89a13c88ca938.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A Interior 2"
+},
+{
+"t": "p",
+"h": "Image 3"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla3.jpg",
+"alt": "Exhibition Hall A Entrance 1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla3.jpg",
+"local": "assets/site/a7abc80a8091c855.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A Entrance 1"
+},
+{
+"t": "p",
+"h": "Image 4"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla4.jpg",
+"alt": "Exhibition Hall A Entrance 2",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/halla4.jpg",
+"local": "assets/site/3538abda03a54edc.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A Entrance 2"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Exhibition Halls B – F Detailed Information"
+},
+{
+"t": "table",
+"rows": [
+[
+"Exhibition Halls B-F Data"
+],
+[
+"Exhibition Area",
+"10,000㎡ (Approximately 132m × 76m) per hall"
+],
+[
+"Ceiling Height",
+"14m"
+],
+[
+"Effective Height",
+"13m – 14m"
+],
+[
+"Floor Load Capacity",
+"5t/㎡"
+],
+[
+"Floor",
+"Concrete, with wiring and piping pits installed"
+],
+[
+"Loading/Unloading Entrances",
+"B, F",
+"(W10.0m × H5.0m) × 2 entrances; (W6.0m × H8.0m) × 1 entrance"
+],
+[
+"C, D, E",
+"(W10.0m × H5.0m) × 2 entrances"
+],
+[
+"Auxiliary Rooms, etc.",
+"Organizer’s Office, 2 Meeting Rooms, Multipurpose Room, Storage, Shower, Changing Room, Pantry, Break Room, Others"
+],
+[
+"Loading Area",
+"B",
+"2,360㎡"
+],
+[
+"C",
+"2,281㎡"
+],
+[
+"D",
+"2,301㎡"
+],
+[
+"E",
+"2,225㎡"
+],
+[
+"F",
+"1,554㎡"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "1st Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf6.jpg",
+"alt": "Exhibition Hall B Interior",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf6.jpg",
+"local": "assets/site/92c128c92899f3d9.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall B Interior"
+},
+{
+"t": "p",
+"h": "2nd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf7.jpg",
+"alt": "Exhibition Hall D Interior",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf7.jpg",
+"local": "assets/site/f29d8e975778dcd2.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall D Interior"
+},
+{
+"t": "p",
+"h": "3rd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf1.jpg",
+"alt": "Exhibition Hall B Entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf1.jpg",
+"local": "assets/site/73dd0a26571d9e0a.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall B Entrance"
+},
+{
+"t": "p",
+"h": "4th Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf8.jpg",
+"alt": "Exhibition Hall F Interior",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/hallbf8.jpg",
+"local": "assets/site/b5d4ff425ff10585.jpg"
+},
+{
+"t": "p",
+"h": "Exhibition Hall F Interior"
+},
+{
+"t": "p",
+"h": "Download"
+},
+{
+"t": "p",
+"h": "You can download a variety of materials needed for event planning here. Please use the documents that suit your needs, such as facility overviews, layouts, and application forms."
+},
+{
+"t": "p",
+"h": "Row 1"
+},
+{
+"t": "btn",
+"x": "Download Facility Layout Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/"
+},
+{
+"t": "btn",
+"x": "Download Various Price Lists",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-charge/"
+},
+{
+"t": "p",
+"h": "Row 3 (Right column is empty)"
+},
+{
+"t": "btn",
+"x": "Download Pamphlets And Other Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-pamphlet/"
+},
+{
+"t": "p",
+"h": "View Case Studies"
+},
+{
+"t": "p",
+"h": "We present case studies of actual events held at Aichi Sky Expo. Please use these examples to help you consider utilizing our facility."
+},
+{
+"t": "p",
+"h": "=====================================\n     C) Second Slider (mySwiper1)\n====================================="
+},
+{
+"t": "p",
+"h": "Slide 0"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/ahallslider.jpg",
+"alt": "Concerts & Festivals",
+"href": "",
+"local": "assets/site/a6456367dc3bb9fa.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Concerts & Festivals"
+},
+{
+"t": "p",
+"h": "Hall A is a pillar-free space with a 20-meter ceiling, making it ideal for large-scale concerts. Additionally, its excellent soundproofing makes it suitable for test venues and ceremonies."
+},
+{
+"t": "p",
+"h": "Facility: Exhibition Hall A"
+},
+{
+"t": "p",
+"h": "Slide 1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/erabare02-01.jpg",
+"alt": "Trade Shows & Exhibitions",
+"href": "",
+"local": "assets/site/2f44165d2eab8b74.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Trade Shows & Exhibitions"
+},
+{
+"t": "p",
+"h": "Halls B through F, each spanning 10,000 square meters, can be used individually or connected to create an exhibition space of up to 50,000 square meters."
+},
+{
+"t": "p",
+"h": "Facility: Exhibition Hall F"
+},
+{
+"t": "p",
+"h": "Slide 2"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/jireiesports.jpg",
+"alt": "Sports, eSports Tournaments & Events",
+"href": "",
+"local": "assets/site/c495cb3d88e5f635.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Sports, eSports Tournaments & Events"
+},
+{
+"t": "p",
+"h": "Utilizing its expansive 10,000 square meters, this venue is perfect not only for exhibitions but also for sports events, eSports tournaments, and other activities."
+},
+{
+"t": "p",
+"h": "Facility: Exhibition Hall B"
+},
+{
+"t": "p",
+"h": "Navigation Buttons"
+},
+{
+"t": "p",
+"h": "❮"
+},
+{
+"t": "p",
+"h": "❯"
+},
+{
+"t": "p",
+"h": "Pagination"
+},
+{
+"t": "p",
+"h": "Usage Fees & Inquiries"
+},
+{
+"t": "p",
+"h": "First Box"
+},
+{
+"t": "btn",
+"x": "Usage Fees",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/forusecharge/"
+},
+{
+"t": "p",
+"h": "Second Box"
+},
+{
+"t": "btn",
+"x": "Exhibition Facility Use Inquiry",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/contact-foruse/"
+},
+{
+"t": "p",
+"h": "Other Facilities"
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Conference Facilities Guide"
+},
+{
+"t": "p",
+"h": "All 18 meeting rooms are categorized into large, medium, and small sizes to accommodate a variety of uses. The large conference room can be combined to expand up to 800㎡ and is equipped with a large screen and sound system, making it ideal for international conferences, corporate training, and other meetings."
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Multipurpose Area Guide"
+},
+{
+"t": "p",
+"h": "The approximately 36,000㎡ multipurpose area is perfect for a wide range of outdoor events such as concerts and car test drives. It can also serve as a loading/unloading area for vehicles and large buses, or even be used as an outdoor restaurant or café space."
+}
+],
+"imageLocal": "assets/site/980caec89d2e4759.jpg"
+}

@@ -1,0 +1,298 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/restaurant_list/",
+"path": "/visitors/restaurant_list/",
+"lang": "ja",
+"kind": "page",
+"title": "レストラン情報",
+"desc": "",
+"image": "",
+"date": "2026-06-01",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "レストラン情報"
+},
+{
+"t": "p",
+"h": "－レストラン・ホテル・コンビニ情報"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"レストラン・ホテル・コンビニ情報 - レストラン情報"
+]
+},
+{
+"t": "p",
+"h": "レストラン・ホテル・コンビニ情報"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/visitors/hotel-list\">ホテル情報</a>",
+"レストラン情報",
+"<a href=\"https://www.aichiskyexpo.com/visitors/convenience\">コンビニ情報</a>"
+]
+},
+{
+"t": "p",
+"h": "お得なクーポン情報"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/05/omotenashi20260601.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/158ebcc52d7787e0.jpg"
+},
+{
+"t": "h",
+"l": 2,
+"x": "とこなめおもてなしクーポン"
+},
+{
+"t": "p",
+"h": "中部国際空港（セントレア）エリア・常滑エリア・イオンモール常滑の対象飲食店で、お得な特典が受けられるクーポンです。<br>クーポンはAichi Sky Expo（総合案内など）や空港島周辺の宿泊施設で配布しています。<br>【クーポン利用可能期間 2026年6月1日～2027年5月31日】<br>対象店舗や特典内容はクーポンに記載されているQRコードからご確認いただけます。<br>また、Aichi Sky Expoからの移動には、無料で利用できるシャトルバス「トコナメシャトル」が便利です。ぜひお気軽にご利用ください。<br>常滑でのお食事や街歩きを、ぜひお得にお楽しみください。"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2026/07/8095186246a164bfa624de.pdf\">とこなめおもてなしクーポンをPDFで見る[PDF:12.80 MB]</a>"
+},
+{
+"t": "btn",
+"x": "とこなめおもてなしクーポン詳細はこちら",
+"href": "https://www.tokoname-kankou.net/mice/news/detail/55/"
+},
+{
+"t": "p",
+"h": "レストラン情報"
+},
+{
+"t": "p",
+"h": "周辺のレストラン・食事情報を提供しています。"
+},
+{
+"t": "h",
+"l": 2,
+"x": "空港エリア"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"エボリューション"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/restaurant-evolution-2.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/6c208857bb3f5c2b.jpg"
+},
+{
+"t": "p",
+"h": "料理タイプ"
+},
+{
+"t": "p",
+"h": "各国料理"
+},
+{
+"t": "p",
+"h": "住所"
+},
+{
+"t": "p",
+"h": "〒479-0881 愛知県常滑市セントレア 4-10-5"
+},
+{
+"t": "p",
+"h": "電話"
+},
+{
+"t": "p",
+"h": "0569-84-1675"
+},
+{
+"t": "p",
+"h": "予約に関する情報"
+},
+{
+"t": "p",
+"h": "貸切可。"
+},
+{
+"t": "p",
+"h": "Webサイト"
+},
+{
+"t": "p",
+"h": "<a href=\"https://evolution.fourpointsnagoyachubuairport.com/\">https://evolution.fourpointsnagoyachubuairport.com/</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"ベストブリュー"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/restaurant-brewsbar-1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/d128bcbc14e4ca68.jpg"
+},
+{
+"t": "p",
+"h": "料理タイプ"
+},
+{
+"t": "p",
+"h": "バー"
+},
+{
+"t": "p",
+"h": "住所"
+},
+{
+"t": "p",
+"h": "〒479-0881 愛知県常滑市セントレア 4-10-5"
+},
+{
+"t": "p",
+"h": "電話"
+},
+{
+"t": "p",
+"h": "0569-84-1666"
+},
+{
+"t": "p",
+"h": "予約に関する情報"
+},
+{
+"t": "p",
+"h": "貸切可。"
+},
+{
+"t": "p",
+"h": "Webサイト"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.marriott.com/en-us/hotels/ngofp-four-points-nagoya-chubu-international-airport/dining/\">https://www.marriott.com/en-us/hotels/ngofp-four-points-nagoya-chubu-international-airport/dining/</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"コンフォートホテル 中部国際空港1階レストラン"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/コンフォートホテルレストラン.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/aa6cf56bdb3147bf.jpg"
+},
+{
+"t": "p",
+"h": "料理タイプ"
+},
+{
+"t": "p",
+"h": "ピザ、パスタ"
+},
+{
+"t": "p",
+"h": "住所"
+},
+{
+"t": "p",
+"h": "〒479-0881 愛知県常滑市セントレア4-2-3 コンフォートホテル中部国際空港 1F"
+},
+{
+"t": "p",
+"h": "電話"
+},
+{
+"t": "p",
+"h": "0569-38-9392"
+},
+{
+"t": "p",
+"h": "予約に関する情報"
+},
+{
+"t": "p",
+"h": "貸切可。"
+},
+{
+"t": "p",
+"h": "Webサイト"
+},
+{
+"t": "p",
+"h": "<a href=\"https://tabelog.com/aichi/A2304/A230402/23085071/\">https://tabelog.com/aichi/A2304/A230402/23085071/</a>"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"中部国際空港内レストラン情報"
+]
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/restaurant-centrair-1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/37f5169fac735d52.jpg"
+},
+{
+"t": "p",
+"h": "料理タイプ"
+},
+{
+"t": "p",
+"h": "各国料理"
+},
+{
+"t": "p",
+"h": "住所"
+},
+{
+"t": "p",
+"h": "〒479-0881 愛知県常滑市セントレア1-1"
+},
+{
+"t": "p",
+"h": "Webサイト"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.centrair.jp/shop-dine/restaurant/\">https://www.centrair.jp/shop-dine/restaurant/</a>"
+},
+{
+"t": "h",
+"l": 2,
+"x": "空港エリア外のレストラン情報はこちら"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/tokoname-kankounabi-logo.png",
+"alt": "",
+"href": "https://www.tokoname-kankou.net/gourmet/",
+"local": "assets/site/b09be656f32f8364.png"
+}
+],
+"imageLocal": ""
+}

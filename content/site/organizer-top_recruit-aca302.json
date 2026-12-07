@@ -1,0 +1,52 @@
+{
+"url": "https://www.aichiskyexpo.com/organizer-top/recruit/",
+"path": "/organizer-top/recruit/",
+"lang": "ja",
+"kind": "page",
+"title": "求人情報",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "求人情報"
+},
+{
+"t": "p",
+"h": "－About Us"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/\">主催者向けTOP</a>",
+"About Us - 求人情報"
+]
+},
+{
+"t": "p",
+"h": "About Us"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/company-intro/\">会社概要/社長あいさつ</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/business-info/\">事業内容/事業報告</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/brandconcept/\">ブランドコンセプト</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/sdgs/\">SDGsへの取り組み</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/investmentcompany/\">出資会社</a>",
+"<a href=\"https://www.aichiskyexpo.com/organizer-top/financial-info/\">財務情報/オープンブック</a>",
+"求人情報"
+]
+},
+{
+"t": "p",
+"h": "現在募集は行っておりません。"
+}
+],
+"imageLocal": ""
+}

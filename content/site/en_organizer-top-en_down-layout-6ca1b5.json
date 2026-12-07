@@ -1,0 +1,58 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/",
+"path": "/en/organizer-top-en/down-layout/",
+"lang": "en",
+"kind": "page",
+"title": "Download Facility Layout Documents",
+"desc": "",
+"image": "",
+"date": "2019-12-27",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Download Facility Layout Documents"
+},
+{
+"t": "p",
+"h": "－Download"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Download - Download Facility Layout Documents"
+]
+},
+{
+"t": "p",
+"h": "Download"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/download-forase/\">Download Documents for Submission to Aichi Sky Expo</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/download-forother/\">Download Documents for Submission to Other Organizations</a>",
+"Download Facility Layout Documents",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/download-charge/\">Download Various Price Lists</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/download-pamphlet/\">Download Pamphlets And Other Documents</a>"
+]
+},
+{
+"t": "p",
+"h": "Use the links below to download the layout documents."
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/09/愛知県国際展示場白図_2019.12.27.pdf\">Aichi Sky Expo Base Plan (Blank Floor Plan)[PDF:3.07 MB]</a>"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/wp-content/uploads/2025/09/会議室全体平面図.pdf\">Aichi Sky Expo Conference Rooms – Overall Floor Plan[PDF:82.83 KB]</a>"
+}
+],
+"imageLocal": ""
+}

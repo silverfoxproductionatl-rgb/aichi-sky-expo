@@ -1,0 +1,1085 @@
+{
+"url": "https://www.aichiskyexpo.com/en/organizer-top-en/intro-meeting/",
+"path": "/en/organizer-top-en/intro-meeting/",
+"lang": "en",
+"kind": "page",
+"title": "Conference Facilities Guide",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Conference Facilities Guide"
+},
+{
+"t": "p",
+"h": "－Facilities Guide"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/?lang=en\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/\">Organizer Top</a>",
+"Facilities Guide - Conference Facilities Guide"
+]
+},
+{
+"t": "p",
+"h": "=====================================\n     A) トップ用 全幅スライダー\n     (mySwiperTop)\n====================================="
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "スライド1",
+"href": "",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "スライド2",
+"href": "",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "スライド3",
+"href": "",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "▼ ページネーション & 再生ボタンをまとめる ▼"
+},
+{
+"t": "p",
+"h": "ページネーション（ドット）"
+},
+{
+"t": "p",
+"h": "再生／一時停止ボタン"
+},
+{
+"t": "p",
+"h": "Facilities Guide"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-shisetsu/\">Exhibition Facilities Guide</a>",
+"Conference Facilities Guide",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-multi/\">Multipurpose Area Guide</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-service/\">Catering / Other Services</a>"
+]
+},
+{
+"t": "p",
+"h": "Large, Medium, and Small Conference Rooms"
+},
+{
+"t": "p",
+"h": "With a total of 18 conference rooms ranging from 30 to 800㎡, these spaces are categorized into large, medium, and small rooms to suit a variety of needs. Ideal for international conferences, academic symposiums, and corporate training, each room is equipped with a 250-inch large screen and sound system to support a diverse range of meeting formats."
+},
+{
+"t": "p",
+"h": "Conference Room Capacity"
+},
+{
+"t": "p",
+"h": "*Capacity Under Social Distancing Conditions<br>For school-style, U-shaped, C-shaped, and island arrangements, seating is configured as one seat per desk. For theater-style, chairs are arranged with a 1-meter gap around each seat."
+},
+{
+"t": "p",
+"h": "コンテナ：既存CSS .overview-table-container を適用"
+},
+{
+"t": "p",
+"h": "テーブル本体：既存CSS .overview-table を適用"
+},
+{
+"t": "table",
+"rows": [
+[
+"Conference Room",
+"Area (m2)",
+"Capacity (People)"
+],
+[
+"School",
+"Theater",
+"U-Shaped",
+"C-Shaped",
+"Island"
+],
+[
+"L1",
+"300",
+"144",
+"48*",
+"260",
+"72*",
+"84",
+"28*",
+"69",
+"23*",
+"168",
+"56*"
+],
+[
+"L2",
+"200",
+"96",
+"32*",
+"162",
+"48*",
+"60",
+"20*",
+"45*",
+"15*",
+"96",
+"32*"
+],
+[
+"L3/4/L5/L6 Standalone Use",
+"200",
+"108",
+"36*",
+"154",
+"48*",
+"60",
+"20*",
+"51",
+"17*",
+"108",
+"36*"
+],
+[
+"L3～L4/L5～L6 Two-Room Connection",
+"400",
+"216",
+"72*",
+"308",
+"96*",
+"90",
+"30*",
+"66",
+"22*",
+"216",
+"72*"
+],
+[
+"L3～L5 Three-Room Connection",
+"600",
+"324",
+"108*",
+"462",
+"144*",
+"120",
+"40*",
+"81",
+"27*",
+"324",
+"108*"
+],
+[
+"L3～L6 Four-Room Connection",
+"800",
+"435",
+"145*",
+"648",
+"192*",
+"150",
+"50*",
+"96",
+"42*",
+"432",
+"144*"
+],
+[
+"M1",
+"100",
+"48",
+"16*",
+"64",
+"24*",
+"42",
+"14*",
+"36",
+"12*",
+"48",
+"16*"
+],
+[
+"M2",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M3",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M4",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"M5",
+"100",
+"45",
+"15*",
+"60",
+"20*",
+"36",
+"12*",
+"27",
+"9*",
+"54",
+"18*"
+],
+[
+"S1",
+"30",
+"15",
+"5*",
+"20",
+"6*",
+"18",
+"6*",
+"15",
+"5*",
+"12",
+"4*"
+],
+[
+"S2",
+"30",
+"15",
+"5*",
+"20",
+"6*",
+"18",
+"6*",
+"15",
+"5*",
+"12",
+"4*"
+],
+[
+"S3",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S4",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S5",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S6",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+],
+[
+"S7",
+"50",
+"24",
+"8*",
+"40",
+"12*",
+"24",
+"8*",
+"18",
+"6*",
+"24",
+"8*"
+]
+]
+},
+{
+"t": "p",
+"h": "Conference Room Data"
+},
+{
+"t": "table",
+"rows": [
+[
+"Name",
+"Small Conference Rooms (S)",
+"Medium Conference Rooms (M)",
+"Large Conference Rooms (L)"
+],
+[
+"S1",
+"S2",
+"S3",
+"S4",
+"S5",
+"S6",
+"S7",
+"M1",
+"M2",
+"M3",
+"M4",
+"M5",
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"L6",
+"L3-L4<br>L4-L5<br>L5-L6",
+"L3-L5<br>L4-L6",
+"L3-L6"
+],
+[
+"Area(m2)",
+"30",
+"30",
+"45",
+"50",
+"50",
+"50",
+"50",
+"100",
+"100",
+"100",
+"100",
+"100",
+"300",
+"200",
+"200",
+"200",
+"200",
+"200",
+"400",
+"600",
+"800"
+],
+[
+"Ceiling Height(m)",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"3",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "Conference Facilities Overall Layout"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/shisetsuall-meeting.jpg",
+"alt": "大きな画像",
+"href": "",
+"local": "assets/site/eedca6eea500b770.jpg"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/\">Download Facility Layout Documents</a>"
+},
+{
+"t": "p",
+"h": "Conference Room Information"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-meeting/#Content-425f3de6b15d56a3772a\">Large Conference Rooms (L)</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-meeting/#Content-552fb446b15d56a3772a\">Medium Conference Rooms (M)</a>",
+"<a href=\"https://www.aichiskyexpo.com/en/organizer-top-en/intro-meeting/#Content-b5fb1746b15d56a3772a\">Small Conference Rooms (S)</a>"
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Conference Room Detailed Information"
+},
+{
+"t": "p",
+"h": "First Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "Photo of Conference Room L1",
+"href": "",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room L1"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"300"
+],
+[
+"Ceiling Height (m)",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "Second Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/l2-1.jpg",
+"alt": "Photo of Conference Room L2",
+"href": "",
+"local": "assets/site/aa255bcd72350c83.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room L2"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"200"
+],
+[
+"Ceiling Height (m)",
+"5"
+]
+]
+},
+{
+"t": "p",
+"h": "Third Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "Photo of Conference Rooms L3 ~ L6",
+"href": "",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Rooms L3 ~ L6"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"800"
+],
+[
+"Ceiling Height (m)",
+"5"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "1st Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"alt": "Conference Room L1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/facility2.jpg",
+"local": "assets/site/c43046516657f4d5.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room L1"
+},
+{
+"t": "p",
+"h": "2nd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_m1.jpg",
+"alt": "Conference Room L2",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_m1.jpg",
+"local": "assets/site/8d5a88e5a3bc4214.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room L2"
+},
+{
+"t": "p",
+"h": "3rd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"alt": "Conference Rooms L3-6",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_l3l6.jpg",
+"local": "assets/site/143ca11917cf28e0.jpg"
+},
+{
+"t": "p",
+"h": "Conference Rooms L3-6"
+},
+{
+"t": "p",
+"h": "4th Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "Conference Room Entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room Entrance"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Conference Room Detailed Information"
+},
+{
+"t": "p",
+"h": "First Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"alt": "Photo of Conference Room M1",
+"href": "",
+"local": "assets/site/d6c77987507a25ae.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room M1"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"100"
+],
+[
+"Ceiling Height (m)",
+"3"
+]
+]
+},
+{
+"t": "p",
+"h": "Second Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"alt": "Photo of Conference Room M5",
+"href": "",
+"local": "assets/site/a4c19ae09175159d.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room M5"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"100"
+],
+[
+"Ceiling Height (m)",
+"3"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "1st Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"alt": "Conference Room M1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m1-1.jpg",
+"local": "assets/site/d6c77987507a25ae.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room M1"
+},
+{
+"t": "p",
+"h": "2nd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"alt": "Conference Room M5",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/m5-1.jpg",
+"local": "assets/site/a4c19ae09175159d.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room M5"
+},
+{
+"t": "p",
+"h": "3rd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "Conference Room Entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room Entrance"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Conference Room Detailed Information"
+},
+{
+"t": "p",
+"h": "First Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"alt": "Photo of Conference Room S1",
+"href": "",
+"local": "assets/site/c3ce949684854c20.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room S1"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"30"
+],
+[
+"Ceiling Height (m)",
+"3"
+]
+]
+},
+{
+"t": "p",
+"h": "Second Block"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"alt": "Photo of Conference Room S3",
+"href": "",
+"local": "assets/site/8b3246abf2acb98f.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room S3"
+},
+{
+"t": "table",
+"rows": [
+[
+"Area (m2)",
+"50"
+],
+[
+"Ceiling Height (m)",
+"3"
+]
+]
+},
+{
+"t": "h",
+"l": 2,
+"x": "Image Gallery"
+},
+{
+"t": "p",
+"h": "Click each image to enlarge."
+},
+{
+"t": "p",
+"h": "1st Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"alt": "Conference Room S1",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s1-1.jpg",
+"local": "assets/site/c3ce949684854c20.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room S1"
+},
+{
+"t": "p",
+"h": "2nd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"alt": "Conference Room S3",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/s3-1.jpg",
+"local": "assets/site/8b3246abf2acb98f.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room S3"
+},
+{
+"t": "p",
+"h": "3rd Image"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"alt": "Conference Room Entrance",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/kaigishitsu_info_entrance.jpg",
+"local": "assets/site/c6d1c2a407c5a24f.jpg"
+},
+{
+"t": "p",
+"h": "Conference Room Entrance"
+},
+{
+"t": "p",
+"h": "Download"
+},
+{
+"t": "p",
+"h": "You can download a variety of materials needed for event planning here. Please use the documents that suit your needs, such as facility overviews, layouts, and application forms."
+},
+{
+"t": "p",
+"h": "Row 1"
+},
+{
+"t": "btn",
+"x": "Download Various Facility Layout Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/down-layout/"
+},
+{
+"t": "btn",
+"x": "Download Various Price Lists",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-charge/"
+},
+{
+"t": "p",
+"h": "Row 3 (Right column is empty)"
+},
+{
+"t": "btn",
+"x": "Download Pamphlets And Other Documents",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/download-pamphlet/"
+},
+{
+"t": "p",
+"h": "View Case Studies"
+},
+{
+"t": "p",
+"h": "We present case studies of actual events held at Aichi Sky Expo. Please use these examples to help you consider utilizing our facility."
+},
+{
+"t": "p",
+"h": "=====================================\n     C) Second Slider (mySwiper1)\n====================================="
+},
+{
+"t": "p",
+"h": "Slide 1"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/03/jirei6.jpg",
+"alt": "Conference Room",
+"href": "",
+"local": "assets/site/8a7445e40a5f338a.jpg"
+},
+{
+"t": "h",
+"l": 3,
+"x": "Conference Room"
+},
+{
+"t": "p",
+"h": "In addition to academic conferences, meetings, corporate events, and social gatherings, this space can also serve as a waiting room for event staff when used alongside the hall."
+},
+{
+"t": "p",
+"h": "Facility: Conference Room"
+},
+{
+"t": "p",
+"h": "Navigation Buttons"
+},
+{
+"t": "p",
+"h": "❮"
+},
+{
+"t": "p",
+"h": "❯"
+},
+{
+"t": "p",
+"h": "Pagination"
+},
+{
+"t": "p",
+"h": "Usage Fees & Inquiries"
+},
+{
+"t": "p",
+"h": "First Box"
+},
+{
+"t": "btn",
+"x": "Usage Fees",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/forusecharge/"
+},
+{
+"t": "p",
+"h": "Second Box"
+},
+{
+"t": "btn",
+"x": "Conference Facility Use Inquiry",
+"href": "https://www.aichiskyexpo.com/en/organizer-top-en/contact-forconferuse/"
+},
+{
+"t": "p",
+"h": "Other Facilities"
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Exhibition Facilities Guide"
+},
+{
+"t": "p",
+"h": "Exhibition Hall A is a pillar-free space with a 20m ceiling, suitable for a wide range of events. Halls B–F each provide 10,000㎡ and can be connected to offer one of Japan’s largest exhibition spaces, totaling 50,000㎡."
+},
+{
+"t": "h",
+"l": 2,
+"x": "- Multipurpose Area Guide"
+},
+{
+"t": "p",
+"h": "The approximately 36,000㎡ multipurpose outdoor area is ideal for various outdoor events such as concerts and car test drives. It can also function as a loading area for vehicles, a waiting space for large buses, or even as an outdoor restaurant or café."
+},
+{
+"t": "p",
+"h": "For Those Considering Aichi Sky Expo"
+},
+{
+"t": "p",
+"h": "If you are an event organizer considering Aichi Sky Expo, please feel free to contact us."
+},
+{
+"t": "btn",
+"x": "Contact Us",
+"href": "https://www.aichiskyexpo.com/contact-form/?lang=en"
+},
+{
+"t": "p",
+"h": "<a href=\"https://www.aichiskyexpo.com/for-organizers/faq/?lang=en\">F A Q</a>"
+},
+{
+"t": "p",
+"h": "Left Side (Logo and Company Information)"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/footerlogo.png",
+"alt": "Aichi Sky Expo Logo",
+"href": "",
+"local": "assets/site/dcae014eb6354fd4.png"
+},
+{
+"t": "h",
+"l": 2,
+"x": "Aichi International Conference & Exhibition Center Co., Ltd."
+},
+{
+"t": "p",
+"h": "5-10-1, Centrair, Tokoname, Aichi, Japan 479-0881"
+},
+{
+"t": "p",
+"h": "<strong>Fax:</strong> 0569-38-2371"
+},
+{
+"t": "p",
+"h": "<strong>Tel:</strong> 0569-38-2361"
+},
+{
+"t": "p",
+"h": "<strong>Email:</strong> <a href=\"mailto:contact@aichiskyexpo.com\">contact@aichiskyexpo.com</a>"
+},
+{
+"t": "p",
+"h": "Right Side (Partner Logos)"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/aichi.png",
+"alt": "Aichi Logo",
+"href": "https://www.pref.aichi.jp/",
+"local": "assets/site/2fee7d9d511c12a4.png"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/gl.png",
+"alt": "GL Events Logo",
+"href": "https://www.gl-events.com/en",
+"local": "assets/site/c4312b73970030e2.png"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/02/maeda.png",
+"alt": "MAEDA Logo",
+"href": "https://www.maeda.co.jp/index.html",
+"local": "assets/site/6ce4c7174fbabb0f.png"
+}
+],
+"imageLocal": "assets/site/3f0bea3ec65c3f38.jpg"
+}

@@ -1,0 +1,189 @@
+{
+"url": "https://www.aichiskyexpo.com/visitors/foodcourt/",
+"path": "/visitors/foodcourt/",
+"lang": "ja",
+"kind": "page",
+"title": "フードコート・カフェ・ショップ",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "フードコート・カフェ・ショップ"
+},
+{
+"t": "p",
+"h": "－ フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/visitors/\">来場者向けTOP</a>",
+"フロアマップ・館内サービス - フードコート・カフェ・ショップ"
+]
+},
+{
+"t": "p",
+"h": "フロアマップ・館内サービス"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/floormap/\">フロアマップ</a>",
+"フードコート・カフェ・ショップ",
+"<a href=\"https://www.aichiskyexpo.com/storageservice/\">コインロッカー</a>",
+"<a href=\"https://www.aichiskyexpo.com/wifiservice/\">Wi-Fiサービス</a>",
+"<a href=\"https://www.aichiskyexpo.com/barrier-free/\">バリアフリー情報</a>"
+]
+},
+{
+"t": "p",
+"h": "館内飲食営業時間"
+},
+{
+"t": "p",
+"h": "館内のフードコート・カフェ・ショップの営業時間はイベントの開催に合わせて変動しております。 <br>詳しくは下記の最新営業スケジュールをご確認ください。"
+},
+{
+"t": "p",
+"h": "フードコート・カフェ情報"
+},
+{
+"t": "h",
+"l": 2,
+"x": "フードコート（380席）"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/10/フードコート.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/8740cd6a7c6e4327.jpg"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoの中央部に位置し、すべてのホールからアクセスしやすいフードコートは、中部国際空港隣接の展示場として、食においても愛知と世界をつなぐ架け橋になることをコンセプトに、シーザースキッチンが運営しています。"
+},
+{
+"t": "p",
+"h": "ご当地メニューや地元食材を使用したメニューなど幅広いメニュー構成で、すべてのイベント来場者に楽しんで頂けるメニューを提供しております。"
+},
+{
+"t": "p",
+"h": "＊営業時間はページ上部の最新スケジュールをご確認ください。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/202610FOODCOURTMENU-150x150.jpg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2026/10/202610FOODCOURTMENU-scaled.jpg",
+"local": "assets/site/daa1c8e19c4f7992.jpg"
+},
+{
+"t": "btn",
+"x": "フロアマップで場所を確認",
+"href": "https://www.aichiskyexpo.com/visitors/floormap/"
+},
+{
+"t": "list",
+"o": false,
+"items": [
+"あいスタ認証とは"
+]
+},
+{
+"t": "p",
+"h": "あいスタ認証は愛知県内の飲食店で安全・安心に過ごしていただくための、第三者認証による感染防止対策の認証制度です。 <br>「ニューあいちスタンダード」、通称「あいスタ」は、新型コロナウイルス感染症に負けない、安心できる愛知県を実現するため、そして安心してくつろげる飲食店の輪を広げるため、感染防止対策が徹底された飲食店の認証制度として創設されました。"
+},
+{
+"t": "btn",
+"x": "あいスタ認証WEBサイトへ",
+"href": "https://newaista-ninsho.jp/"
+},
+{
+"t": "h",
+"l": 2,
+"x": "カフェ"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/10/カフェ正面1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/2ad404010bfe8ff5.jpg"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoには共用部にカフェが2か所あり、サンドウィッチやスイーツ、ドリンクなどを提供しております。"
+},
+{
+"t": "p",
+"h": "カフェはモール側だけでなく、展示ホールC・E側にもカウンターがあり、ご要望に応じてイベント内の飲食サービスとしての営業も行っております。"
+},
+{
+"t": "p",
+"h": "＊営業時間はページ上部の最新スケジュールをご確認ください。"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/2026_10_31menu-2048x1383.jpg",
+"alt": "",
+"href": "https://www.aichiskyexpo.com/wp-content/uploads/2026/11/2026_10_31menu-scaled.jpg",
+"local": "assets/site/7dcd04483b84a5e0.jpg"
+},
+{
+"t": "btn",
+"x": "フロアマップで場所を確認",
+"href": "https://www.aichiskyexpo.com/visitors/floormap/"
+},
+{
+"t": "p",
+"h": "売店SHOP"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/10/SHOP1.jpg",
+"alt": "",
+"href": "",
+"local": "assets/site/7690faef0edc16ed.jpg"
+},
+{
+"t": "p",
+"h": "施設内中央部に位置するショップではお弁当各種、おにぎり、パン、スナック、アイスクリーム、ドリンクの他、雑貨、文房具なども販売しております。"
+},
+{
+"t": "p",
+"h": "＊営業時間はページ上部の最新スケジュールをご確認ください。"
+},
+{
+"t": "btn",
+"x": "フロアマップで場所を確認",
+"href": "https://www.aichiskyexpo.com/visitors/floormap/"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expo 地元食材へのこだわり"
+},
+{
+"t": "img",
+"src": "https://www.aichiskyexpo.com/wp-content/uploads/2025/09/fl-jimoto.png",
+"alt": "",
+"href": "",
+"local": "assets/site/09a16663361809bf.png"
+},
+{
+"t": "p",
+"h": "Aichi Sky Expoでは、使用するお米は全て粒が大きく食べ応えに定評のあるあいちのかおりを使用しています。 あいちのかおりは県の奨励品種米であり、産地も主に知多半島に位置する東浦町と刈谷市でとれたものを仕入れています。"
+},
+{
+"t": "p",
+"h": "食材に関しては、トマト、キャベツ、ナス等の野菜をはじめ愛知産、知多産のものを優先し厳選して仕入れ、料理に取り入れています。また弊社で使用するソーセージは、知多半島で育った豚と美浜町の自然海水塩を原料として、増粘剤、保存料、着色料を一切使用せずに阿久比町で作られた本格ソーセージであり、素材の味を存分に楽しんでいただけるようなメニュー構成になっています。その他にも、県外や国外からお越しいただく方々が愛知という場所から想像されるような定番アイテムも取り入れております。"
+}
+],
+"imageLocal": ""
+}

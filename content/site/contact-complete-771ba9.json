@@ -1,0 +1,39 @@
+{
+"url": "https://www.aichiskyexpo.com/contact-complete/",
+"path": "/contact-complete/",
+"lang": "ja",
+"kind": "page",
+"title": "お問合せフォーム－送信完了",
+"desc": "",
+"image": "http://www.aichiskyexpo.com/wp-content/uploads/2025/02/separator.svg",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "お問合せフォーム－送信完了"
+},
+{
+"t": "p",
+"h": "－ お問合せ"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/\">TOP</a>",
+"<a href=\"https://www.aichiskyexpo.com/contact/\">お問合せ</a>",
+"お問合せフォーム－送信完了"
+]
+},
+{
+"t": "p",
+"h": "送信完了しました"
+},
+{
+"t": "p",
+"h": "お問い合わせいただきありがとうございました。<br>お送りいただきました内容を確認の上、担当者より折り返しご連絡させていただきます。"
+}
+],
+"imageLocal": "assets/site/bf839dae070a9ae7.svg"
+}

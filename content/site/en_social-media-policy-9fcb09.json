@@ -1,0 +1,157 @@
+{
+"url": "https://www.aichiskyexpo.com/en/social-media-policy/",
+"path": "/en/social-media-policy/",
+"lang": "en",
+"kind": "page",
+"title": "Social Media Policy",
+"desc": "",
+"image": "",
+"date": "",
+"blocks": [
+{
+"t": "h",
+"l": 2,
+"x": "Social Media Policy"
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"<a href=\"https://www.aichiskyexpo.com/en/\">TOP</a>",
+"Social Media Policy"
+]
+},
+{
+"t": "h",
+"l": 5,
+"x": "Account operation policy"
+},
+{
+"t": "p",
+"h": "This account is operated by Aichi Sky Expo Public Relations."
+},
+{
+"t": "p",
+"h": "In this account, we will post information about events held at the facility, information from the facility, information on Aichi Prefecture and the Chita Peninsula area as necessary."
+},
+{
+"t": "p",
+"h": "We are not responsible for any damage caused by information provided on this account and use is at the sole discretion of the viewer."
+},
+{
+"t": "p",
+"h": "Please note that we do not respond to replies or direct e-mails to this account."
+},
+{
+"t": "p",
+"h": "This account will only reply to posts from the national government, local governments, highly public institutions, and related organizations as necessary."
+},
+{
+"t": "p",
+"h": "In principle, we will use the URL shortening service to post this account."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Follow-up policy"
+},
+{
+"t": "p",
+"h": "The person in charge will follow up on the accounts of the national government, local governments, highly public institutions and related organizations as necessary."
+},
+{
+"t": "p",
+"h": "We will not follow up on other accounts."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Disclaimer"
+},
+{
+"t": "p",
+"h": "We do not guarantee the accuracy or completeness of the information provided by this account. We are not responsible for any troubles caused by using this account."
+},
+{
+"t": "p",
+"h": "We may change or discontinue the structure, URL, content, etc, of this account without prior notice."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Copyright"
+},
+{
+"t": "p",
+"h": "The copyright of the information (documents, photographs, etc.) posted on this account may not be copied or diverted without permission, except to the extent permitted by the Copyright Law, such as copying and quoting for private use."
+},
+{
+"t": "p",
+"h": "The rights of individual trademarks and logos posted on this account belong to the Company or individual right holders and cannot be used without permission."
+},
+{
+"t": "h",
+"l": 5,
+"x": "About prohibited matters"
+},
+{
+"t": "p",
+"h": "When using this account, the following actions are prohibited."
+},
+{
+"t": "list",
+"o": true,
+"items": [
+"Actions that interfere with the operation of this account and acts that hinder the operation.",
+"Actions that cause or may cause trouble, disadvantage, privacy, or other damage to other users, third parties, or the Company.",
+"Actions that are or may be offensive to public order and morals.",
+"Actions that violate laws, regulations, or ordinances.",
+"Any other actions that the Company deems inappropriate."
+]
+},
+{
+"t": "h",
+"l": 5,
+"x": "Link from our account"
+},
+{
+"t": "p",
+"h": "With regard to links from this account, the linked websites are managed by the responsibility of their respective operators, and we do not guarantee their content. In addition, we are not responsible for any problems or damages that may occur when using them."
+},
+{
+"t": "p",
+"h": "The link does not mean that we endorse the linked website and its content."
+},
+{
+"t": "h",
+"l": 5,
+"x": "Operation policy change"
+},
+{
+"t": "p",
+"h": "This Aichi Sky Expo Social Media Policy may be reviewed and revised from time to time. In that case, the revised version will be posted."
+},
+{
+"t": "h",
+"l": 5,
+"x": "About Privacy"
+},
+{
+"t": "p",
+"h": "We respect the personal information provided by our customers and strive to protect their privacy. For more information, please see our <a href=\"https://www.aichiskyexpo.com/en/privacy-policy/\">privacy policy</a>."
+},
+{
+"t": "p",
+"h": "Thank you"
+},
+{
+"t": "p",
+"h": "Aichi International Convention & Exhibition Center Co., Ltd."
+},
+{
+"t": "p",
+"h": "Enacted November 20, 2019"
+}
+],
+"imageLocal": ""
+}
