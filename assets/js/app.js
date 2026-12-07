@@ -101,6 +101,39 @@
     if (!reduce && !p.hasAttribute('data-noauto')) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ytLoad(p, false); o.disconnect(); } }, { threshold: .4 }).observe(p);
   });
 
+  /* events page: status, now/next, filters */
+  const evgrid = $('.evgrid');
+  if (evgrid) {
+    const cards = $$('.evcard', evgrid), D = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+    const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    cards.forEach(c => {
+      const s = D(c.dataset.s), en = D(c.dataset.e), st = $('.evst', c);
+      if (t0 >= s && t0 <= en) { c.dataset.st = 'now'; st.className = 'evst now'; st.textContent = '開催中'; }
+      else if (t0 > en) { c.dataset.st = 'end'; st.className = 'evst end'; st.textContent = '終了'; c.classList.add('ended'); }
+      else if ((s - t0) / 864e5 <= 14) { c.dataset.st = 'soon'; st.className = 'evst soon'; st.textContent = 'まもなく'; }
+    });
+    const nowC = cards.filter(c => c.dataset.st === 'now'), next = cards.find(c => D(c.dataset.s) > t0);
+    const box = $('#evnow');
+    if (box && (nowC.length || next)) {
+      box.hidden = false;
+      const h = c => $('h3', c).textContent;
+      if (nowC.length) { $('.l h2', box).textContent = h(nowC[0]); $('.l p', box).textContent = $('.evinfo p', nowC[0]).textContent + (nowC.length > 1 ? `　ほか${nowC.length - 1}件` : ''); }
+      else { $('.l .lbl', box).textContent = 'COMING UP'; $('.l h2', box).textContent = next ? h(next) : ''; }
+      if (next) { $('.r strong', box).textContent = h(next); const days = Math.round((D(next.dataset.s) - t0) / 864e5); $('.r .cd', box).innerHTML = `あと${days}<small>日</small>`; }
+      box.style.cursor = 'pointer'; box.addEventListener('click', () => (nowC[0] || next).click());
+    }
+    let fc = '', fm = '';
+    const past = $('#showpast'), count = $('.evcount'), empty = $('.evempty');
+    const apply = () => {
+      let n = 0;
+      cards.forEach(c => { const ok = (!fc || c.dataset.cat === fc) && (!fm || c.dataset.ym === fm) && (past.checked || c.dataset.st !== 'end'); c.hidden = !ok; if (ok) n++; });
+      count.textContent = `${n}件のイベント`; empty.hidden = n > 0;
+    };
+    $$('.chip').forEach(b => b.addEventListener('click', () => { $$('.chip').forEach(x => x.classList.toggle('on', x === b)); fc = b.dataset.cat; apply(); }));
+    $$('.mo').forEach(b => b.addEventListener('click', () => { $$('.mo').forEach(x => x.classList.toggle('on', x === b)); fm = b.dataset.ym; apply(); }));
+    past.addEventListener('change', apply); apply();
+  }
+
   /* tabs (access) */
   $$('.tabs').forEach(tb => {
     const btns = $$('[role=tab]', tb);
@@ -120,7 +153,7 @@
   $$('.card[data-g]').forEach(c => c.addEventListener('click', () => open(c)));
 
   function open(c) {
-    lastCard = c; group = $$(`.card[data-g="${c.dataset.g}"]`); idx = group.indexOf(c);
+    lastCard = c; group = $$(`.card[data-g="${c.dataset.g}"]`).filter(x => !x.hidden); idx = group.indexOf(c);
     savedY = scrollY;
     root.classList.add('lock');
     document.body.style.position = 'fixed'; document.body.style.top = -savedY + 'px'; document.body.style.width = '100%';

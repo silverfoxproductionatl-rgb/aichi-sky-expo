@@ -227,11 +227,13 @@ from access import access_block, access_summary, access_page, ASSETS as ACCESS_A
 
 if __name__ == "__main__":
     from gen_site import generate, link_fix
+    from events import events_page
     gen, have = generate(shell, contact_sec) if (ROOT / "content/site/_index.json").exists() else ({}, set())
     pages = {"index.html": page("ja"), "en/index.html": page("en"),
              "organizer-top/index.html": org_page("ja", shell, photo_card, contact_sec),
              "en/organizer-top-en/index.html": org_page("en", shell, photo_card, contact_sec),
-             "access/index.html": access_page("ja", shell, T), "en/access/index.html": access_page("en", shell, T)}
+             "access/index.html": access_page("ja", shell, T), "en/access/index.html": access_page("en", shell, T),
+             "ase-event/index.html": events_page(shell, contact_sec)}
     if have:
         for rel in list(pages):
             pages[rel] = link_fix(pages[rel], have, "../" * rel.count("/"))
