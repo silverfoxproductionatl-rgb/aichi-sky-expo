@@ -17,6 +17,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests beautifulsoup4 lxml
       - run: python scripts/crawl.py
+        env: { REFRESH: "1" }
       - name: Commit imported content
         run: |
           git config user.name "github-actions[bot]"

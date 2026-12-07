@@ -80,7 +80,7 @@ def shell(t, lang, pre, home, ja_href, en_href, org, path, title, desc, hero, bo
   <a class="brand" href="{home}" aria-label="Aichi Sky Expo {e(t["home"])}"><span class="plate"><img src="{pre}assets/img/logo.png" alt="Aichi Sky Expo" width="64" height="30"></span><span>{e(t["brand"])}</span></a>
   <button class="burger" type="button" aria-label="{e(t["menu"])}" aria-expanded="false" aria-controls="menu"><span></span></button>
   <ul class="menu" id="menu">{nav}
-   <li><a href="{org}"{" aria-current=page" if path else ""}>{e(t["forOrg"])}</a></li>
+   <li><a href="{org}"{" aria-current=page" if "organizer-top" in path else ""}>{e(t["forOrg"])}</a></li>
    <li><a class="cta" href="#contact">{e(t["cta"])}</a></li>
    <li class="lang"><a href="{ja_href}" {"aria-current=page" if lang=="ja" else ""} lang="ja" hreflang="ja">JP</a><a href="{en_href}" {"aria-current=page" if lang=="en" else ""} lang="en" hreflang="en">EN</a></li>
   </ul>
@@ -152,7 +152,7 @@ def page(lang):
  <div class="hero-glass">
   <h1>{t["h1"]}</h1>
   <p>{e(t["heroLead"])}</p>
-  <div class="btns"><a class="btn btn-w" href="organizer/">{e(t["forOrg"])}</a><a class="btn btn-g" href="#access">{e(t["forVis"])}</a></div>
+  <div class="btns"><a class="btn btn-w" href="{'organizer-top/' if lang == 'ja' else 'organizer-top-en/'}">{e(t["forOrg"])}</a><a class="btn btn-g" href="#access">{e(t["forVis"])}</a></div>
  </div>
  <span class="scroll-cue" aria-hidden="true">SCROLL</span>
 </section>
@@ -217,7 +217,7 @@ def page(lang):
 
 {contact_sec(t)}
 '''
-    return shell(t, lang, pre, './', './' if lang == 'ja' else '../', 'en/' if lang == 'ja' else './', 'organizer/', '', t['title'], t['desc'], 'assets/img/hero.jpg', body)
+    return shell(t, lang, pre, './', './' if lang == 'ja' else '../', 'en/' if lang == 'ja' else './', 'organizer-top/' if lang == 'ja' else 'organizer-top-en/', '', t['title'], t['desc'], 'assets/img/hero.jpg', body)
 
 
 from organizer import org_page
@@ -226,9 +226,15 @@ from access import access_block, ASSETS as ACCESS_ASSETS
 
 
 if __name__ == "__main__":
+    from gen_site import generate, link_fix
+    gen, have = generate(shell, contact_sec) if (ROOT / "content/site/_index.json").exists() else ({}, set())
     pages = {"index.html": page("ja"), "en/index.html": page("en"),
-             "organizer/index.html": org_page("ja", shell, photo_card, contact_sec),
-             "en/organizer/index.html": org_page("en", shell, photo_card, contact_sec)}
+             "organizer-top/index.html": org_page("ja", shell, photo_card, contact_sec),
+             "en/organizer-top-en/index.html": org_page("en", shell, photo_card, contact_sec)}
+    if have:
+        for rel in list(pages):
+            pages[rel] = link_fix(pages[rel], have, "../" * rel.count("/"))
+    pages.update(gen)
     for rel, htm in pages.items():
         f = ROOT / rel; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(htm, encoding="utf-8")
-    print("built", ", ".join(pages), " v" + VER)
+    print("built", len(pages), "pages  v" + VER)

@@ -129,6 +129,6 @@ def org_page(lang, shell, photo_card, contact_sec):
 {sec("about", o["aboutH"], None, None, '<ul class="about">' + "".join(f'<li><a href="{h}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, h in o["about"]) + "</ul>", ' style="padding-top:0"')}
 {contact_sec(t)}
 '''
-    ja_href = "./" if lang == "ja" else "../../organizer/"
-    en_href = "../en/organizer/" if lang == "ja" else "./"
-    return shell(t, lang, pre, "../", ja_href, en_href, "./", "organizer/", o["title"], o["desc"], "assets/img/hall-exhibit.jpg", body)
+    ja_href = "./" if lang == "ja" else "../../organizer-top/"
+    en_href = "../en/organizer-top-en/" if lang == "ja" else "./"
+    return shell(t, lang, pre, "../", ja_href, en_href, "./", "organizer-top/" if lang == "ja" else "organizer-top-en/", o["title"], o["desc"], "assets/img/hall-exhibit.jpg", body)

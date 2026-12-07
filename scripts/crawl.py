@@ -8,7 +8,7 @@ Block types: h (l, x) | p (h=inline html) | list (o, items[html]) | table (rows[
 """
 import concurrent.futures as cf, hashlib, json, os, re, sys, time, urllib.parse as up
 import requests
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
 SITE = "https://www.aichiskyexpo.com"
 OUT, IMG = "content/site", "assets/site"
@@ -66,6 +66,8 @@ def inline(t, base):
     """Inner HTML reduced to safe inline tags (a/br/strong/em)."""
     out = []
     for c in t.children:
+        if isinstance(c, Comment):
+            continue
         if isinstance(c, NavigableString):
             out.append(str(c).replace("<", "&lt;").replace(">", "&gt;"))
         elif isinstance(c, Tag):
@@ -92,6 +94,8 @@ def text(t):
 
 def walk(node, base, blocks):
     for c in node.children:
+        if isinstance(c, Comment):
+            continue
         if isinstance(c, NavigableString):
             s = str(c).strip()
             if s and node.name == "div" and len(s) > 1:
@@ -135,8 +139,16 @@ def walk(node, base, blocks):
         elif n == "table":
             rows = []
             for tr in c.find_all("tr"):
-                cells = [inline(td, base) for td in tr.find_all(["th", "td"])]
-                if any(cells):
+                cells = []
+                for td in tr.find_all(["th", "td"]):
+                    cell = {"h": inline(td, base)}
+                    for a, k in (("rowspan", "rs"), ("colspan", "cs")):
+                        if td.get(a) and str(td[a]).isdigit() and int(td[a]) > 1:
+                            cell[k] = int(td[a])
+                    if td.name == "th":
+                        cell["th"] = 1
+                    cells.append(cell)
+                if any(cc["h"] for cc in cells):
                     rows.append(cells)
             if rows:
                 blocks.append({"t": "table", "rows": rows})
@@ -250,12 +262,17 @@ def main():
         for it in json.load(open(ip, encoding="utf-8")):
             pg = json.load(open(os.path.join(OUT, it["file"]), encoding="utf-8"))
             pages.append(pg); done.add(pg["url"])
-    todo = [kv for kv in want.items() if kv[0] not in done]
-    print("todo", len(todo), file=sys.stderr)
+    old = {pg["url"]: pg for pg in pages}
+    refresh = os.environ.get("REFRESH") == "1"
+    todo = [kv for kv in want.items() if refresh or kv[0] not in done]
+    print("todo", len(todo), "refresh", refresh, file=sys.stderr)
+    fresh = {}
     with cf.ThreadPoolExecutor(2) as ex:
         for res in ex.map(lambda kv: extract(*kv), todo):
             if res:
-                pages.append(res)
+                fresh[res["url"]] = res
+    old.update(fresh)
+    pages = list(old.values())
     # images
     srcs = sorted({b["src"] for p in pages for b in p["blocks"] if b["t"] == "img"} | {p["image"] for p in pages if p["image"]})
     mapping = {}
