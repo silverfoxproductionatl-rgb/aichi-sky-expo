@@ -1,8 +1,5 @@
 name: Import official site content
 on:
-  push:
-    branches: [main]
-    paths: [scripts/crawl.py, .github/workflows/import-site.yml]
   workflow_dispatch:
 permissions:
   contents: write

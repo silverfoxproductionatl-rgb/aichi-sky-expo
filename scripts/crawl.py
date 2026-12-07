@@ -247,12 +247,12 @@ def main():
     want = {}
     for m in maps:
         name = m.rsplit("/", 1)[-1]
-        kind = "page" if name.startswith("page-") else "post" if name.startswith("post-") else "event" if name.startswith("ase-event-sitemap") else "info" if name.startswith("ase_info") else None
+        kind = "page" if name.startswith("page-") else None  # sample: fixed pages only (no news posts / events)
         if not kind:
             continue
         x = get(m)
         for u in locs(x.text if x else ""):
-            if "__trashed" in u or "elementskit" in u:
+            if "__trashed" in u or "elementskit" in u or len([s for s in up.urlparse(u).path.split("/") if s]) > 3:
                 continue
             want[u] = kind
     print("urls", len(want), file=sys.stderr)
